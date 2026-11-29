@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T17:28:36Z",
-  "duration_seconds": 531.0,
+  "generated_at": "2026-11-29T23:39:30Z",
+  "duration_seconds": 492.3,
   "companies_total": 5940,
   "companies_by_source": {
     "greenhouse": 1320,
@@ -31,16 +31,14 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 406,
+  "quarantined": 460,
   "fetched_ok": 5472,
-  "fetch_errors": 62,
+  "fetch_errors": 8,
   "errors_by_source": {
-    "greenhouse": 4,
-    "rippling": 2,
-    "ashby": 6,
-    "workable": 50
+    "workable": 7,
+    "ashby": 1
   },
-  "fetch_success_rate": 0.989,
+  "fetch_success_rate": 0.999,
   "roles_matched": 124,
   "roles_cycle_inferred": 110,
   "dropped_no_year_in_title": 0,
@@ -72,17 +70,17 @@
     "Remote": 23
   },
   "posted_date_coverage": 0.965,
-  "enriched_this_run": 20,
-  "enrichment_detail_fetches": 1,
-  "purged_this_run": 4,
+  "enriched_this_run": 19,
+  "enrichment_detail_fetches": 0,
+  "purged_this_run": 1,
   "dates_repaired": 0,
   "links_checked": 60,
   "removed_dead_links": 0,
-  "new_this_run": 2,
-  "open_total": 342,
+  "new_this_run": 1,
+  "open_total": 343,
   "detection_latency": {
     "median_minutes": 1007.4,
-    "sample_size": 72,
+    "sample_size": 73,
     "window_days": 7
   }
 }

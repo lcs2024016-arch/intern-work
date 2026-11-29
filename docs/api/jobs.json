@@ -1,29 +1,31 @@
 [
   {
-    "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:161703",
-    "company": "Honeywell",
-    "title": "Intern Bachelors Software Eng",
+    "id": "interndoor:4495611544",
+    "company": "Credflow AI",
+    "title": "Backend Developer Internship",
     "season": "Summer 2027",
     "season_inferred": true,
     "category": "Software",
     "region": "India",
-    "location": "Bengaluru, Karnataka, India",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161703",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4495611544/",
     "posted_at": "2026-11-29",
-    "first_seen_at": "2026-11-29T17:28:36Z",
+    "first_seen_at": "2026-11-29T23:39:30Z",
     "salary": null,
     "stipend": null,
     "estimated_stipend": null,
     "estimated_ctc": null,
     "pay_source": null,
-    "degree": "B.Tech/BS",
+    "degree": "B.Tech/B.E./MCA/BCA",
     "experience": null,
     "skills": [
-      "Python",
-      "Java",
-      "C++"
+      "node.js",
+      "javascript",
+      "mongodb",
+      "postgresql",
+      "rest apis"
     ],
-    "source": "oracle",
+    "source": "interndoor",
     "scope": "india"
   },
   {
@@ -53,6 +55,33 @@
       "vector databases"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:161703",
+    "company": "Honeywell",
+    "title": "Intern Bachelors Software Eng",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161703",
+    "posted_at": "2026-11-29",
+    "first_seen_at": "2026-11-29T17:28:36Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "source": "oracle",
     "scope": "india"
   },
   {
