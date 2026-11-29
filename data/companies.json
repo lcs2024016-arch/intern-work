@@ -11374,6 +11374,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Flex",
+    "slug": "flex",
+    "ats": "ashby"
+  },
+  {
     "name": "FlexAI",
     "slug": "flexai",
     "ats": "rippling"
