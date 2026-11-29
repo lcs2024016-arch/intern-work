@@ -4,9 +4,21 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-11-29T08:22:19Z</updated>
+  <updated>2026-11-29T17:28:36Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
+    <title>Honeywell — Intern Bachelors Software Eng</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161703" rel="alternate"/>
+    <id>oracle:ibqbjb.fa.ocs.oraclecloud.com:161703</id>
+    <updated>2026-11-29T17:28:36Z</updated>
+    <summary>Bengaluru, Karnataka, India · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>techolution — Python AI Intern</title>
+    <link href="https://hire.techolution.com/video-resume?role=de0c52fc-31d2-4afc-8777-98047c5e187d&amp;ref=interndoor" rel="alternate"/>
+    <id>interndoor:4495607908</id>
+    <updated>2026-11-29T17:28:36Z</updated>
+    <summary>Hyderabad, Telangana, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
     <title>Bank of America — Software Engineer Apprentice</title>
     <link href="https://careers.bankofamerica.com/en-us/job-detail/26043634/software-engineer-apprentice-multiple-locations?ref=interndoor" rel="alternate"/>
     <id>interndoor:4496034704</id>
@@ -36,12 +48,6 @@
     <id>interndoor:ats:keka:convin:155671</id>
     <updated>2026-11-27T19:23:08Z</updated>
     <summary>Bengaluru, KA, India · Software · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Honeywell — Intern Bachelors Embedded Eng</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161642" rel="alternate"/>
-    <id>oracle:ibqbjb.fa.ocs.oraclecloud.com:161642</id>
-    <updated>2026-11-27T19:23:08Z</updated>
-    <summary>Bengaluru, Karnataka, India · Software · Summer 2027</summary>
   </entry>  <entry>
     <title>Deloitte — Full Stack Developer Intern</title>
     <link href="https://www.linkedin.com/jobs/view/4493869612/" rel="alternate"/>
@@ -300,11 +306,5 @@
     <id>interndoor:4492789475</id>
     <updated>2026-11-25T15:20:44Z</updated>
     <summary>Bengaluru, Karnataka, India, On-site · Software · Term Unconfirmed</summary>
-  </entry>  <entry>
-    <title>Nestack Technologies Pvt Ltd — Cybersecurity Intern</title>
-    <link href="https://neilp.nestack.ai/career/cybersecurity-intern?ref=interndoor" rel="alternate"/>
-    <id>interndoor:emp-achse5</id>
-    <updated>2026-11-23T14:03:16Z</updated>
-    <summary>Hyderabad, Telangana, India, On-site · Other · Summer 2027</summary>
   </entry>
 </feed>

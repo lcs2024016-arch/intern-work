@@ -1,5 +1,61 @@
 [
   {
+    "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:161703",
+    "company": "Honeywell",
+    "title": "Intern Bachelors Software Eng",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161703",
+    "posted_at": "2026-11-29",
+    "first_seen_at": "2026-11-29T17:28:36Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "source": "oracle",
+    "scope": "india"
+  },
+  {
+    "id": "interndoor:4495607908",
+    "company": "techolution",
+    "title": "Python AI Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Hyderabad, Telangana, India, On-site",
+    "url": "https://hire.techolution.com/video-resume?role=de0c52fc-31d2-4afc-8777-98047c5e187d&ref=interndoor",
+    "posted_at": "2026-11-29",
+    "first_seen_at": "2026-11-29T17:28:36Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "python",
+      "rag",
+      "llms",
+      "apis",
+      "vector databases"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4496034704",
     "company": "Bank of America",
     "title": "Software Engineer Apprentice",
@@ -138,31 +194,6 @@
       "rest apis"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:161642",
-    "company": "Honeywell",
-    "title": "Intern Bachelors Embedded Eng",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Bengaluru, Karnataka, India",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161642",
-    "posted_at": "2026-11-27",
-    "first_seen_at": "2026-11-27T19:23:08Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [
-      "C++"
-    ],
-    "source": "oracle",
     "scope": "india"
   },
   {
@@ -4260,31 +4291,6 @@
     "skills": null,
     "source": "ypatodkar",
     "scope": "global"
-  },
-  {
-    "id": "greenhouse:eqtcorporation:5462562008",
-    "company": "EQT Corporation",
-    "title": "AI Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "Remote",
-    "location": "Remote",
-    "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5462562008",
-    "posted_at": "2026-10-27T10:11:16-04:00",
-    "first_seen_at": "2026-10-27T19:11:32Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [
-      "LLMs"
-    ],
-    "source": "greenhouse",
-    "scope": "india"
   },
   {
     "id": "interndoor:4484065235",
