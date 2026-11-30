@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T05:22:26Z",
-  "duration_seconds": 475.1,
+  "generated_at": "2026-11-30T17:58:28Z",
+  "duration_seconds": 455.6,
   "companies_total": 5940,
   "companies_by_source": {
     "greenhouse": 1320,
@@ -31,54 +31,57 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 467,
-  "fetched_ok": 5472,
-  "fetch_errors": 1,
+  "quarantined": 446,
+  "fetched_ok": 5469,
+  "fetch_errors": 25,
   "errors_by_source": {
-    "ashby": 1
+    "greenhouse": 9,
+    "ashby": 10,
+    "rippling": 2,
+    "lever": 2,
+    "workable": 2
   },
-  "fetch_success_rate": 1.0,
-  "roles_matched": 121,
-  "roles_cycle_inferred": 107,
+  "fetch_success_rate": 0.995,
+  "roles_matched": 123,
+  "roles_cycle_inferred": 109,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 76,
+  "dropped_offcycle_by_text": 75,
   "roles_by_source": {
     "amazon": 1,
-    "workday": 7,
+    "workday": 9,
     "ashby": 4,
-    "lever": 1,
     "greenhouse": 6,
     "oracle": 2,
-    "interndoor": 83,
+    "interndoor": 84,
     "ypatodkar": 13,
     "unstop": 4
   },
   "roles_by_cycle": {
-    "Summer 2027": 119,
+    "Summer 2027": 121,
     "Term Unconfirmed": 1,
     "Fall 2026": 1
   },
   "roles_by_category": {
     "Data & ML/AI": 43,
-    "Software": 66,
+    "Software": 68,
     "Other": 12
   },
   "roles_by_region": {
-    "India": 99,
+    "India": 101,
     "Remote": 22
   },
-  "posted_date_coverage": 0.965,
-  "enriched_this_run": 19,
-  "enrichment_detail_fetches": 2,
-  "purged_this_run": 0,
+  "posted_date_coverage": 0.966,
+  "enriched_this_run": 25,
+  "enrichment_detail_fetches": 3,
+  "purged_this_run": 6,
   "dates_repaired": 0,
-  "links_checked": 53,
-  "removed_dead_links": 2,
-  "new_this_run": 2,
-  "open_total": 342,
+  "links_checked": 60,
+  "removed_dead_links": 0,
+  "new_this_run": 8,
+  "open_total": 348,
   "detection_latency": {
-    "median_minutes": 1007.4,
-    "sample_size": 62,
+    "median_minutes": 1028.0,
+    "sample_size": 68,
     "window_days": 7
   }
 }
