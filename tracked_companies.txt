@@ -709,6 +709,7 @@ valeo
 valuefy
 valve
 veeva
+veradigm
 verily
 veritas
 verizon

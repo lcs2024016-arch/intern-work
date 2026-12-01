@@ -189,7 +189,6 @@ unify apps
 unifyapps
 united breweries ltd.
 v-shesh
-veradigm
 vyapar apps
 vyaparapp
 wabtech

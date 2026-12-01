@@ -4191,6 +4191,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Blacksmith",
+    "slug": "blacksmith",
+    "ats": "ashby"
+  },
+  {
     "name": "Blackstar",
     "slug": "blackstar",
     "ats": "ashby"
@@ -6904,6 +6909,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Coco Robotics",
+    "slug": "cocodelivery",
+    "ats": "ashby"
+  },
+  {
     "name": "Codal",
     "slug": "codalinc",
     "ats": "greenhouse"
@@ -7961,6 +7971,13 @@
     "ats": "workday",
     "wd": "wd12",
     "site": "external-careers"
+  },
+  {
+    "name": "Csusystem",
+    "slug": "csusystem",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "fortcollins_careers"
   },
   {
     "name": "CTB",
@@ -14913,6 +14930,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Impacto Digifin Technologies",
+    "slug": "idt",
+    "ats": "lever"
+  },
+  {
     "name": "Impetus",
     "slug": "careers-at-impetus",
     "ats": "smartrecruiters"
@@ -15120,6 +15142,11 @@
     "name": "Informatica",
     "slug": "informatica",
     "ats": "smartrecruiters"
+  },
+  {
+    "name": "Informed Solutions",
+    "slug": "informed-solutions",
+    "ats": "workable"
   },
   {
     "name": "Infosys",
@@ -16025,6 +16052,11 @@
     "name": "Jessup University",
     "slug": "WilliamJessupUniversityBayAreaCampus",
     "ats": "smartrecruiters"
+  },
+  {
+    "name": "Jfrog",
+    "slug": "jfrog",
+    "ats": "greenhouse"
   },
   {
     "name": "Jigsaw",
@@ -25952,6 +25984,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "scaler",
+    "slug": "scaler",
+    "ats": "ashby"
+  },
+  {
     "name": "SCAN",
     "slug": "scanhealthplan",
     "ats": "workday",
@@ -27555,6 +27592,11 @@
     "name": "Spinny",
     "slug": "spinny",
     "ats": "lever"
+  },
+  {
+    "name": "SPLC",
+    "slug": "southernpovertylawcenter",
+    "ats": "greenhouse"
   },
   {
     "name": "Splunk",
@@ -29652,6 +29694,13 @@
     "ats": "workable"
   },
   {
+    "name": "Tmnas",
+    "slug": "tmnas",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "externalcareerstmnas"
+  },
+  {
     "name": "TMS",
     "slug": "TMSLLC",
     "ats": "smartrecruiters"
@@ -30251,6 +30300,13 @@
     "name": "TSMG",
     "slug": "tsmg",
     "ats": "lever"
+  },
+  {
+    "name": "Tt",
+    "slug": "tt",
+    "ats": "workday",
+    "wd": "wd503",
+    "site": "thorntontomasetti"
   },
   {
     "name": "TTP",
@@ -31372,6 +31428,13 @@
     "name": "Vera Institute of Justice",
     "slug": "verainstituteofjustice",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Veradigm",
+    "slug": "veradigm",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "VR"
   },
   {
     "name": "Veralto",
@@ -33388,6 +33451,11 @@
   {
     "name": "zynga",
     "slug": "zyngacareers",
+    "ats": "greenhouse"
+  },
+  {
+    "name": "Zynga",
+    "slug": "zyngaearlycareers",
     "ats": "greenhouse"
   }
 ]
