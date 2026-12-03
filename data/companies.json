@@ -3770,6 +3770,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Beamery",
+    "slug": "beamery",
+    "ats": "ashby"
+  },
+  {
     "name": "Beauhurst",
     "slug": "beauhurst",
     "ats": "greenhouse"
@@ -4992,6 +4997,13 @@
     "name": "BrowserStack",
     "slug": "browserstack",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Brucepower",
+    "slug": "brucepower",
+    "ats": "workday",
+    "wd": "wd3",
+    "site": "BrucePower"
   },
   {
     "name": "Brunswick",
@@ -9942,6 +9954,11 @@
     "ats": "workable"
   },
   {
+    "name": "Engelhart",
+    "slug": "engelhart",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Engine",
     "slug": "engine",
     "ats": "greenhouse"
@@ -10365,6 +10382,11 @@
     "name": "Eurofins",
     "slug": "eurofins",
     "ats": "smartrecruiters"
+  },
+  {
+    "name": "Euromonitor",
+    "slug": "euromonitor",
+    "ats": "workable"
   },
   {
     "name": "Euronext",
@@ -11535,6 +11557,13 @@
     "name": "Fluxergy 2",
     "slug": "fluxergy-2",
     "ats": "lever"
+  },
+  {
+    "name": "Flybreeze",
+    "slug": "flybreeze",
+    "ats": "workday",
+    "wd": "wd503",
+    "site": "breeze_airways"
   },
   {
     "name": "Flywire",
@@ -16054,7 +16083,7 @@
     "ats": "smartrecruiters"
   },
   {
-    "name": "Jfrog",
+    "name": "JFrog",
     "slug": "jfrog",
     "ats": "greenhouse"
   },
@@ -16530,6 +16559,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Kin Insurance",
+    "slug": "kin",
+    "ats": "ashby"
+  },
+  {
     "name": "Kinetic Systems",
     "slug": "kineticsystems",
     "ats": "ashby"
@@ -16633,6 +16667,11 @@
     "name": "Kled AI",
     "slug": "kled-ai",
     "ats": "ashby"
+  },
+  {
+    "name": "Klick",
+    "slug": "Klick1",
+    "ats": "smartrecruiters"
   },
   {
     "name": "Klue",
@@ -21526,6 +21565,11 @@
   {
     "name": "OLIX",
     "slug": "olix",
+    "ats": "ashby"
+  },
+  {
+    "name": "Ollama",
+    "slug": "ollama",
     "ats": "ashby"
   },
   {
@@ -27494,6 +27538,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "SpaceX",
+    "slug": "spacexglobal",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Spacial AI",
     "slug": "spacial",
     "ats": "ashby"
@@ -28166,6 +28215,11 @@
   {
     "name": "Substack",
     "slug": "substack",
+    "ats": "ashby"
+  },
+  {
+    "name": "Substrate Bio",
+    "slug": "ai-bio",
     "ats": "ashby"
   },
   {
@@ -28923,6 +28977,13 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Tempurpedic",
+    "slug": "tempurpedic",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "Tempur-Sealy-Careers"
+  },
+  {
     "name": "Tempus",
     "slug": "tempus",
     "ats": "workday",
@@ -28949,6 +29010,11 @@
   {
     "name": "Tenon",
     "slug": "tenon",
+    "ats": "greenhouse"
+  },
+  {
+    "name": "Tensordyne",
+    "slug": "tensordyne",
     "ats": "greenhouse"
   },
   {
