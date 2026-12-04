@@ -886,6 +886,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Air",
+    "slug": "air",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Air Liquide",
     "slug": "airliquidehr",
     "ats": "workday",
@@ -6225,6 +6230,11 @@
     "site": "ChipotleCareers"
   },
   {
+    "name": "CHIRP Robotics",
+    "slug": "chirprobotics",
+    "ats": "lever"
+  },
+  {
     "name": "Choice Hotels",
     "slug": "choicehotels",
     "ats": "workday",
@@ -7650,6 +7660,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "Costello Medical",
+    "slug": "costello-medical",
+    "ats": "workable"
+  },
+  {
     "name": "Cottingham & Butler",
     "slug": "cottinghambutlerinsuranceservicesinc",
     "ats": "greenhouse"
@@ -8737,6 +8752,11 @@
     "name": "Dialpad",
     "slug": "dialpad",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Diamond Foundry",
+    "slug": "diamondfoundry",
+    "ats": "lever"
   },
   {
     "name": "Diamondback Energy",
@@ -13274,6 +13294,13 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Groundswell",
+    "slug": "groundswell",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "groundswell"
+  },
+  {
     "name": "Group 1001",
     "slug": "group1001wd",
     "ats": "workday",
@@ -13746,6 +13773,13 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "External"
+  },
+  {
+    "name": "Hdox",
+    "slug": "hdox.fa.us6.oraclecloud.com",
+    "ats": "oracle",
+    "host": "hdox.fa.us6.oraclecloud.com",
+    "site": "CX_1"
   },
   {
     "name": "Headlands Tech Holdings",
@@ -16958,6 +16992,11 @@
     "site": "landolakes"
   },
   {
+    "name": "Langan Engineering & Environmental Services",
+    "slug": "langanengineeringandenvironmentalservicesllc",
+    "ats": "greenhouse"
+  },
+  {
     "name": "LangChain",
     "slug": "langchain",
     "ats": "ashby"
@@ -19623,6 +19662,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Monarch Quantum",
+    "slug": "monarch-quantum",
+    "ats": "workable"
+  },
+  {
     "name": "Mondelez International",
     "slug": "mdlz",
     "ats": "workday",
@@ -19914,6 +19958,11 @@
   {
     "name": "MUBI",
     "slug": "mubi",
+    "ats": "ashby"
+  },
+  {
+    "name": "Mubit",
+    "slug": "mubit",
     "ats": "ashby"
   },
   {
@@ -20526,6 +20575,11 @@
     "name": "Netskope",
     "slug": "netskope",
     "ats": "greenhouse"
+  },
+  {
+    "name": "netskope",
+    "slug": "netskope",
+    "ats": "smartrecruiters"
   },
   {
     "name": "Netsmart",
@@ -22188,6 +22242,13 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "Outfrontmedia",
+    "slug": "outfrontmedia",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "outfrontmedia"
+  },
+  {
     "name": "Outmarket AI",
     "slug": "outmarket",
     "ats": "ashby"
@@ -22276,6 +22337,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Pacific Defense",
+    "slug": "pacific-defense",
+    "ats": "workable"
+  },
+  {
     "name": "Pacific Fusion",
     "slug": "pacificfusion",
     "ats": "greenhouse"
@@ -22350,6 +22416,13 @@
     "name": "Palona AI",
     "slug": "palona",
     "ats": "workable"
+  },
+  {
+    "name": "Panduit",
+    "slug": "panduit",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "international"
   },
   {
     "name": "Panerabread",
@@ -23318,6 +23391,11 @@
     "name": "Podium",
     "slug": "podium81",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Podium Automation",
+    "slug": "podium-automation",
+    "ats": "ashby"
   },
   {
     "name": "Poet",
@@ -24531,6 +24609,13 @@
     "site": "RBI_External_Career_Site"
   },
   {
+    "name": "Rch",
+    "slug": "rch",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "Careers"
+  },
+  {
     "name": "Re:Build Manufacturing",
     "slug": "rebuildmanufacturing",
     "ats": "greenhouse"
@@ -24690,6 +24775,11 @@
     "name": "Reflex Robotics",
     "slug": "reflexrobotics",
     "ats": "ashby"
+  },
+  {
+    "name": "Refyne India",
+    "slug": "refyne",
+    "ats": "smartrecruiters"
   },
   {
     "name": "Regal",
@@ -27345,6 +27435,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Sonatype",
+    "slug": "sonatype",
+    "ats": "lever"
+  },
+  {
     "name": "SonicWall",
     "slug": "sonicwall",
     "ats": "greenhouse"
@@ -27927,6 +28022,11 @@
     "ats": "lever"
   },
   {
+    "name": "Starfish Space",
+    "slug": "starfish-space-inc",
+    "ats": "ashby"
+  },
+  {
     "name": "Starling Bank",
     "slug": "starling-bank",
     "ats": "workable"
@@ -28228,6 +28328,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Success Academy Charter School",
+    "slug": "successacademycharterschool",
+    "ats": "greenhouse"
+  },
+  {
     "name": "SuccessKPI",
     "slug": "successkpiinc",
     "ats": "greenhouse"
@@ -28415,6 +28520,11 @@
     "name": "Syfe",
     "slug": "careers-at-syfe",
     "ats": "smartrecruiters"
+  },
+  {
+    "name": "Sygaldry Technologies",
+    "slug": "sygaldry-technologies",
+    "ats": "ashby"
   },
   {
     "name": "Sylvera",
@@ -29982,6 +30092,11 @@
     "ats": "ashby"
   },
   {
+    "name": "TraceLink",
+    "slug": "tracelinkinc",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Tracer Cloud",
     "slug": "tracer",
     "ats": "ashby"
@@ -30085,6 +30200,11 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "TREK"
+  },
+  {
+    "name": "Trelleborg Sealing Solutions",
+    "slug": "tss",
+    "ats": "greenhouse"
   },
   {
     "name": "TrellisWare Technologies",
@@ -30488,6 +30608,11 @@
     "name": "Twilio",
     "slug": "twilio",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Twin Labs",
+    "slug": "twin-so",
+    "ats": "ashby"
   },
   {
     "name": "Twist Bioscience",
@@ -32725,6 +32850,13 @@
     "name": "Withum",
     "slug": "withumsmithbrown",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Withum",
+    "slug": "withum",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "CR_Career_Site"
   },
   {
     "name": "Wix",
