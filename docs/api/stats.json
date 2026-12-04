@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T07:05:41Z",
-  "duration_seconds": 588.4,
+  "generated_at": "2026-12-04T15:45:03Z",
+  "duration_seconds": 644.2,
   "companies_total": 5988,
   "companies_by_source": {
     "greenhouse": 1331,
@@ -31,55 +31,54 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 445,
-  "fetched_ok": 5503,
-  "fetch_errors": 40,
+  "quarantined": 448,
+  "fetched_ok": 5504,
+  "fetch_errors": 36,
   "errors_by_source": {
-    "ashby": 14,
-    "greenhouse": 12,
-    "rippling": 2,
-    "workable": 10,
+    "ashby": 8,
+    "greenhouse": 8,
+    "workable": 18,
     "lever": 2
   },
-  "fetch_success_rate": 0.993,
-  "roles_matched": 126,
-  "roles_cycle_inferred": 113,
+  "fetch_success_rate": 0.994,
+  "roles_matched": 129,
+  "roles_cycle_inferred": 117,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 45,
+  "dropped_offcycle_by_text": 50,
   "roles_by_source": {
     "ashby": 4,
     "greenhouse": 6,
-    "interndoor": 96,
+    "interndoor": 100,
     "workday": 4,
-    "ypatodkar": 12,
+    "ypatodkar": 11,
     "unstop": 4
   },
   "roles_by_cycle": {
-    "Summer 2027": 124,
+    "Summer 2027": 127,
     "Term Unconfirmed": 1,
     "Fall 2026": 1
   },
   "roles_by_category": {
-    "Software": 69,
-    "Data & ML/AI": 43,
-    "Other": 14
+    "Software": 72,
+    "Data & ML/AI": 42,
+    "Other": 15
   },
   "roles_by_region": {
-    "India": 106,
-    "Remote": 20
+    "India": 110,
+    "Remote": 19
   },
   "posted_date_coverage": 0.967,
-  "enriched_this_run": 22,
-  "enrichment_detail_fetches": 0,
-  "purged_this_run": 3,
+  "enriched_this_run": 23,
+  "enrichment_detail_fetches": 1,
+  "purged_this_run": 1,
   "dates_repaired": 0,
   "links_checked": 60,
-  "removed_dead_links": 0,
+  "removed_dead_links": 2,
   "new_this_run": 7,
-  "open_total": 360,
+  "open_total": 365,
   "detection_latency": {
-    "median_minutes": 1294.8,
-    "sample_size": 34,
+    "median_minutes": 1078.5,
+    "sample_size": 41,
     "window_days": 7
   }
 }
