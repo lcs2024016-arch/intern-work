@@ -25924,7 +25924,7 @@
     "ats": "smartrecruiters"
   },
   {
-    "name": "Sambanova Systems",
+    "name": "SambaNova Systems",
     "slug": "sambanovasystems",
     "ats": "greenhouse"
   },
@@ -27689,6 +27689,11 @@
   {
     "name": "Spacial AI",
     "slug": "spacial",
+    "ats": "ashby"
+  },
+  {
+    "name": "Spade",
+    "slug": "spade",
     "ats": "ashby"
   },
   {
