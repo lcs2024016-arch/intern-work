@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T03:01:45Z",
-  "duration_seconds": 487.6,
-  "companies_total": 6000,
+  "generated_at": "2026-12-06T11:23:31Z",
+  "duration_seconds": 714.8,
+  "companies_total": 6001,
   "companies_by_source": {
     "greenhouse": 1336,
     "lever": 504,
     "smartrecruiters": 898,
     "workable": 258,
-    "ashby": 969,
+    "ashby": 970,
     "recruitee": 2,
     "workday": 1695,
     "oracle": 155,
@@ -31,48 +31,50 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 478,
-  "fetched_ok": 5512,
-  "fetch_errors": 10,
+  "quarantined": 402,
+  "fetched_ok": 5510,
+  "fetch_errors": 89,
   "errors_by_source": {
-    "ashby": 4,
-    "greenhouse": 1,
-    "workable": 5
+    "greenhouse": 17,
+    "ashby": 11,
+    "rippling": 2,
+    "lever": 2,
+    "workable": 57
   },
-  "fetch_success_rate": 0.998,
-  "roles_matched": 122,
-  "roles_cycle_inferred": 113,
+  "fetch_success_rate": 0.984,
+  "roles_matched": 121,
+  "roles_cycle_inferred": 112,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 46,
+  "dropped_offcycle_by_text": 48,
   "roles_by_source": {
     "ashby": 3,
     "greenhouse": 7,
-    "interndoor": 95,
+    "interndoor": 94,
     "ypatodkar": 13,
     "unstop": 4
   },
   "roles_by_cycle": {
-    "Summer 2027": 121,
+    "Summer 2027": 120,
     "Term Unconfirmed": 1
   },
   "roles_by_category": {
     "Software": 65,
     "Data & ML/AI": 41,
-    "Other": 16
+    "Other": 15
   },
   "roles_by_region": {
-    "India": 104,
+    "India": 103,
     "Remote": 18
   },
   "posted_date_coverage": 0.967,
-  "enriched_this_run": 18,
+  "enriched_this_run": 17,
   "enrichment_detail_fetches": 0,
-  "purged_this_run": 3,
+  "purged_this_run": 1,
   "dates_repaired": 0,
   "links_checked": 60,
-  "removed_dead_links": 1,
-  "new_this_run": 1,
-  "open_total": 367,
+  "removed_dead_links": 2,
+  "new_this_run": 0,
+  "open_total": 365,
   "detection_latency": {
     "median_minutes": 1078.5,
     "sample_size": 47,

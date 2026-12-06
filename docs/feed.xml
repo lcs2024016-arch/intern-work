@@ -4,7 +4,7 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-06T03:01:45Z</updated>
+  <updated>2026-12-06T11:23:31Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
     <title>Labcorp — Data Programming Intern</title>
@@ -37,7 +37,7 @@
     <updated>2026-12-05T21:19:14Z</updated>
     <summary>Pune Division, Maharashtra, India, On-site · Software · Summer 2027</summary>
   </entry>  <entry>
-    <title>Sambanova Systems — Cloud Platform Engineer Intern (India)</title>
+    <title>SambaNova Systems — Cloud Platform Engineer Intern (India)</title>
     <link href="https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004" rel="alternate"/>
     <id>greenhouse:sambanovasystems:6271382004</id>
     <updated>2026-12-05T13:12:23Z</updated>
@@ -97,23 +97,11 @@
     <updated>2026-12-04T15:45:03Z</updated>
     <summary>Bengaluru, Karnataka, India · Other · Summer 2027</summary>
   </entry>  <entry>
-    <title>WEX — Software Development Trainee</title>
-    <link href="https://careers.wexinc.com/us/en/job/WEXWEXUSR22753EXTERNALENUS/Software-Development-Trainee?utm_source=interndoor&amp;utm_medium=phenom-feeds&amp;ref=interndoor" rel="alternate"/>
-    <id>interndoor:4498514932</id>
-    <updated>2026-12-04T15:45:03Z</updated>
-    <summary>India · Software · Summer 2027</summary>
-  </entry>  <entry>
     <title>CAST — Full Stack Intern</title>
     <link href="https://www.linkedin.com/jobs/view/4498523641/" rel="alternate"/>
     <id>interndoor:4498523641</id>
     <updated>2026-12-04T15:45:03Z</updated>
     <summary>Greater Bengaluru Area · Software · Summer 2027</summary>
-  </entry>  <entry>
-    <title>WEX — Software Development Trainee-1</title>
-    <link href="https://careers.wexinc.com/us/en/job/WEXWEXUSR22754EXTERNALENUS/Software-Development-Trainee-1?utm_source=interndoor&amp;utm_medium=phenom-feeds&amp;ref=interndoor" rel="alternate"/>
-    <id>interndoor:4498534647</id>
-    <updated>2026-12-04T15:45:03Z</updated>
-    <summary>Bengaluru, Karnataka, India · Software · Summer 2027</summary>
   </entry>  <entry>
     <title>Subspace — Software Development Internship in Bangalore</title>
     <link href="https://www.linkedin.com/jobs/view/4495749527/" rel="alternate"/>
@@ -306,5 +294,17 @@
     <id>interndoor:ats:greenhouse:rubrik:8413157</id>
     <updated>2026-11-26T16:47:22Z</updated>
     <summary>Bangalore, On-site · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Arthrex — Data Engineer Intern</title>
+    <link href="https://arthrexindia.keka.com/careers/jobdetails/171729?ref=interndoor" rel="alternate"/>
+    <id>interndoor:ats:keka:arthrexindia:171729</id>
+    <updated>2026-11-26T16:47:22Z</updated>
+    <summary>Pune, MH, India, Hybrid · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Wayfair — Machine Learning Intern</title>
+    <link href="https://wayfair.avature.net/en_US/careers?folderId=21687&amp;src=interndoor&amp;ref=interndoor" rel="alternate"/>
+    <id>interndoor:4495209952</id>
+    <updated>2026-11-26T06:07:47Z</updated>
+    <summary>Bengaluru, Karnataka, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
   </entry>
 </feed>

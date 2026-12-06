@@ -1,9 +1,9 @@
 {
-  "total": 5999,
+  "total": 6000,
   "by_ats": {
     "workday": 1695,
     "greenhouse": 1336,
-    "ashby": 969,
+    "ashby": 970,
     "smartrecruiters": 898,
     "lever": 504,
     "workable": 258,
@@ -25954,7 +25954,7 @@
       "ats": "smartrecruiters"
     },
     {
-      "name": "Sambanova Systems",
+      "name": "SambaNova Systems",
       "slug": "sambanovasystems",
       "ats": "greenhouse"
     },
@@ -27719,6 +27719,11 @@
     {
       "name": "Spacial AI",
       "slug": "spacial",
+      "ats": "ashby"
+    },
+    {
+      "name": "Spade",
+      "slug": "spade",
       "ats": "ashby"
     },
     {
