@@ -1,5 +1,34 @@
 [
   {
+    "id": "interndoor:4496402752",
+    "company": "Flam",
+    "title": "Artificial Intelligence Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Bengaluru, Karnataka, India, On-site",
+    "url": "https://www.linkedin.com/jobs/view/4496402752/",
+    "posted_at": "2026-12-06",
+    "first_seen_at": "2026-12-06T19:50:05Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "python",
+      "llms",
+      "prompt engineering",
+      "rest apis",
+      "git"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4497701984",
     "company": "Labcorp",
     "title": "Data Programming Intern",
@@ -505,6 +534,35 @@
       "git",
       "rest apis",
       "microservices"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "interndoor:ats:workday:proofpoint:wd5:proofpointcareers:R15075",
+    "company": "Proofpoint",
+    "title": "AI Research Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Hyderabad, India",
+    "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Hyderabad-India/AI-Research-Intern_R15075?ref=interndoor",
+    "posted_at": "2026-12-03",
+    "first_seen_at": "2026-12-06T19:50:05Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "Artificial Intelligence/Computer Science",
+    "experience": null,
+    "skills": [
+      "agentic ai",
+      "llms",
+      "cybersecurity",
+      "ai research",
+      "system design"
     ],
     "source": "interndoor",
     "scope": "india"
@@ -1389,6 +1447,35 @@
     "scope": "india"
   },
   {
+    "id": "interndoor:4494495492",
+    "company": "Wabtec Corporation",
+    "title": "Software Development Trainee",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4494495492/",
+    "posted_at": "2026-11-25",
+    "first_seen_at": "2026-12-06T19:50:05Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "java",
+      "kotlin",
+      "angular",
+      "rust",
+      "sql"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4495209952",
     "company": "Wayfair",
     "title": "Machine Learning Intern",
@@ -1443,36 +1530,6 @@
       "Terraform"
     ],
     "source": "greenhouse",
-    "scope": "india"
-  },
-  {
-    "id": "interndoor:4493082989",
-    "company": "Menstrupedia",
-    "title": "PHP Laravel Developer Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Ahmedabad, Gujarat, India",
-    "url": "https://www.linkedin.com/jobs/view/4493082989/",
-    "posted_at": "2026-11-25",
-    "first_seen_at": "2026-11-25T15:20:44Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "php",
-      "laravel",
-      "mysql",
-      "html",
-      "css",
-      "javascript"
-    ],
-    "source": "interndoor",
     "scope": "india"
   },
   {
@@ -2483,6 +2540,33 @@
     "scope": "india"
   },
   {
+    "id": "interndoor:ats:oraclecloud:icfcjb.fa.ocs.oraclecloud.com:127944",
+    "company": "Honeywell",
+    "title": "Software Engineering Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bengaluru, Karnataka, India, On-site",
+    "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/127944?ref=interndoor",
+    "posted_at": "2026-11-18",
+    "first_seen_at": "2026-12-06T19:50:05Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "Bachelors",
+    "experience": null,
+    "skills": [
+      "java",
+      "python",
+      "c++"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:ats:workday:zebra:wd501:Zebra_careers:JR104100",
     "company": "Zebra Technologies",
     "title": "Software Engineering Intern",
@@ -3430,6 +3514,29 @@
     "scope": "india"
   },
   {
+    "id": "interndoor:ats:oraclecloud:ibqbjb.fa.ocs.oraclecloud.com:161176",
+    "company": "Honeywell",
+    "title": "AI Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Bengaluru, Karnataka, India, On-site",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/161176?ref=interndoor",
+    "posted_at": "2026-11-12",
+    "first_seen_at": "2026-12-06T19:50:05Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:ats:keka:enveu:169958",
     "company": "Enveu",
     "title": "Full-Stack Developer Intern",
@@ -3859,6 +3966,35 @@
     "scope": "india"
   },
   {
+    "id": "interndoor:4489488392",
+    "company": "Sigmoid",
+    "title": "DE Intern + SDE Trainee - Off Campus Hiring 2026",
+    "season": "Fall 2026",
+    "season_inferred": false,
+    "category": "Other",
+    "region": "India",
+    "location": "Bengaluru, Karnataka, India, On-site",
+    "url": "https://grnh.se/xa4rodid2us?ref=interndoor",
+    "posted_at": "2026-11-10",
+    "first_seen_at": "2026-12-06T19:50:05Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "Git",
+      "AWS",
+      "GCP"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "ypatodkar:hook:hook_ashby_d95c6fa3-68b3-4ad4-b228-f44228a4f2c6",
     "company": "Hook",
     "title": "Machine Learning Engineering Intern, Recommendation Systems",
@@ -4173,6 +4309,36 @@
       "debugging"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916",
+    "company": "Revvity",
+    "title": "Intern - Software Developer",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Mumbai",
+    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916",
+    "posted_at": "2026-11-05T00:00:00Z",
+    "first_seen_at": "2026-11-05T07:41:31Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "Django",
+      "Linux",
+      "Git"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {

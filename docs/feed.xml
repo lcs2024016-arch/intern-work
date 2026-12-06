@@ -4,9 +4,15 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-06T11:23:31Z</updated>
+  <updated>2026-12-06T19:50:05Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
+    <title>Flam — Artificial Intelligence Intern</title>
+    <link href="https://www.linkedin.com/jobs/view/4496402752/" rel="alternate"/>
+    <id>interndoor:4496402752</id>
+    <updated>2026-12-06T19:50:05Z</updated>
+    <summary>Bengaluru, Karnataka, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
     <title>Labcorp — Data Programming Intern</title>
     <link href="https://careers.labcorp.com/intern-data-programming/job/2637605?source=interndoor&amp;utm_source=interndoor&amp;ref=interndoor" rel="alternate"/>
     <id>interndoor:4497701984</id>
@@ -114,6 +120,12 @@
     <id>interndoor:4495783308</id>
     <updated>2026-12-04T07:05:41Z</updated>
     <summary>Pune/Pimpri-Chinchwad Area · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Proofpoint — AI Research Intern</title>
+    <link href="https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Hyderabad-India/AI-Research-Intern_R15075?ref=interndoor" rel="alternate"/>
+    <id>interndoor:ats:workday:proofpoint:wd5:proofpointcareers:R15075</id>
+    <updated>2026-12-06T19:50:05Z</updated>
+    <summary>Hyderabad, India · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
     <title>Proofpoint — AI Research Intern</title>
     <link href="https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075?source=interndoor&amp;ref=interndoor" rel="alternate"/>
@@ -294,17 +306,5 @@
     <id>interndoor:ats:greenhouse:rubrik:8413157</id>
     <updated>2026-11-26T16:47:22Z</updated>
     <summary>Bangalore, On-site · Software · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Arthrex — Data Engineer Intern</title>
-    <link href="https://arthrexindia.keka.com/careers/jobdetails/171729?ref=interndoor" rel="alternate"/>
-    <id>interndoor:ats:keka:arthrexindia:171729</id>
-    <updated>2026-11-26T16:47:22Z</updated>
-    <summary>Pune, MH, India, Hybrid · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Wayfair — Machine Learning Intern</title>
-    <link href="https://wayfair.avature.net/en_US/careers?folderId=21687&amp;src=interndoor&amp;ref=interndoor" rel="alternate"/>
-    <id>interndoor:4495209952</id>
-    <updated>2026-11-26T06:07:47Z</updated>
-    <summary>Bengaluru, Karnataka, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
   </entry>
 </feed>
