@@ -3105,6 +3105,34 @@
     "scope": "india"
   },
   {
+    "id": "interndoor:4491504755",
+    "company": "Honeywell Technologies",
+    "title": "Intern Bachelors Cyber Sec",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Other",
+    "region": "India",
+    "location": "Bengaluru, Karnataka, India, On-site",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/162490/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor",
+    "posted_at": "2026-11-16",
+    "first_seen_at": "2026-12-06T03:01:45Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "Bachelors",
+    "experience": null,
+    "skills": [
+      "risk assessment",
+      "vulnerability scanning",
+      "security policies",
+      "compliance activities"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4489767043",
     "company": "LSEG",
     "title": "AI/ML Intern",
@@ -4209,35 +4237,6 @@
       "version control",
       "testing",
       "debugging"
-    ],
-    "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "interndoor:4486347554",
-    "company": "Haptik",
-    "title": "Security Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Other",
-    "region": "India",
-    "location": "Mumbai, Maharashtra, India",
-    "url": "https://www.linkedin.com/jobs/view/4486347554/",
-    "posted_at": "2026-11-04",
-    "first_seen_at": "2026-12-02T06:35:28Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "MBA",
-    "experience": null,
-    "skills": [
-      "iso 27001",
-      "soc 2",
-      "ms excel",
-      "powerpoint",
-      "word"
     ],
     "source": "interndoor",
     "scope": "india"
@@ -8105,34 +8104,6 @@
       "objective c"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:ancestry:/job/Remote/Applied-AI-Science-Co-op---Embedding-models-and-Personalization_R003442",
-    "company": "Ancestry",
-    "title": "AI Discovery Co-Op - Agentic Personalization",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "Remote",
-    "location": "Remote",
-    "url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Applied-AI-Science-Co-op---Embedding-models-and-Personalization_R003442",
-    "posted_at": "2026-10-06T00:00:00Z",
-    "first_seen_at": "2026-10-15T12:17:24Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "PyTorch",
-      "LLMs"
-    ],
-    "source": "workday",
     "scope": "india"
   },
   {

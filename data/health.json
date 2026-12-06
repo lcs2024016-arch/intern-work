@@ -10,8 +10,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/6sense?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:abaka": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T21:19:14Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-06T03:01:45Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/abaka?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:accelya": {
@@ -75,8 +75,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/browserbase?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-"
   },
   "ashby:c898d712-c4ab-4157-954a-5df226a781e2": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-04T23:03:49Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-06T03:01:45Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/c898d712-c4ab-4157-954a-5df226a781e2?includeCompensation=true'\nFor more information check: https://"
   },
   "ashby:candidate": {
@@ -110,8 +110,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/conductorone?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en"
   },
   "ashby:cursor": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-04T23:03:49Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-06T03:01:45Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:dosespot": {
@@ -455,8 +455,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/the?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
   },
   "ashby:the-robotics-company": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T13:12:23Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-06T03:01:45Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/the-robotics-company?includeCompensation=true'\nFor more information check: https://developer.mozill"
   },
   "ashby:tilderesearch": {
@@ -565,8 +565,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/apna/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:apolloio": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T13:12:23Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-06T03:01:45Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/apolloio/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40"
   },
   "greenhouse:appliedintuition": {
@@ -1715,18 +1715,18 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/focusrite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   "workable:helical": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T21:19:14Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-06T03:01:45Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/helical/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   "workable:hirehawk": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T13:12:23Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-06T03:01:45Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/hirehawk/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "workable:hokali": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T13:12:23Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-06T03:01:45Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/hokali/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
   },
   "workable:homey": {
@@ -1865,8 +1865,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/mistywest/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   "workable:monarch-quantum": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T13:12:23Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-06T03:01:45Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/monarch-quantum/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workable:motia": {
@@ -1980,8 +1980,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/oxford-quantum-circuits-8/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   "workable:pacific-defense": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-05T13:12:23Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-06T03:01:45Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/pacific-defense/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workable:palona": {
