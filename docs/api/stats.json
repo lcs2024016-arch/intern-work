@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T00:22:49Z",
-  "duration_seconds": 599.1,
+  "generated_at": "2026-12-08T11:38:17Z",
+  "duration_seconds": 491.0,
   "companies_total": 6001,
   "companies_by_source": {
     "greenhouse": 1336,
@@ -31,27 +31,25 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 460,
+  "quarantined": 484,
   "fetched_ok": 5508,
-  "fetch_errors": 33,
+  "fetch_errors": 9,
   "errors_by_source": {
-    "greenhouse": 11,
-    "ashby": 6,
-    "workable": 13,
-    "lever": 3
-  },
-  "fetch_success_rate": 0.994,
-  "roles_matched": 124,
-  "roles_cycle_inferred": 112,
-  "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 44,
-  "roles_by_source": {
-    "workday": 2,
-    "smartrecruiters": 1,
     "ashby": 3,
-    "greenhouse": 8,
+    "greenhouse": 4,
+    "workable": 2
+  },
+  "fetch_success_rate": 0.998,
+  "roles_matched": 124,
+  "roles_cycle_inferred": 113,
+  "dropped_no_year_in_title": 0,
+  "dropped_offcycle_by_text": 45,
+  "roles_by_source": {
+    "ashby": 3,
+    "greenhouse": 9,
     "interndoor": 94,
-    "ypatodkar": 12,
+    "ypatodkar": 13,
+    "workday": 1,
     "unstop": 4
   },
   "roles_by_cycle": {
@@ -60,26 +58,26 @@
     "Fall 2026": 1
   },
   "roles_by_category": {
-    "Data & ML/AI": 41,
     "Software": 67,
+    "Data & ML/AI": 41,
     "Other": 16
   },
   "roles_by_region": {
-    "Remote": 19,
-    "India": 105
+    "India": 106,
+    "Remote": 18
   },
-  "posted_date_coverage": 0.966,
-  "enriched_this_run": 25,
-  "enrichment_detail_fetches": 1,
-  "purged_this_run": 6,
+  "posted_date_coverage": 0.967,
+  "enriched_this_run": 21,
+  "enrichment_detail_fetches": 2,
+  "purged_this_run": 2,
   "dates_repaired": 0,
   "links_checked": 60,
   "removed_dead_links": 0,
-  "new_this_run": 9,
-  "open_total": 387,
+  "new_this_run": 5,
+  "open_total": 389,
   "detection_latency": {
     "median_minutes": 1383.8,
-    "sample_size": 42,
+    "sample_size": 47,
     "window_days": 7
   }
 }
