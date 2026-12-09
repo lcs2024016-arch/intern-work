@@ -1,12 +1,12 @@
 {
-  "total": 6013,
+  "total": 6020,
   "by_ats": {
-    "workday": 1698,
-    "greenhouse": 1342,
-    "ashby": 973,
+    "workday": 1699,
+    "greenhouse": 1344,
+    "ashby": 975,
     "smartrecruiters": 898,
-    "lever": 504,
-    "workable": 259,
+    "lever": 505,
+    "workable": 260,
     "oracle": 155,
     "rippling": 114,
     "linkedin": 12,
@@ -337,6 +337,11 @@
     {
       "name": "Abridge",
       "slug": "abridge",
+      "ats": "ashby"
+    },
+    {
+      "name": "Absci",
+      "slug": "absci",
       "ats": "ashby"
     },
     {
@@ -690,6 +695,11 @@
     {
       "name": "Adyen",
       "slug": "adyen",
+      "ats": "greenhouse"
+    },
+    {
+      "name": "Aechelon Technology",
+      "slug": "aechelontechnology",
       "ats": "greenhouse"
     },
     {
@@ -5416,6 +5426,13 @@
       "ats": "workday",
       "wd": "wd3",
       "site": "Enterprise_External_Careers_Site"
+    },
+    {
+      "name": "Canalbarge",
+      "slug": "canalbarge",
+      "ats": "workday",
+      "wd": "wd5",
+      "site": "cbc"
     },
     {
       "name": "Candescent",
@@ -12650,6 +12667,11 @@
       "name": "GeoComply",
       "slug": "geocomply-2",
       "ats": "lever"
+    },
+    {
+      "name": "Geoprobe Systems",
+      "slug": "geoprobe",
+      "ats": "workable"
     },
     {
       "name": "Georgetown University",
@@ -24428,6 +24450,11 @@
       "ats": "ashby"
     },
     {
+      "name": "Quantum Space",
+      "slug": "quantumspacellc",
+      "ats": "greenhouse"
+    },
+    {
       "name": "Quantum Workplace",
       "slug": "quantumworkplace",
       "ats": "lever"
@@ -29495,6 +29522,11 @@
       "ats": "greenhouse"
     },
     {
+      "name": "The American Housing Corporation",
+      "slug": "american-housing",
+      "ats": "ashby"
+    },
+    {
       "name": "The Andersons",
       "slug": "andersonsinc",
       "ats": "workday",
@@ -32081,6 +32113,11 @@
       "ats": "oracle",
       "host": "etgi.fa.us8.oraclecloud.com",
       "site": "CX_4005"
+    },
+    {
+      "name": "Virginia Green",
+      "slug": "virginiagreen",
+      "ats": "lever"
     },
     {
       "name": "Viridien",
