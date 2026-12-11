@@ -178,6 +178,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "_nology",
+    "slug": "nology",
+    "ats": "workable"
+  },
+  {
     "name": "A Thinking Ape",
     "slug": "athinkingape",
     "ats": "greenhouse"
@@ -3703,6 +3708,11 @@
   {
     "name": "Base Power",
     "slug": "base-power",
+    "ats": "ashby"
+  },
+  {
+    "name": "Basecamp Research",
+    "slug": "basecamp-research",
     "ats": "ashby"
   },
   {
@@ -12365,6 +12375,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Gauntlet Networks",
+    "slug": "gauntlet",
+    "ats": "lever"
+  },
+  {
     "name": "GCM Grosvenor",
     "slug": "gcmgrosvenor",
     "ats": "greenhouse"
@@ -12597,6 +12612,11 @@
     "name": "Genius AI",
     "slug": "geniusai",
     "ats": "ashby"
+  },
+  {
+    "name": "Genius Sports",
+    "slug": "geniussports",
+    "ats": "greenhouse"
   },
   {
     "name": "GenLogs",
@@ -26207,7 +26227,7 @@
     "ats": "ashby"
   },
   {
-    "name": "Sas",
+    "name": "SAS",
     "slug": "sas",
     "ats": "greenhouse"
   },
@@ -26278,7 +26298,7 @@
     "ats": "smartrecruiters"
   },
   {
-    "name": "scaler",
+    "name": "Scaler",
     "slug": "scaler",
     "ats": "ashby"
   },
@@ -30206,6 +30226,11 @@
     "site": "TopgolfCareers"
   },
   {
+    "name": "Topline Pro",
+    "slug": "topline-pro",
+    "ats": "ashby"
+  },
+  {
     "name": "Toppan",
     "slug": "toppan",
     "ats": "workday",
@@ -32984,6 +33009,11 @@
     "name": "Wing Assistant",
     "slug": "getwingapp",
     "ats": "lever"
+  },
+  {
+    "name": "Winklevoss Capital",
+    "slug": "winklevosscapital",
+    "ats": "ashby"
   },
   {
     "name": "Winlandfoods",
