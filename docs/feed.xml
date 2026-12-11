@@ -4,20 +4,20 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-11T04:25:31Z</updated>
+  <updated>2026-12-11T21:45:35Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
+    <title>Netcore — Cybersecurity Intern</title>
+    <link href="https://forms.gle/5hTsucnaNNUoeQxe6?ref=interndoor" rel="alternate"/>
+    <id>interndoor:4500140135</id>
+    <updated>2026-12-11T21:45:35Z</updated>
+    <summary>Mumbai, Maharashtra, India, On-site · Other · Summer 2027</summary>
+  </entry>  <entry>
     <title>Ancestry — AI Discovery Co-Op - Agentic Personalization</title>
     <link href="https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511" rel="alternate"/>
     <id>workday:ancestry:/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511</id>
     <updated>2026-12-11T04:25:31Z</updated>
     <summary>Remote · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Honeywell — Intern Bachelors Embedded Eng</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163665" rel="alternate"/>
-    <id>oracle:ibqbjb.fa.ocs.oraclecloud.com:163665</id>
-    <updated>2026-12-11T04:25:31Z</updated>
-    <summary>Bengaluru, Karnataka, India · Software · Summer 2027</summary>
   </entry>  <entry>
     <title>Qualcomm — Software Engineering Intern</title>
     <link href="https://careers.qualcomm.com/careers/job/446719785836?hl=en-US&amp;utm_source=interndoor&amp;domain=qualcomm.com&amp;source=APPLICANT_SOURCE-6-2&amp;ref=interndoor" rel="alternate"/>
@@ -126,12 +126,6 @@
     <id>interndoor:ats:workday:uniphore:wd503:Uniphore:JR101257</id>
     <updated>2026-12-08T23:03:21Z</updated>
     <summary>India - Bangalore, On-site · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Scopely — Intern - QA Engineer - Royal Lounge Casino</title>
-    <link href="https://job-boards.greenhouse.io/scopely/jobs/5448997008?gh_jid=5448997008" rel="alternate"/>
-    <id>greenhouse:scopely:5448997008</id>
-    <updated>2026-12-08T11:38:17Z</updated>
-    <summary>IN - Bangalore, India · Software · Summer 2027</summary>
   </entry>  <entry>
     <title>Baxter International Inc. — Software Engineer Intern</title>
     <link href="https://jobs.baxter.com/job/-/-/152/104291153536?source=interndoor&amp;ref=interndoor" rel="alternate"/>
@@ -306,5 +300,11 @@
     <id>interndoor:4497519886</id>
     <updated>2026-12-04T15:45:03Z</updated>
     <summary>Chennai, Tamil Nadu, India · Other · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Blue Machines AI — QA Intern</title>
+    <link href="https://www.linkedin.com/jobs/view/4498502975/" rel="alternate"/>
+    <id>interndoor:4498502975</id>
+    <updated>2026-12-04T15:45:03Z</updated>
+    <summary>Bengaluru, Karnataka, India · Other · Summer 2027</summary>
   </entry>
 </feed>

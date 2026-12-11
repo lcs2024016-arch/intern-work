@@ -1,5 +1,34 @@
 [
   {
+    "id": "interndoor:4500140135",
+    "company": "Netcore",
+    "title": "Cybersecurity Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Other",
+    "region": "India",
+    "location": "Mumbai, Maharashtra, India, On-site",
+    "url": "https://forms.gle/5hTsucnaNNUoeQxe6?ref=interndoor",
+    "posted_at": "2026-12-11",
+    "first_seen_at": "2026-12-11T21:45:35Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.E./B.Tech/B.Sc. IT/BCA/MCA",
+    "experience": null,
+    "skills": [
+      "iso 27001",
+      "soc 2",
+      "gdpr",
+      "dpdpa",
+      "cis v8"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "workday:ancestry:/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511",
     "company": "Ancestry",
     "title": "AI Discovery Co-Op - Agentic Personalization",
@@ -25,29 +54,6 @@
       "LLMs"
     ],
     "source": "workday",
-    "scope": "india"
-  },
-  {
-    "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:163665",
-    "company": "Honeywell",
-    "title": "Intern Bachelors Embedded Eng",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Bengaluru, Karnataka, India",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163665",
-    "posted_at": "2026-12-10",
-    "first_seen_at": "2026-12-11T04:25:31Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [],
-    "source": "oracle",
     "scope": "india"
   },
   {
@@ -226,7 +232,7 @@
     "url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269",
     "posted_at": "2026-12-09T17:14:48.495+00:00",
     "first_seen_at": "2026-12-11T04:25:31Z",
-    "salary": "$30/hr",
+    "salary": null,
     "stipend": null,
     "estimated_stipend": null,
     "estimated_ctc": null,
@@ -552,29 +558,6 @@
       "slms"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "greenhouse:scopely:5448997008",
-    "company": "Scopely",
-    "title": "Intern - QA Engineer - Royal Lounge Casino",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "IN - Bangalore, India",
-    "url": "https://job-boards.greenhouse.io/scopely/jobs/5448997008?gh_jid=5448997008",
-    "posted_at": "2026-12-08T00:04:47-05:00",
-    "first_seen_at": "2026-12-08T11:38:17Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [],
-    "source": "greenhouse",
     "scope": "india"
   },
   {

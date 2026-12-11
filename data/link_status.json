@@ -1,4 +1,10 @@
 {
+  "greenhouse:scopely:5448997008": {
+    "checked_at": "2026-12-11T21:45:35Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://job-boards.greenhouse.io/scopely/jobs/5448997008?gh_jid=5448997008"
+  },
   "instahyre:algouniversity:444755": {
     "checked_at": "2026-12-10T11:09:31Z",
     "status": 200,
@@ -41,8 +47,14 @@
     "strikes": 0,
     "url": "https://www.instahyre.com/job-447008-angular-developer-intern-internship-at-sstpath-bangalore-hyderabad/"
   },
+  "instahyre:travelomore:578756": {
+    "checked_at": "2026-12-11T21:45:35Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://www.instahyre.com/job-578756-agentic-ai-app-development-intern-internship-at-travelomore-work-from-home/"
+  },
   "instahyre:truecaller:445808": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.instahyre.com/job-445808-developer-relations-intern-internship-at-truecaller-gurgaon/"
@@ -72,13 +84,13 @@
     "url": "https://kaleris.wd501.myworkdayjobs.com/kaleris_careers/job/Chennai/Associate-Quality-Assurance-Engineer---Intern_R-100638?source=interndoor&ref=interndoor"
   },
   "interndoor:4467851191": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://signzy.keka.com/careers/jobdetails/134560"
   },
   "interndoor:4468619421": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://forms.gle/41wc4FuucfJPFNuc7"
@@ -90,7 +102,7 @@
     "url": "https://gonoise.freshteam.com/jobs/-hs4EpEaiVCR/intern-qa?ft_source=2000003042&ft_medium=2000008269"
   },
   "interndoor:4468839939": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-bangalore-at-simple-energy-private-limited1789621181/?utm_campaign=linkedin_d2002&utm_source=Linkedin_Partnership"
@@ -222,7 +234,7 @@
     "url": "https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=134098&source=interndoor&ref=interndoor"
   },
   "interndoor:4476801160": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://tally.so/r/jadZQ1?ref=interndoor"
@@ -318,7 +330,7 @@
     "url": "https://careers.cargill.com/en/job/-/-/23251/102151489392?ref=interndoor"
   },
   "interndoor:4478617197": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://careers.cargill.com/en/job/-/-/23251/102151490160?ref=interndoor"
@@ -408,13 +420,13 @@
     "url": "https://easyapply.jobs/r/FHXtGGF27qsSiF4oyfkH?ref=interndoor"
   },
   "interndoor:4479404245": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Data-Science-Intern/215937?source=interndoor&ref=interndoor"
   },
   "interndoor:4479406191": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://jobs.ea.com/en_US/careers/JobDetail/JAVA-Software-Engineer-Intern/215938?source=interndoor&ref=interndoor"
@@ -444,19 +456,19 @@
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/159836/?utm_medium=jobboard&utm_source=linkedin"
   },
   "interndoor:4480042687": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern/215941?source=interndoor&ref=interndoor"
   },
   "interndoor:4480047597": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern/215948?source=interndoor&ref=interndoor"
   },
   "interndoor:4480049386": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern/215949?source=interndoor&ref=interndoor"
@@ -486,13 +498,13 @@
     "url": "https://internshala.com/internship/detail/ai-video-creator-internship-in-bangalore-at-bitespeed1792143876/?utm_campaign=interndoor&utm_source=interndoor&ref=interndoor"
   },
   "interndoor:4480665883": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://jobs.tuvsud.com/job/Intern-Trainee-Automation-Engineer/8164-en_US?src=interndoor&ref=interndoor"
   },
   "interndoor:4480666817": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://jobs.tuvsud.com/job/Intern-Trainee-AILow-Code-Developer/8163-en_US?src=interndoor&ref=interndoor"
@@ -510,7 +522,7 @@
     "url": "https://careers.atkinsrealis.com/en/jobs/data-science-intern-r-165210?utm_source=linkedin_feed"
   },
   "interndoor:4480994171": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://zycus.talismatic.com/jobs/J535JAQAI?ref=interndoor"
@@ -528,25 +540,25 @@
     "url": "https://jobs.ea.com/en_US/careers/JobDetail/JAVA-Software-Engineer-Intern/215940?source=interndoor&ref=interndoor"
   },
   "interndoor:4482127709": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 403,
     "strikes": 0,
     "url": "https://wayfair.avature.net/en_US/careers?folderId=20829&src=LinkedIn_Job_Slots"
   },
   "interndoor:4482463755": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/160473/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor"
   },
   "interndoor:4482477402": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/159821/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor"
   },
   "interndoor:4482477404": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/160476/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor"
@@ -564,13 +576,13 @@
     "url": "https://jobs.iqvia.com/jobs/R1567860-1?source=interndoor&amp;utm_source=interndoor&amp;utm_medium=job_posting&ref=interndoor"
   },
   "interndoor:4483345175": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/160494/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor"
   },
   "interndoor:4483355003": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/160492/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor"
@@ -588,7 +600,7 @@
     "url": "https://onehealthineers.wd3.myworkdayjobs.com/en-US/SHSJB/job/PUN-MIC-T-4/AI-Apprentice_R-29719?source=interndoor&ref=interndoor"
   },
   "interndoor:4483510555": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 403,
     "strikes": 0,
     "url": "https://wayfair.avature.net/en_US/careers?folderId=20829&src=interndoor&ref=interndoor"
@@ -702,7 +714,7 @@
     "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/127410/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor"
   },
   "interndoor:4486710208": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_src=vElAfp&src=interndoor&ref=interndoor"
@@ -804,7 +816,7 @@
     "url": "https://www.linkedin.com/jobs/view/4490435985/"
   },
   "interndoor:4490661501": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://hire.techolution.com/video-resume?role=de0c52fc-31d2-4afc-8777-98047c5e187d&ref=interndoor"
@@ -820,6 +832,12 @@
     "status": 200,
     "strikes": 0,
     "url": "https://internshala.com/internship/detail/ai-ml-engineer-internship-in-delhi-at-isourse1794546017/?utm_campaign=interndoor&utm_source=interndoor&ref=interndoor"
+  },
+  "interndoor:4491166250": {
+    "checked_at": "2026-12-11T21:45:35Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://signzy.keka.com/careers/jobdetails/134560?ref=interndoor"
   },
   "interndoor:4491255989": {
     "checked_at": "2026-12-09T23:09:17Z",
@@ -995,6 +1013,12 @@
     "strikes": 0,
     "url": "https://www.foxcareers.com/Search/JobDetail/R50034390?source=interndoor&ref=interndoor"
   },
+  "interndoor:4496402752": {
+    "checked_at": "2026-12-11T21:45:35Z",
+    "status": 429,
+    "strikes": 0,
+    "url": "https://www.linkedin.com/jobs/view/4496402752/"
+  },
   "interndoor:4496461105": {
     "checked_at": "2026-12-11T04:25:31Z",
     "status": 404,
@@ -1031,6 +1055,12 @@
     "strikes": 0,
     "url": "https://careers.westpharma.com/job/Bengaluru-Graduate-Intern%252C-D&T%252C-AI-Solutions-KA/1445878133/?utm_source=interndoor&utm_medium=referrer&jobPipeline=interndoor&ref=interndoor"
   },
+  "interndoor:4497701984": {
+    "checked_at": "2026-12-11T21:45:35Z",
+    "status": 404,
+    "strikes": 1,
+    "url": "https://careers.labcorp.com/intern-data-programming/job/2637605?source=interndoor&utm_source=interndoor&ref=interndoor"
+  },
   "interndoor:4497718258": {
     "checked_at": "2026-12-11T04:25:31Z",
     "status": 404,
@@ -1054,6 +1084,18 @@
     "status": 403,
     "strikes": 0,
     "url": "https://wayfair.avature.net/en_US/careers?folderId=21977&src=interndoor&ref=interndoor"
+  },
+  "interndoor:4498377144": {
+    "checked_at": "2026-12-11T21:45:35Z",
+    "status": 410,
+    "strikes": 1,
+    "url": "https://careers.adobe.com/us/en/job/ADOBUSR173956EXTERNALENUS/Apprentice-Tech?utm_source=interndoor&utm_medium=phenom-feeds&source=interndoor&ref=interndoor"
+  },
+  "interndoor:4498380867": {
+    "checked_at": "2026-12-11T21:45:35Z",
+    "status": 429,
+    "strikes": 0,
+    "url": "https://www.linkedin.com/jobs/view/4498380867/"
   },
   "interndoor:4498482710": {
     "checked_at": "2026-12-09T23:09:17Z",
@@ -1098,7 +1140,7 @@
     "url": "https://careers.bakerhughes.com/global/en/job/BAHUGLOBALR173143EXTERNALENGLOBAL/Trainee-AI-Engineer?utm_source=interndoor&utm_medium=phenom-feeds&ref=interndoor"
   },
   "interndoor:ats:eightfold:paypal.eightfold.ai:274923210258": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://paypal.eightfold.ai/careers/job/274923210258?ref=interndoor"
@@ -1122,13 +1164,13 @@
     "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735?ref=interndoor"
   },
   "interndoor:ats:greenhouse:rubrik:8166537": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 403,
     "strikes": 0,
     "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537&ref=interndoor"
   },
   "interndoor:ats:greenhouse:sigmoid:8927991002": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8927991002?ref=interndoor"
@@ -1140,7 +1182,7 @@
     "url": "https://stripe.com/jobs/search?gh_jid=8031833&ref=interndoor"
   },
   "interndoor:ats:greenhouse:towerresearchcapital:8143756": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.tower-research.com/open-positions/?gh_jid=8143756"
@@ -1152,7 +1194,7 @@
     "url": "https://decentro.keka.com/careers/jobdetails/26116?ref=interndoor"
   },
   "interndoor:ats:keka:discoverdollar:154642": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://discoverdollar.keka.com/careers/jobdetails/154642?ref=interndoor"
@@ -1164,7 +1206,7 @@
     "url": "https://discoverdollar.keka.com/careers/jobdetails/164757?ref=interndoor"
   },
   "interndoor:ats:keka:gokwik:163424": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://gokwik.keka.com/careers/jobdetails/163424?ref=interndoor"
@@ -1182,7 +1224,7 @@
     "url": "https://impactanalytics.keka.com/careers/jobdetails/92315?ref=interndoor"
   },
   "interndoor:ats:keka:signzy:138638": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://signzy.keka.com/careers/jobdetails/138638"
@@ -1236,8 +1278,8 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393556917520?ref=interndoor"
   },
   "interndoor:ats:nestack:neilp:cybersecurity-intern": {
-    "checked_at": "2026-12-08T23:03:21Z",
-    "status": 200,
+    "checked_at": "2026-12-11T21:45:35Z",
+    "status": null,
     "strikes": 0,
     "url": "https://neilp.nestack.ai/career/cybersecurity-intern?ref=interndoor"
   },
@@ -1248,7 +1290,7 @@
     "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12116?ref=interndoor"
   },
   "interndoor:ats:oraclecloud:egug.fa.us2.oraclecloud.com:26016525": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26016525?ref=interndoor"
@@ -1266,7 +1308,7 @@
     "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26011734?ref=interndoor"
   },
   "interndoor:ats:oraclecloud:iaaviz.fa.ocs.oraclecloud.com:7861": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://iaaviz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/7861?ref=interndoor"
@@ -1320,7 +1362,7 @@
     "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/127736?ref=interndoor"
   },
   "interndoor:ats:oraclecloud:icfcjb.fa.ocs.oraclecloud.com:127899": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/127899?ref=interndoor"
@@ -1344,7 +1386,7 @@
     "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/128594?ref=interndoor"
   },
   "interndoor:ats:oraclecloud:icfcjb.fa.ocs.oraclecloud.com:128735": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/128735?ref=interndoor"
@@ -1356,13 +1398,13 @@
     "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/128763?ref=interndoor"
   },
   "interndoor:ats:oraclecloud:icfcjb.fa.ocs.oraclecloud.com:129314": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/129314?ref=interndoor"
   },
   "interndoor:ats:oraclecloud:icfcjb.fa.ocs.oraclecloud.com:130102": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/130102?ref=interndoor"
@@ -1386,7 +1428,7 @@
     "url": "https://jobs.smartrecruiters.com/Konecranes/744000156291609?ref=interndoor"
   },
   "interndoor:ats:smartrecruiters:Wabtec:3743990016895925": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://jobs.smartrecruiters.com/Wabtec/3743990016895925?ref=interndoor"
@@ -1404,10 +1446,16 @@
     "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Technical-Data-Analyst-Intern_JR10449392?ref=interndoor"
   },
   "interndoor:ats:workday:ag:wd3:Airbus:JR10449573": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Artificial-Intelligence-For-Systems-Engineering-Intern_JR10449573?ref=interndoor"
+  },
+  "interndoor:ats:workday:amgen:wd1:Careers:R-263911": {
+    "checked_at": "2026-12-11T21:45:35Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Undergrad-Intern-Commercial-Data-Science_R-263911?ref=interndoor"
   },
   "interndoor:ats:workday:automationanywhere:wd5:AutomationAnywhereJobs:JR1504": {
     "checked_at": "2026-12-09T07:30:50Z",
@@ -1428,13 +1476,13 @@
     "url": "https://harman.wd3.myworkdayjobs.com/en-US/HARMAN/job/IN_Pune_ICC-Devi-Gaurav-Tech-Park_HII/Intern_R-56682-2026-1?ref=interndoor"
   },
   "interndoor:ats:workday:kaleris:wd501:kaleris_careers:R-100637": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/Associate-Quality-Assurance-Engineer---Intern_R-100637?ref=interndoor"
   },
   "interndoor:ats:workday:kaleris:wd501:kaleris_careers:R-100647": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/Associate-Cloud-Ops-Engineer---Intern_R-100647?ref=interndoor"
@@ -1476,13 +1524,13 @@
     "url": "https://nasdaq.wd1.myworkdayjobs.com/en-US/job_postings/job/India---Bangalore---Karnataka/Data-Science-Intern_R0027031?ref=interndoor"
   },
   "interndoor:ats:workday:nasdaq:wd1:job_postings:R0027111": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://nasdaq.wd1.myworkdayjobs.com/en-US/job_postings/job/India---Bangalore---Karnataka/Software-Development-Intern_R0027111?ref=interndoor"
   },
   "interndoor:ats:workday:nvidia:wd5:NVIDIAExternalCareerSite:JR2025833": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Intern-2027--Evergreen-_JR2025833"
@@ -1530,7 +1578,7 @@
     "url": "https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Chennai/Intern---Software_REQ2026070899?ref=interndoor"
   },
   "interndoor:ats:workday:valeo:wd3:valeo_jobs:REQ2026080851": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Chennai/AI---Intern_REQ2026080851?ref=interndoor"
@@ -1619,6 +1667,12 @@
     "strikes": 0,
     "url": "https://neilp.nestack.ai/career/internship?ref=interndoor"
   },
+  "oracle:ibqbjb.fa.ocs.oraclecloud.com:163665": {
+    "checked_at": "2026-12-11T21:45:35Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163665"
+  },
   "ypatodkar:aurora-innovation:aurora-innovation_ashby_a90b7522-4e66-4247-b9ec-7e2bb50b78f4": {
     "checked_at": "2026-12-09T07:30:50Z",
     "status": 200,
@@ -1668,7 +1722,7 @@
     "url": "https://jobs.ashbyhq.com/ibotta/bc7c532d-931a-40fb-8c6c-b6939dd98582"
   },
   "ypatodkar:oxen-ai:oxen-ai_vc_a64db463": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://airtable.com/embed/appknoAarfwAlEv4B/shroCC7Byq8V7qARA/tblC70HRRFBo73aA9/viwRcuiyfbaMH07OG/rec9s1PFrmLinuBus"
@@ -1686,13 +1740,13 @@
     "url": "https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74"
   },
   "ypatodkar:ramp:ramp_ashby_b39ceb08-a0a7-4f8b-a760-2fb88e209956": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956"
   },
   "ypatodkar:realm-alliance:realm-alliance_ashby_a8a2f78e-1c28-4b52-a77a-c2b2ad9b7a8a": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://jobs.ashbyhq.com/realmalliance/a8a2f78e-1c28-4b52-a77a-c2b2ad9b7a8a"
@@ -1710,13 +1764,13 @@
     "url": "https://jobs.ashbyhq.com/semgrep/8e64dc7f-e925-4361-86d5-b01ee518c987"
   },
   "ypatodkar:skydio:skydio_ashby_ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9"
   },
   "ypatodkar:upstart:upstart_greenhouse_8213476": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://careers.upstart.com/jobs?gh_jid=8213476"
@@ -1728,13 +1782,13 @@
     "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955279101"
   },
   "ypatodkar:veeam-software:veeam-software_greenhouse_4955296101": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955296101"
   },
   "ypatodkar:veeam-software:veeam-software_greenhouse_4971202101": {
-    "checked_at": "2026-12-08T23:03:21Z",
+    "checked_at": "2026-12-11T21:45:35Z",
     "status": 200,
     "strikes": 0,
     "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101"
