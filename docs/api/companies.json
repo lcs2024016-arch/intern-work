@@ -1,11 +1,11 @@
 {
-  "total": 6020,
+  "total": 6030,
   "by_ats": {
     "workday": 1699,
-    "greenhouse": 1344,
-    "ashby": 975,
+    "greenhouse": 1347,
+    "ashby": 980,
     "smartrecruiters": 898,
-    "lever": 505,
+    "lever": 507,
     "workable": 260,
     "oracle": 155,
     "rippling": 114,
@@ -822,6 +822,11 @@
       "name": "Age of Learning",
       "slug": "aofl",
       "ats": "lever"
+    },
+    {
+      "name": "AgentDynamics",
+      "slug": "agentdynamics",
+      "ats": "ashby"
     },
     {
       "name": "Agentis Capital",
@@ -3768,6 +3773,11 @@
       "ats": "workday",
       "wd": "wd1",
       "site": "baxter"
+    },
+    {
+      "name": "Bayesian Health",
+      "slug": "bayesianhealth",
+      "ats": "ashby"
     },
     {
       "name": "Baystate Health",
@@ -6745,6 +6755,11 @@
       "name": "CLEAR",
       "slug": "clear",
       "ats": "greenhouse"
+    },
+    {
+      "name": "ClearEdge",
+      "slug": "clearedge",
+      "ats": "lever"
     },
     {
       "name": "Clearer.io",
@@ -9935,6 +9950,11 @@
       "name": "Emergent Labs",
       "slug": "emergentlabsinc",
       "ats": "greenhouse"
+    },
+    {
+      "name": "Emerson Collective",
+      "slug": "emersoncollective",
+      "ats": "lever"
     },
     {
       "name": "Emerson Electric",
@@ -20508,6 +20528,11 @@
       "ats": "greenhouse"
     },
     {
+      "name": "Ncino",
+      "slug": "ncinoinc",
+      "ats": "greenhouse"
+    },
+    {
       "name": "NCR Atleos",
       "slug": "ncratleos",
       "ats": "workday",
@@ -20991,7 +21016,7 @@
       "ats": "smartrecruiters"
     },
     {
-      "name": "Nielsen",
+      "name": "NIELSEN",
       "slug": "nielsen",
       "ats": "lever"
     },
@@ -24855,6 +24880,11 @@
       "ats": "smartrecruiters"
     },
     {
+      "name": "Redapt",
+      "slug": "redapt",
+      "ats": "greenhouse"
+    },
+    {
       "name": "Redbus",
       "slug": "redbus",
       "ats": "smartrecruiters"
@@ -24890,6 +24920,11 @@
       "name": "Redis",
       "slug": "redis",
       "ats": "greenhouse"
+    },
+    {
+      "name": "Redly Games",
+      "slug": "redlygames",
+      "ats": "ashby"
     },
     {
       "name": "Redwood Credit Union",
@@ -26200,6 +26235,11 @@
       "name": "Sarvam",
       "slug": "sarvam",
       "ats": "ashby"
+    },
+    {
+      "name": "Sas",
+      "slug": "sas",
+      "ats": "greenhouse"
     },
     {
       "name": "Sauna",
@@ -28605,6 +28645,11 @@
     {
       "name": "Superhuman",
       "slug": "superhuman",
+      "ats": "ashby"
+    },
+    {
+      "name": "Superlinear",
+      "slug": "superlinear",
       "ats": "ashby"
     },
     {
@@ -33184,6 +33229,11 @@
       "ats": "workday",
       "wd": "wd5",
       "site": "wfscareers"
+    },
+    {
+      "name": "World Mechanics",
+      "slug": "worldmechanics",
+      "ats": "ashby"
     },
     {
       "name": "World Surf League",
