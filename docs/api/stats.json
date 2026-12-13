@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T03:47:27Z",
-  "duration_seconds": 739.8,
-  "companies_total": 6041,
+  "generated_at": "2026-12-13T18:49:33Z",
+  "duration_seconds": 498.4,
+  "companies_total": 6042,
   "companies_by_source": {
-    "greenhouse": 1350,
+    "greenhouse": 1351,
     "lever": 508,
     "smartrecruiters": 898,
     "workable": 261,
@@ -31,54 +31,53 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 409,
-  "fetched_ok": 5534,
-  "fetch_errors": 98,
+  "quarantined": 468,
+  "fetched_ok": 5538,
+  "fetch_errors": 36,
   "errors_by_source": {
-    "greenhouse": 14,
-    "lever": 4,
+    "lever": 3,
+    "greenhouse": 13,
+    "ashby": 13,
     "rippling": 3,
-    "oracle": 3,
-    "ashby": 12,
-    "workable": 61,
+    "workable": 3,
     "instahyre": 1
   },
-  "fetch_success_rate": 0.983,
-  "roles_matched": 103,
-  "roles_cycle_inferred": 93,
+  "fetch_success_rate": 0.994,
+  "roles_matched": 100,
+  "roles_cycle_inferred": 91,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 39,
+  "dropped_offcycle_by_text": 42,
   "roles_by_source": {
-    "workday": 4,
+    "workday": 2,
     "ashby": 4,
     "lever": 1,
     "greenhouse": 6,
-    "interndoor": 73,
+    "interndoor": 71,
     "ypatodkar": 12,
-    "unstop": 3
+    "unstop": 4
   },
   "roles_by_cycle": {
-    "Summer 2027": 102,
+    "Summer 2027": 99,
     "Term Unconfirmed": 1
   },
   "roles_by_category": {
     "Data & ML/AI": 30,
-    "Other": 16,
-    "Software": 57
+    "Software": 55,
+    "Other": 15
   },
   "roles_by_region": {
-    "Remote": 19,
-    "India": 84
+    "Remote": 18,
+    "India": 82
   },
-  "posted_date_coverage": 0.969,
+  "posted_date_coverage": 0.966,
   "enriched_this_run": 16,
   "enrichment_detail_fetches": 0,
-  "purged_this_run": 20,
+  "purged_this_run": 14,
   "dates_repaired": 0,
   "links_checked": 60,
-  "removed_dead_links": 0,
-  "new_this_run": 1,
-  "open_total": 415,
+  "removed_dead_links": 2,
+  "new_this_run": 0,
+  "open_total": 412,
   "detection_latency": {
     "median_minutes": 1389.3,
     "sample_size": 43,

@@ -1,8 +1,8 @@
 {
-  "total": 6040,
+  "total": 6041,
   "by_ats": {
     "workday": 1701,
-    "greenhouse": 1350,
+    "greenhouse": 1351,
     "ashby": 983,
     "smartrecruiters": 898,
     "lever": 508,
@@ -14314,6 +14314,11 @@
       "ats": "workday",
       "wd": "wd3",
       "site": "Careers"
+    },
+    {
+      "name": "Hitachi Digital Services",
+      "slug": "hds",
+      "ats": "greenhouse"
     },
     {
       "name": "Hitachi Energy",

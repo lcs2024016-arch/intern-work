@@ -4,7 +4,7 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-13T03:47:27Z</updated>
+  <updated>2026-12-13T18:49:33Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
     <title>O2 Intel — Security Engineer Intern</title>
@@ -144,12 +144,6 @@
     <id>interndoor:4499857276</id>
     <updated>2026-12-08T23:03:21Z</updated>
     <summary>Bengaluru, Karnataka, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Baker Hughes — AI Engineer Trainee</title>
-    <link href="https://careers.bakerhughes.com/global/en/job/BAHUGLOBALR173143EXTERNALENGLOBAL/Trainee-AI-Engineer?utm_source=interndoor&amp;utm_medium=phenom-feeds&amp;ref=interndoor" rel="alternate"/>
-    <id>interndoor:4500011384</id>
-    <updated>2026-12-08T23:03:21Z</updated>
-    <summary>Pune/Pimpri-Chinchwad Area, On-site · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
     <title>Uniphore — Full Stack AI Engineer Internship</title>
     <link href="https://uniphore.wd503.myworkdayjobs.com/en-US/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1?ref=interndoor" rel="alternate"/>
@@ -306,5 +300,11 @@
     <id>interndoor:4498575490</id>
     <updated>2026-12-04T23:03:49Z</updated>
     <summary>Bengaluru, Karnataka, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>SambaNova Systems — Cloud Platform Engineer Intern</title>
+    <link href="https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004&amp;ref=interndoor" rel="alternate"/>
+    <id>interndoor:ats:greenhouse:sambanovasystems:6271382004</id>
+    <updated>2026-12-04T23:03:49Z</updated>
+    <summary>Bengaluru, Karnataka, India · Software · Summer 2027</summary>
   </entry>
 </feed>
