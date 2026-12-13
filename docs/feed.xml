@@ -4,18 +4,18 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-12T11:51:21Z</updated>
+  <updated>2026-12-13T03:47:27Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
+    <title>O2 Intel — Security Engineer Intern</title>
+    <link href="https://o2intel.com/careers?ref=interndoor" rel="alternate"/>
+    <id>interndoor:4500553988</id>
+    <updated>2026-12-13T03:47:27Z</updated>
+    <summary>Chennai, Tamil Nadu, India, Hybrid · Software · Summer 2027</summary>
+  </entry>  <entry>
     <title>Lexsi Labs — AI Agent Engineer Intern</title>
     <link href="https://easyapply.jobs/r/DHXtGGD27N8dzD4EZruB?ref=interndoor" rel="alternate"/>
     <id>interndoor:4500526910</id>
-    <updated>2026-12-12T11:51:21Z</updated>
-    <summary>Mumbai Metropolitan Region, Remote · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Lexsi Labs — AI Research Internship</title>
-    <link href="https://easyapply.jobs/r/6GxV3h628N5TP64VhalD?ref=interndoor" rel="alternate"/>
-    <id>interndoor:4500513809</id>
     <updated>2026-12-12T11:51:21Z</updated>
     <summary>Mumbai Metropolitan Region, Remote · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
@@ -24,6 +24,12 @@
     <id>interndoor:4500506870</id>
     <updated>2026-12-12T11:51:21Z</updated>
     <summary>Mumbai, Maharashtra, India · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Lexsi Labs — AI Research Internship</title>
+    <link href="https://easyapply.jobs/r/6GxV3h628N5TP64VhalD?ref=interndoor" rel="alternate"/>
+    <id>interndoor:4500513809</id>
+    <updated>2026-12-12T11:51:21Z</updated>
+    <summary>Mumbai Metropolitan Region, Remote · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
     <title>Rescale — Intern - Software Engineer, Agent Platform</title>
     <link href="https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f" rel="alternate"/>
@@ -300,11 +306,5 @@
     <id>interndoor:4498575490</id>
     <updated>2026-12-04T23:03:49Z</updated>
     <summary>Bengaluru, Karnataka, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>SambaNova Systems — Cloud Platform Engineer Intern</title>
-    <link href="https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004&amp;ref=interndoor" rel="alternate"/>
-    <id>interndoor:ats:greenhouse:sambanovasystems:6271382004</id>
-    <updated>2026-12-04T23:03:49Z</updated>
-    <summary>Bengaluru, Karnataka, India · Software · Summer 2027</summary>
   </entry>
 </feed>
