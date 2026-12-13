@@ -14286,6 +14286,11 @@
     "site": "Careers"
   },
   {
+    "name": "Hitachi Digital Services",
+    "slug": "hds",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Hitachi Energy",
     "slug": "hitachi",
     "ats": "workday",
