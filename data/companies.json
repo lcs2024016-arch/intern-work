@@ -759,6 +759,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Aevius Labs",
+    "slug": "aevius",
+    "ats": "ashby"
+  },
+  {
     "name": "Affinity",
     "slug": "affinity-tech",
     "ats": "smartrecruiters"
@@ -4648,6 +4653,11 @@
     "ats": "workday",
     "wd": "wd503",
     "site": "Bose_Careers"
+  },
+  {
+    "name": "Boskalis",
+    "slug": "Boskalis",
+    "ats": "smartrecruiters"
   },
   {
     "name": "Boson Ai",
@@ -10525,6 +10535,11 @@
     "ats": "workday",
     "wd": "wd3",
     "site": "Euronext_Career_Page"
+  },
+  {
+    "name": "EUROPEAN DYNAMICS",
+    "slug": "european-dynamics",
+    "ats": "workable"
   },
   {
     "name": "Europeantour",
