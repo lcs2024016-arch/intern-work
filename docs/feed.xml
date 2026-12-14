@@ -4,9 +4,21 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-13T18:49:33Z</updated>
+  <updated>2026-12-14T08:33:32Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
+    <title>Philips — Apprentice Software Developer</title>
+    <link href="https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165?ref=interndoor" rel="alternate"/>
+    <id>interndoor:ats:workday:philips:wd3:jobs-and-careers:590165</id>
+    <updated>2026-12-14T08:33:32Z</updated>
+    <summary>Bangalore, Hybrid · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Amazon — Data Center Security Intern</title>
+    <link href="https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security?ref=interndoor" rel="alternate"/>
+    <id>interndoor:ats:amazon:IND:10627610</id>
+    <updated>2026-12-14T08:33:32Z</updated>
+    <summary>Mumbai, Maharashtra, IND · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
     <title>O2 Intel — Security Engineer Intern</title>
     <link href="https://o2intel.com/careers?ref=interndoor" rel="alternate"/>
     <id>interndoor:4500553988</id>
@@ -294,17 +306,5 @@
     <id>ypatodkar:rescale:rescale_ashby_c89075b5-eee3-4fbd-b104-ac25ae26e4d3</id>
     <updated>2026-12-05T04:07:56Z</updated>
     <summary>Remote · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Wayfair — Machine Learning Intern</title>
-    <link href="https://wayfair.avature.net/en_US/careers?folderId=21687&amp;src=interndoor&amp;ref=interndoor" rel="alternate"/>
-    <id>interndoor:4498575490</id>
-    <updated>2026-12-04T23:03:49Z</updated>
-    <summary>Bengaluru, Karnataka, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>SambaNova Systems — Cloud Platform Engineer Intern</title>
-    <link href="https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004&amp;ref=interndoor" rel="alternate"/>
-    <id>interndoor:ats:greenhouse:sambanovasystems:6271382004</id>
-    <updated>2026-12-04T23:03:49Z</updated>
-    <summary>Bengaluru, Karnataka, India · Software · Summer 2027</summary>
   </entry>
 </feed>
