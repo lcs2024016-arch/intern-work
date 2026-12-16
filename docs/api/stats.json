@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T13:12:35Z",
-  "duration_seconds": 754.5,
-  "companies_total": 6060,
+  "generated_at": "2026-12-16T21:44:12Z",
+  "duration_seconds": 583.0,
+  "companies_total": 6067,
   "companies_by_source": {
-    "greenhouse": 1352,
+    "greenhouse": 1354,
     "lever": 509,
     "smartrecruiters": 902,
     "workable": 263,
-    "ashby": 988,
+    "ashby": 993,
     "recruitee": 2,
     "workday": 1706,
     "oracle": 155,
@@ -31,55 +31,56 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 417,
-  "fetched_ok": 5552,
-  "fetch_errors": 91,
+  "quarantined": 479,
+  "fetched_ok": 5558,
+  "fetch_errors": 30,
   "errors_by_source": {
-    "greenhouse": 15,
+    "greenhouse": 13,
+    "ashby": 10,
     "rippling": 2,
-    "ashby": 11,
-    "lever": 3,
-    "workable": 60
+    "workable": 3,
+    "oracle": 1,
+    "lever": 1
   },
-  "fetch_success_rate": 0.984,
-  "roles_matched": 106,
-  "roles_cycle_inferred": 96,
+  "fetch_success_rate": 0.995,
+  "roles_matched": 107,
+  "roles_cycle_inferred": 94,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 38,
+  "dropped_offcycle_by_text": 35,
   "roles_by_source": {
     "amazon": 1,
     "workday": 4,
     "ashby": 3,
-    "interndoor": 76,
+    "interndoor": 77,
     "greenhouse": 5,
     "ypatodkar": 13,
     "unstop": 4
   },
   "roles_by_cycle": {
-    "Summer 2027": 105,
+    "Summer 2027": 106,
     "Term Unconfirmed": 1
   },
   "roles_by_category": {
     "Data & ML/AI": 35,
-    "Software": 55,
-    "Other": 16
+    "Software": 58,
+    "Other": 14
   },
   "roles_by_region": {
-    "India": 87,
-    "Remote": 19
+    "India": 86,
+    "Remote": 21
   },
-  "posted_date_coverage": 0.965,
-  "enriched_this_run": 19,
-  "enrichment_detail_fetches": 0,
-  "purged_this_run": 0,
+  "posted_date_coverage": 0.967,
+  "enriched_this_run": 23,
+  "enrichment_detail_fetches": 1,
+  "purged_this_run": 1,
   "dates_repaired": 0,
   "links_checked": 60,
-  "removed_dead_links": 0,
-  "new_this_run": 3,
-  "open_total": 428,
+  "removed_dead_links": 3,
+  "new_this_run": 6,
+  "open_total": 430,
   "detection_latency": {
     "median_minutes": 1558.9,
-    "sample_size": 38,
+    "sample_size": 43,
     "window_days": 7
   }
 }
