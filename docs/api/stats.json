@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T01:58:54Z",
-  "duration_seconds": 796.7,
+  "generated_at": "2026-12-16T13:12:35Z",
+  "duration_seconds": 754.5,
   "companies_total": 6060,
   "companies_by_source": {
     "greenhouse": 1352,
@@ -31,65 +31,55 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 152,
+  "quarantined": 417,
   "fetched_ok": 5552,
-  "fetch_errors": 356,
+  "fetch_errors": 91,
   "errors_by_source": {
-    "recruitee": 1,
-    "greenhouse": 87,
-    "lever": 76,
-    "ashby": 68,
-    "bloomberg": 1,
-    "bytedance": 1,
-    "workable": 86,
+    "greenhouse": 15,
     "rippling": 2,
-    "indeed": 9,
-    "instahyre": 1,
-    "linkedin": 12,
-    "naukri": 10,
-    "uber": 1,
-    "wellfound": 1
+    "ashby": 11,
+    "lever": 3,
+    "workable": 60
   },
-  "fetch_success_rate": 0.94,
-  "roles_matched": 110,
-  "roles_cycle_inferred": 100,
+  "fetch_success_rate": 0.984,
+  "roles_matched": 106,
+  "roles_cycle_inferred": 96,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 32,
+  "dropped_offcycle_by_text": 38,
   "roles_by_source": {
     "amazon": 1,
-    "workday": 5,
+    "workday": 4,
     "ashby": 3,
-    "lever": 1,
-    "greenhouse": 6,
-    "interndoor": 77,
+    "interndoor": 76,
+    "greenhouse": 5,
     "ypatodkar": 13,
     "unstop": 4
   },
   "roles_by_cycle": {
-    "Summer 2027": 109,
+    "Summer 2027": 105,
     "Term Unconfirmed": 1
   },
   "roles_by_category": {
-    "Data & ML/AI": 40,
-    "Software": 54,
+    "Data & ML/AI": 35,
+    "Software": 55,
     "Other": 16
   },
   "roles_by_region": {
-    "India": 91,
+    "India": 87,
     "Remote": 19
   },
   "posted_date_coverage": 0.965,
-  "enriched_this_run": 29,
-  "enrichment_detail_fetches": 3,
-  "purged_this_run": 3,
+  "enriched_this_run": 19,
+  "enrichment_detail_fetches": 0,
+  "purged_this_run": 0,
   "dates_repaired": 0,
   "links_checked": 60,
-  "removed_dead_links": 2,
-  "new_this_run": 14,
-  "open_total": 429,
+  "removed_dead_links": 0,
+  "new_this_run": 3,
+  "open_total": 428,
   "detection_latency": {
     "median_minutes": 1558.9,
-    "sample_size": 36,
+    "sample_size": 38,
     "window_days": 7
   }
 }
