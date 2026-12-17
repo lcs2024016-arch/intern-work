@@ -10380,6 +10380,13 @@
     "site": "UR_External"
   },
   {
+    "name": "Equiniti",
+    "slug": "equiniti",
+    "ats": "workday",
+    "wd": "wd3",
+    "site": "Opportunities"
+  },
+  {
     "name": "Equinix",
     "slug": "equinix",
     "ats": "workday",
@@ -21768,6 +21775,11 @@
     "ats": "lever"
   },
   {
+    "name": "Oddball",
+    "slug": "oddball",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Odin Dynamics, Inc",
     "slug": "odin-dynamics",
     "ats": "ashby"
@@ -24754,6 +24766,13 @@
     "ats": "ashby"
   },
   {
+    "name": "Radiosystemscorporation",
+    "slug": "radiosystemscorporation",
+    "ats": "workday",
+    "wd": "wd501",
+    "site": "psbcareers"
+  },
+  {
     "name": "Radisys",
     "slug": "radisys",
     "ats": "smartrecruiters"
@@ -25531,6 +25550,13 @@
     "ats": "workday",
     "wd": "wd3",
     "site": "richemont"
+  },
+  {
+    "name": "Rideuta",
+    "slug": "rideuta",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "uta"
   },
   {
     "name": "Ridgeline",
