@@ -13,19 +13,21 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-427-6366f1?style=for-the-badge" alt="Open Roles" />
-    <img src="https://img.shields.io/badge/Companies-6066-22c55e?style=for-the-badge" alt="Companies" />
+    <img src="https://img.shields.io/badge/Open%20Roles-430-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Companies-6070-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 17, 2026 at 08:17 UTC</em></p>
+  <p><em>Last updated: Dec 17, 2026 at 15:39 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>259 open</kbd>
+## Summer 2027 (India) <kbd>260 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
+| **slice** | SDE Intern <sup>~</sup> 🆕 | `Other` | Computer Science/Information Technology | Bengaluru, Karnataka, India | Dec 17, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4503444775/) |
+| | <sub>`react.js` `html` `css` `javascript`</sub> ||||||
 | **Abhi Loans** | Software Engineering Intern <sup>~</sup> 🆕 | `Software` | — | Delhi, India, On-site | Dec 16, 2026 | [Apply ↗](https://knabfinance.keka.com/careers/jobdetails/174361?source=interndoor&ref=interndoor) |
 | | <sub>`typescript` `node.js` `mysql` `next.js`</sub> ||||||
 | **Salesforce** | Summer 2027 Intern - Software Engineer 🆕 | `Software` | B.E/B.Tech | Hyderabad, Telangana, India, On-site | Dec 16, 2026 | [Apply ↗](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715?source=interndoor&ref=interndoor) |
@@ -522,7 +524,7 @@
 | **Gameberry Labs** | Gen AI Designer - Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Bangalore | — | [Apply ↗](https://www.instahyre.com/job-443500-gen-ai-designer-intern-internship-at-gameberry-labs-bangalore/) |
 | **PagarBook** | Full Stack Development Intern <sup>~</sup> | `Software` | — | Bangalore | — | [Apply ↗](https://www.instahyre.com/job-439220-full-stack-development-intern-internship-at-pagarbook-bangalore/) |
 
-## Summer 2027 (Remote) <kbd>67 open</kbd>
+## Summer 2027 (Remote) <kbd>69 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -560,7 +562,7 @@
 | | <sub>`c++`</sub> ||||||
 | **Equifax** | Data Engineer Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Mumbai Metropolitan Region, Hybrid | Dec 02, 2026 | [Apply ↗](https://careers.equifax.com/en/jobs/j00180405/trainee-data-scientist/?source=interndoor&ref=interndoor) |
 | **American Express** | Software Engineering Intern <sup>~</sup> | `Software` | — | Bengaluru, KA, India, Hybrid | Dec 02, 2026 | [Apply ↗](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26016647?ref=interndoor) |
-| | <sub>`java` `javascript` `python` `api`</sub> ||||||
+| | <sub>`express`</sub> ||||||
 | **OpenSesame** | AI Internship - Summer 2027 | `Data &amp; ML/AI` | B.Tech/BS | Remote | Dec 01, 2026 | [Apply ↗](https://boards.greenhouse.io/opensesame/jobs/8435502?gh_jid=8435502) |
 | **Electronic Arts (EA)** | Data Science Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Hyderabad, Telangana, India, Hybrid | Dec 01, 2026 | [Apply ↗](https://jobs.ea.com/en_US/careers/JobDetail/Data-Science-Intern/215937?source=interndoor&ref=interndoor) |
 | | <sub>`python` `tensorflow` `pytorch` `aws`</sub> ||||||
@@ -611,6 +613,8 @@
 | | <sub>`react` `node.js` `python` `ansible`</sub> ||||||
 | **Thales** | Software Intern <sup>~</sup> | `Software` | — | Bengaluru, Karnataka, India, Hybrid | Nov 10, 2026 | [Apply ↗](https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347867EXTERNALENGLOBAL/Software-Intern?utm_source=interndoor&utm_medium=phenom-feeds&source=interndoor&ref=interndoor) |
 | | <sub>`c` `c++` `java` `python`</sub> ||||||
+| **CareSource** | 2027 Summer Internship Program - Cybersecurity | `Other` | B.Tech/BS | Remote | Nov 05, 2026 | [Apply ↗](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Cybersecurity_R14178) |
+| **CareSource** | 2027 Summer Internship Program - AI Healthcare Operations | `Data &amp; ML/AI` | B.Tech/BS | Remote | Oct 29, 2026 | [Apply ↗](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | **F5** | Software Engineer Apprentice <sup>~</sup> | `Software` | — | Hyderabad, Telangana, India, Hybrid | Oct 29, 2026 | [Apply ↗](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Software-Engineer-Apprentice_RP1039328?source=interndoor&ref=interndoor) |
 | | <sub>`c++` `networking fundamentals` `unit testing` `linux/unix`</sub> ||||||
 | **Trace3** | Cloud FinOps Consulting Intern <sup>~</sup> | `Software` | B.Tech/BS | Remote | Oct 27, 2026 | [Apply ↗](https://job-boards.greenhouse.io/trace3/jobs/8329225?gh_jid=8329225) |
@@ -714,10 +718,10 @@
 | **Veeam Software** | AI &amp; Automation Engineering Intern - Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955296101) |
 | **Veeam Software** | People &amp; Culture AI Transformation Intern- Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (343 of 427)._
+_~ = the title doesn't state a year; bucketed here from its posting date (344 of 430)._
 
 <details>
-<summary><strong>Recently closed</strong> — 58 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 55 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
@@ -727,7 +731,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (343 of
 | Realm Alliance | Software Engineer - Intern | Term Unconfirmed | 2026-12-17 |
 | Wabtec Corporation | Software Development Trainee | Summer 2027 | 2026-12-17 |
 | Convin | Backend Intern | Summer 2027 | 2026-12-17 |
-| CareSource | 2027 Summer Internship Program - AI Healthcare Operations | Summer 2027 | 2026-12-17 |
 | Snapmint | AI Creative Experience Design Intern | Summer 2027 | 2026-12-16 |
 | Collins Aerospace | AI/ML Graduate Engineer Trainee | Summer 2027 | 2026-12-16 |
 | O2 Intel | Security Intern | Summer 2027 | 2026-12-16 |
@@ -745,7 +748,8 @@ _~ = the title doesn't state a year; bucketed here from its posting date (343 of
 | Labcorp | Data Analyst Intern | Summer 2027 | 2026-12-15 |
 | Sony Research India | LLM Research Intern | Summer 2027 | 2026-12-13 |
 | Baker Hughes | AI Engineer Trainee | Summer 2027 | 2026-12-13 |
-| CareSource | 2027 Summer Internship Program - Cybersecurity | Summer 2027 | 2026-12-13 |
+| GreedyGame | Full Stack Developer Intern | Summer 2027 | 2026-12-12 |
+| Even.com | AI Research Intern | Summer 2027 | 2026-12-12 |
 
 </details>
 
@@ -762,7 +766,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,067 companies** across **27 ATS platforms** · 99% fetch success · real posted dates on 96% of open roles · median detection lag 26.0h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,071 companies** across **27 ATS platforms** · 99% fetch success · real posted dates on 96% of open roles · median detection lag 26.0h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 
@@ -778,7 +782,7 @@ Companies are found two ways: dataset mining for ATS tokens, and InternDoer's pu
 
 ## Platforms polled
 
-- **Applicant tracking systems** — 6,010 companies
+- **Applicant tracking systems** — 6,014 companies
 - **Aggregators** — 23 companies
 - **Indian job portals** — 22 companies
 - **Custom careers scrapers** — 9 companies
