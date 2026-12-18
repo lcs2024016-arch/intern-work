@@ -1,5 +1,37 @@
 [
   {
+    "id": "workday:rollsroyce:/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431",
+    "company": "Rolls-Royce",
+    "title": "Intern- Software Development and Data Science",
+    "season": "Summer 2027",
+    "season_inferred": false,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Pune",
+    "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-18T06:13:14Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "C#",
+      "JavaScript",
+      "SQL",
+      "Azure",
+      "Spark",
+      "Hadoop",
+      "Tableau"
+    ],
+    "source": "workday",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4503732739",
     "company": "Rocket Software",
     "title": "Software Engineering Intern",
@@ -28,7 +60,7 @@
   {
     "id": "interndoor:ats:workday:rollsroyce:wd3:Intern_Graduate:JR6163431",
     "company": "Rolls-Royce",
-    "title": "Intern- Software Development and Data Science",
+    "title": "Data Science Intern",
     "season": "Summer 2027",
     "season_inferred": true,
     "category": "Data & ML/AI",
@@ -298,64 +330,6 @@
       "manual testing"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:motorolasolutions:/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256",
-    "company": "Motorola",
-    "title": "GenAI & Machine Learning Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Bangalore offsite, India",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256",
-    "posted_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-16T01:58:54Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [
-      "Python",
-      "scikit-learn",
-      "Pandas",
-      "LLMs",
-      "AWS",
-      "GCP",
-      "Azure"
-    ],
-    "source": "workday",
-    "scope": "india"
-  },
-  {
-    "id": "workday:paypal:/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
-    "company": "PayPal",
-    "title": "Data Science Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Chennai, Tamil Nadu, India",
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
-    "posted_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-16T01:58:54Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "M.Tech/MS",
-    "experience": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "Tableau"
-    ],
-    "source": "workday",
     "scope": "india"
   },
   {
@@ -6021,6 +5995,36 @@
       "debugging"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916",
+    "company": "Revvity",
+    "title": "Intern - Software Developer",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Mumbai",
+    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916",
+    "posted_at": "2026-11-05T00:00:00Z",
+    "first_seen_at": "2026-11-05T07:41:31Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "Django",
+      "Linux",
+      "Git"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {
