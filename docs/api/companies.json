@@ -1,12 +1,12 @@
 {
-  "total": 6070,
+  "total": 6077,
   "by_ats": {
-    "workday": 1709,
-    "greenhouse": 1355,
-    "ashby": 993,
-    "smartrecruiters": 902,
+    "workday": 1712,
+    "greenhouse": 1356,
+    "ashby": 994,
+    "smartrecruiters": 903,
     "lever": 509,
-    "workable": 263,
+    "workable": 264,
     "oracle": 155,
     "rippling": 114,
     "linkedin": 12,
@@ -4033,6 +4033,11 @@
       "ats": "greenhouse"
     },
     {
+      "name": "Beta Technologies",
+      "slug": "summer2027",
+      "ats": "greenhouse"
+    },
+    {
       "name": "Beth Israel Lahey Health",
       "slug": "bilh",
       "ats": "workday",
@@ -5870,6 +5875,13 @@
       "ats": "workday",
       "wd": "wd5",
       "site": "CBI_External_Careers"
+    },
+    {
+      "name": "Ccc",
+      "slug": "ccc",
+      "ats": "workday",
+      "wd": "wd5",
+      "site": "ccc_External"
     },
     {
       "name": "CCC Intelligent Solutions",
@@ -10817,6 +10829,11 @@
       "name": "Exploration Technology Corp.",
       "slug": "etg",
       "ats": "rippling"
+    },
+    {
+      "name": "Exponential Security Labs",
+      "slug": "exponential",
+      "ats": "ashby"
     },
     {
       "name": "Extra Space Storage",
@@ -17978,6 +17995,13 @@
       "ats": "smartrecruiters"
     },
     {
+      "name": "Lloyds",
+      "slug": "lloyds",
+      "ats": "workday",
+      "wd": "wd3",
+      "site": "Lloyds-of-London"
+    },
+    {
       "name": "Lloyds Bank",
       "slug": "lbg",
       "ats": "workday",
@@ -18167,6 +18191,13 @@
       "ats": "workday",
       "wd": "wd1",
       "site": "careers"
+    },
+    {
+      "name": "Lozier",
+      "slug": "lozier",
+      "ats": "workday",
+      "wd": "wd5",
+      "site": "lozier_careers"
     },
     {
       "name": "LPL Financial Holdings",
@@ -23279,6 +23310,11 @@
       "site": "PfizerCareers"
     },
     {
+      "name": "PGTEK",
+      "slug": "pgtek",
+      "ats": "workable"
+    },
+    {
       "name": "Phaidra",
       "slug": "phaidra",
       "ats": "greenhouse"
@@ -25020,6 +25056,11 @@
       "name": "Rebel Foods",
       "slug": "rebelfoods",
       "ats": "greenhouse"
+    },
+    {
+      "name": "Rebel Foods",
+      "slug": "rebelfoods",
+      "ats": "smartrecruiters"
     },
     {
       "name": "Rebellion",
