@@ -4,7 +4,7 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-18T18:40:29Z</updated>
+  <updated>2026-12-18T22:42:17Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
     <title>Thgrp — Data Analyst Operations Intern</title>
@@ -30,12 +30,6 @@
     <id>interndoor:ats:smartrecruiters:Konecranes:744000167858339</id>
     <updated>2026-12-18T13:41:12Z</updated>
     <summary>Pune, in · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Rolls-Royce — Intern- Software Development and Data Science</title>
-    <link href="https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431" rel="alternate"/>
-    <id>workday:rollsroyce:/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431</id>
-    <updated>2026-12-18T06:13:14Z</updated>
-    <summary>Pune · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
     <title>Rocket Software — Software Engineering Intern</title>
     <link href="https://rocket.wd5.myworkdayjobs.com/rocket_careers/job/Pune-India/Software-Engineering-Intern---NextGen_R2026-6895?source=interndoor&amp;ref=interndoor" rel="alternate"/>
@@ -102,12 +96,6 @@
     <id>interndoor:4502790920</id>
     <updated>2026-12-16T01:58:54Z</updated>
     <summary>Kharar, Punjab, India, On-site · Software · Summer 2027</summary>
-  </entry>  <entry>
-    <title>PayPal — Data Science Intern</title>
-    <link href="https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639" rel="alternate"/>
-    <id>workday:paypal:/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639</id>
-    <updated>2026-12-16T01:58:54Z</updated>
-    <summary>Chennai, Tamil Nadu, India · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
     <title>Kodo — Data Science + AI Intern</title>
     <link href="https://www.linkedin.com/jobs/view/4501451604/" rel="alternate"/>
@@ -306,5 +294,17 @@
     <id>interndoor:4497971345</id>
     <updated>2026-12-09T23:09:17Z</updated>
     <summary>Greater Bengaluru Area · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>IQVIA — Software Engineering Intern</title>
+    <link href="https://jobs.iqvia.com/jobs/R1585023-1?source=interndoor&amp;amp;utm_source=interndoor&amp;amp;utm_medium=job_posting&amp;ref=interndoor" rel="alternate"/>
+    <id>interndoor:4499346381</id>
+    <updated>2026-12-09T23:09:17Z</updated>
+    <summary>Noida, Uttar Pradesh, India, Hybrid · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Bayesian Health — Data Science Intern</title>
+    <link href="https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269" rel="alternate"/>
+    <id>ypatodkar:bayesian-health:bayesian-health_ashby_4fc0701b-2fd3-4ee0-b39a-04c15e93b269</id>
+    <updated>2026-12-09T23:09:17Z</updated>
+    <summary>Remote · Data &amp; ML/AI · Summer 2027</summary>
   </entry>
 </feed>
