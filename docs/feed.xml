@@ -4,7 +4,7 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-19T01:59:22Z</updated>
+  <updated>2026-12-19T07:27:39Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
     <title>Thgrp — Data Analyst Operations Intern</title>
@@ -90,18 +90,6 @@
     <id>interndoor:4502790920</id>
     <updated>2026-12-16T01:58:54Z</updated>
     <summary>Kharar, Punjab, India, On-site · Software · Summer 2027</summary>
-  </entry>  <entry>
-    <title>PayPal — Data Science Intern</title>
-    <link href="https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639" rel="alternate"/>
-    <id>workday:paypal:/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639</id>
-    <updated>2026-12-16T01:58:54Z</updated>
-    <summary>Chennai, Tamil Nadu, India · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>CACI — Software Development/Engineer Intern - Summer 2027</title>
-    <link href="https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752" rel="alternate"/>
-    <id>workday:caci:/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752</id>
-    <updated>2026-12-16T21:44:12Z</updated>
-    <summary>Remote (Any State) · Software · Summer 2027</summary>
   </entry>  <entry>
     <title>Kodo — Data Science + AI Intern</title>
     <link href="https://www.linkedin.com/jobs/view/4501451604/" rel="alternate"/>
@@ -289,12 +277,6 @@
     <updated>2026-12-11T04:25:31Z</updated>
     <summary>Remote · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
-    <title>Menstrupedia — PHP Developer Intern</title>
-    <link href="https://www.linkedin.com/jobs/view/4497926539/" rel="alternate"/>
-    <id>interndoor:4497926539</id>
-    <updated>2026-12-09T23:09:17Z</updated>
-    <summary>Ahmedabad, Gujarat, India · Software · Summer 2027</summary>
-  </entry>  <entry>
     <title>Refyne India — Flutter Developer Intern</title>
     <link href="https://www.linkedin.com/jobs/view/4497971345/" rel="alternate"/>
     <id>interndoor:4497971345</id>
@@ -306,5 +288,23 @@
     <id>interndoor:4499346381</id>
     <updated>2026-12-09T23:09:17Z</updated>
     <summary>Noida, Uttar Pradesh, India, Hybrid · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Bayesian Health — Data Science Intern</title>
+    <link href="https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269" rel="alternate"/>
+    <id>ypatodkar:bayesian-health:bayesian-health_ashby_4fc0701b-2fd3-4ee0-b39a-04c15e93b269</id>
+    <updated>2026-12-09T23:09:17Z</updated>
+    <summary>Remote · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Oceaneering — Software Development Apprentice</title>
+    <link href="https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12116?ref=interndoor" rel="alternate"/>
+    <id>interndoor:ats:oraclecloud:ebfr.fa.us2.oraclecloud.com:12116</id>
+    <updated>2026-12-09T07:30:50Z</updated>
+    <summary>Chandigarh, India, On-site · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Uniphore — Full Stack AI Engineer Internship</title>
+    <link href="https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1?source=interndoor&amp;ref=interndoor" rel="alternate"/>
+    <id>interndoor:4499856810</id>
+    <updated>2026-12-10T11:09:31Z</updated>
+    <summary>Bengaluru, Karnataka, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
   </entry>
 </feed>
