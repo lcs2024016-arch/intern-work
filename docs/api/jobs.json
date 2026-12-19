@@ -1,5 +1,28 @@
 [
   {
+    "id": "workday:analogdevices:/job/India-Bangalore-Nova/Embedded-Intern_R269117",
+    "company": "Analog Devices",
+    "title": "Embedded Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "India, Bangalore, Nova",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-19T13:57:24Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [],
+    "source": "workday",
+    "scope": "india"
+  },
+  {
     "id": "workday:thgrp:/job/Remote/Data-Analyst-Operations-Intern_R-1938",
     "company": "Thgrp",
     "title": "Data Analyst Operations Intern",
@@ -106,6 +129,38 @@
       "rest apis"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:rollsroyce:/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431",
+    "company": "Rolls-Royce",
+    "title": "Intern- Software Development and Data Science",
+    "season": "Summer 2027",
+    "season_inferred": false,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Pune",
+    "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-18T06:13:14Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "C#",
+      "JavaScript",
+      "SQL",
+      "Azure",
+      "Spark",
+      "Hadoop",
+      "Tableau"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {

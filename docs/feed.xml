@@ -4,9 +4,15 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-19T07:27:39Z</updated>
+  <updated>2026-12-19T13:57:24Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
+    <title>Analog Devices — Embedded Intern</title>
+    <link href="https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117" rel="alternate"/>
+    <id>workday:analogdevices:/job/India-Bangalore-Nova/Embedded-Intern_R269117</id>
+    <updated>2026-12-19T13:57:24Z</updated>
+    <summary>India, Bangalore, Nova · Software · Summer 2027</summary>
+  </entry>  <entry>
     <title>Thgrp — Data Analyst Operations Intern</title>
     <link href="https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938" rel="alternate"/>
     <id>workday:thgrp:/job/Remote/Data-Analyst-Operations-Intern_R-1938</id>
@@ -30,6 +36,12 @@
     <id>interndoor:ats:smartrecruiters:Konecranes:744000167858339</id>
     <updated>2026-12-18T13:41:12Z</updated>
     <summary>Pune, in · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Rolls-Royce — Intern- Software Development and Data Science</title>
+    <link href="https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431" rel="alternate"/>
+    <id>workday:rollsroyce:/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431</id>
+    <updated>2026-12-18T06:13:14Z</updated>
+    <summary>Pune · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
     <title>Rocket Software — Software Engineering Intern</title>
     <link href="https://rocket.wd5.myworkdayjobs.com/rocket_careers/job/Pune-India/Software-Engineering-Intern---NextGen_R2026-6895?source=interndoor&amp;ref=interndoor" rel="alternate"/>
@@ -294,17 +306,5 @@
     <id>ypatodkar:bayesian-health:bayesian-health_ashby_4fc0701b-2fd3-4ee0-b39a-04c15e93b269</id>
     <updated>2026-12-09T23:09:17Z</updated>
     <summary>Remote · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Oceaneering — Software Development Apprentice</title>
-    <link href="https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12116?ref=interndoor" rel="alternate"/>
-    <id>interndoor:ats:oraclecloud:ebfr.fa.us2.oraclecloud.com:12116</id>
-    <updated>2026-12-09T07:30:50Z</updated>
-    <summary>Chandigarh, India, On-site · Software · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Uniphore — Full Stack AI Engineer Internship</title>
-    <link href="https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1?source=interndoor&amp;ref=interndoor" rel="alternate"/>
-    <id>interndoor:4499856810</id>
-    <updated>2026-12-10T11:09:31Z</updated>
-    <summary>Bengaluru, Karnataka, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
   </entry>
 </feed>

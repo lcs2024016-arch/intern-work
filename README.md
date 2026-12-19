@@ -13,25 +13,28 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-422-6366f1?style=for-the-badge" alt="Open Roles" />
-    <img src="https://img.shields.io/badge/Companies-6077-22c55e?style=for-the-badge" alt="Companies" />
+    <img src="https://img.shields.io/badge/Open%20Roles-424-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Companies-6091-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 19, 2026 at 07:27 UTC</em></p>
+  <p><em>Last updated: Dec 19, 2026 at 13:57 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>254 open</kbd>
+## Summer 2027 (India) <kbd>256 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
+| **Analog Devices** | Embedded Intern <sup>~</sup> 🆕 | `Software` | B.Tech/BS | India, Bangalore, Nova | Dec 18, 2026 | [Apply ↗](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117) |
 | **Bugsmirror** | Mobile Application Developer intern <sup>~</sup> 🆕 | `Software` | **₹8,000 / month**<br>B.Tech/B.E | Indore, Madhya Pradesh, India, On-site | Dec 18, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4502515033/) |
 | | <sub>`java` `kotlin` `android sdk` `rest api`</sub> ||||||
 | **Rebel Foods** | Data Analyst Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Mumbai Metropolitan Region, On-site | Dec 18, 2026 | [Apply ↗](https://forms.gle/JLPCtawqY6naqR169?ref=interndoor) |
 | | <sub>`sql` `power bi` `tableau` `excel`</sub> ||||||
 | **Konecranes** | AI Trainee <sup>~</sup> 🆕 | `Data &amp; ML/AI` | B.Tech/M.Tech | Pune, in | Dec 18, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/Konecranes/744000167858339?ref=interndoor) |
 | | <sub>`python` `llms` `prompt engineering` `git`</sub> ||||||
+| **Rolls-Royce** | Intern- Software Development and Data Science 🆕 | `Data &amp; ML/AI` | B.Tech/BS | Pune | Dec 18, 2026 | [Apply ↗](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431) |
+| | <sub>`Python` `C#` `JavaScript` `SQL`</sub> ||||||
 | **Rocket Software** | Software Engineering Intern <sup>~</sup> 🆕 | `Software` | — | Pune Division, Maharashtra, India, On… | Dec 17, 2026 | [Apply ↗](https://rocket.wd5.myworkdayjobs.com/rocket_careers/job/Pune-India/Software-Engineering-Intern---NextGen_R2026-6895?source=interndoor&ref=interndoor) |
 | | <sub>`programming languages` `software development`</sub> ||||||
 | **Rolls-Royce** | Data Science Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Pune | Dec 17, 2026 | [Apply ↗](https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431?ref=interndoor) |
@@ -248,7 +251,7 @@
 | | <sub>`python` `tensorflow` `pytorch`</sub> ||||||
 | **Cropin** | Quality Assurance Intern <sup>~</sup> | `Other` | BCA/MCA/BE | Bengaluru, Karnataka, India, On-site | Nov 18, 2026 | [Apply ↗](https://forms.gle/6VFVndGydbuL1Tqi7?ref=interndoor) |
 | | <sub>`selenium` `java` `python` `databases`</sub> ||||||
-| **American Express** | Apprentice Software Engineer <sup>~</sup> 🆕 | `Software` | B.Tech/BS | Bengaluru, Karnataka, India | Nov 17, 2026 | [Apply ↗](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/26016647/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) |
+| **American Express** | Apprentice Software Engineer <sup>~</sup> | `Software` | B.Tech/BS | Bengaluru, Karnataka, India | Nov 17, 2026 | [Apply ↗](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/26016647/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) |
 | | <sub>`java` `javascript` `python` `api`</sub> ||||||
 | **Nasdaq** | Data Science Intern <sup>~</sup> | `Data &amp; ML/AI` | Data Science | India - Bangalore - Karnataka | Nov 17, 2026 | [Apply ↗](https://nasdaq.wd1.myworkdayjobs.com/en-US/job_postings/job/India---Bangalore---Karnataka/Data-Science-Intern_R0027031?ref=interndoor) |
 | | <sub>`python` `sql` `fastapi` `docker`</sub> ||||||
@@ -704,10 +707,10 @@
 | **Veeam Software** | AI &amp; Automation Engineering Intern - Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955296101) |
 | **Veeam Software** | People &amp; Culture AI Transformation Intern- Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (338 of 422)._
+_~ = the title doesn't state a year; bucketed here from its posting date (339 of 424)._
 
 <details>
-<summary><strong>Recently closed</strong> — 64 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 60 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
@@ -725,7 +728,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (338 of
 | Fam | Backend Engineering Intern | Summer 2027 | 2026-12-18 |
 | Carousell Group | Data Scientist Intern | Summer 2027 | 2026-12-18 |
 | Volody | QA intern | Summer 2027 | 2026-12-18 |
-| Rolls-Royce | Intern- Software Development and Data Science | Summer 2027 | 2026-12-18 |
 | Appinventiv | Software Intern | Summer 2027 | 2026-12-18 |
 | Times Internet | Software Quality Assurance Intern | Summer 2027 | 2026-12-18 |
 | Revvity | Intern - Software Developer | Summer 2027 | 2026-12-18 |
@@ -736,6 +738,7 @@ _~ = the title doesn't state a year; bucketed here from its posting date (338 of
 | Realm Alliance | Software Engineer - Intern | Term Unconfirmed | 2026-12-17 |
 | Wabtec Corporation | Software Development Trainee | Summer 2027 | 2026-12-17 |
 | Convin | Backend Intern | Summer 2027 | 2026-12-17 |
+| Snapmint | AI Creative Experience Design Intern | Summer 2027 | 2026-12-16 |
 
 </details>
 
@@ -752,7 +755,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,078 companies** across **27 ATS platforms** · 94% fetch success · real posted dates on 96% of open roles · median detection lag 21.7h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,092 companies** across **27 ATS platforms** · 97% fetch success · real posted dates on 96% of open roles · median detection lag 21.7h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 
@@ -768,7 +771,7 @@ Companies are found two ways: dataset mining for ATS tokens, and InternDoer's pu
 
 ## Platforms polled
 
-- **Applicant tracking systems** — 6,021 companies
+- **Applicant tracking systems** — 6,035 companies
 - **Aggregators** — 23 companies
 - **Indian job portals** — 22 companies
 - **Custom careers scrapers** — 9 companies
