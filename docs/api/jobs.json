@@ -381,6 +381,38 @@
     "scope": "india"
   },
   {
+    "id": "workday:caci:/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752",
+    "company": "CACI",
+    "title": "Software Development/Engineer Intern - Summer 2027",
+    "season": "Summer 2027",
+    "season_inferred": false,
+    "category": "Software",
+    "region": "Remote",
+    "location": "Remote (Any State)",
+    "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752",
+    "posted_at": "2026-12-15T00:00:00Z",
+    "first_seen_at": "2026-12-16T21:44:12Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "Go",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Angular",
+      "AWS",
+      "Linux"
+    ],
+    "source": "workday",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4501451604",
     "company": "Kodo",
     "title": "Data Science + AI Intern",
@@ -5570,6 +5602,29 @@
       "LLM APIs"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:thales:/job/Bangalore/Embedded-Software-Intern_R0347902",
+    "company": "Thales",
+    "title": "Embedded Software Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bangalore",
+    "url": "https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902",
+    "posted_at": "2026-11-10T00:00:00Z",
+    "first_seen_at": "2026-11-10T16:55:48Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [],
+    "source": "workday",
     "scope": "india"
   },
   {
@@ -11114,29 +11169,6 @@
       "linux"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:talentmanagementsolution:/job/India-Jonas-Collections-and-Recovery-Inc/Cybersecurity-GRC-Intern_R47560",
-    "company": "Member Solutions",
-    "title": "Cybersecurity GRC Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Other",
-    "region": "India",
-    "location": "India (Jonas Collections and Recovery Inc)",
-    "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/India-Jonas-Collections-and-Recovery-Inc/Cybersecurity-GRC-Intern_R47560",
-    "posted_at": null,
-    "first_seen_at": "2026-12-16T13:12:35Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": null,
-    "source": "workday",
     "scope": "india"
   },
   {
