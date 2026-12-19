@@ -13,28 +13,25 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-424-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Open%20Roles-419-6366f1?style=for-the-badge" alt="Open Roles" />
     <img src="https://img.shields.io/badge/Companies-6091-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 19, 2026 at 13:57 UTC</em></p>
+  <p><em>Last updated: Dec 19, 2026 at 18:09 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>256 open</kbd>
+## Summer 2027 (India) <kbd>251 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
-| **Analog Devices** | Embedded Intern <sup>~</sup> 🆕 | `Software` | B.Tech/BS | India, Bangalore, Nova | Dec 18, 2026 | [Apply ↗](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117) |
 | **Bugsmirror** | Mobile Application Developer intern <sup>~</sup> 🆕 | `Software` | **₹8,000 / month**<br>B.Tech/B.E | Indore, Madhya Pradesh, India, On-site | Dec 18, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4502515033/) |
 | | <sub>`java` `kotlin` `android sdk` `rest api`</sub> ||||||
 | **Rebel Foods** | Data Analyst Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Mumbai Metropolitan Region, On-site | Dec 18, 2026 | [Apply ↗](https://forms.gle/JLPCtawqY6naqR169?ref=interndoor) |
 | | <sub>`sql` `power bi` `tableau` `excel`</sub> ||||||
 | **Konecranes** | AI Trainee <sup>~</sup> 🆕 | `Data &amp; ML/AI` | B.Tech/M.Tech | Pune, in | Dec 18, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/Konecranes/744000167858339?ref=interndoor) |
 | | <sub>`python` `llms` `prompt engineering` `git`</sub> ||||||
-| **Rolls-Royce** | Intern- Software Development and Data Science 🆕 | `Data &amp; ML/AI` | B.Tech/BS | Pune | Dec 18, 2026 | [Apply ↗](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431) |
-| | <sub>`Python` `C#` `JavaScript` `SQL`</sub> ||||||
 | **Rocket Software** | Software Engineering Intern <sup>~</sup> 🆕 | `Software` | — | Pune Division, Maharashtra, India, On… | Dec 17, 2026 | [Apply ↗](https://rocket.wd5.myworkdayjobs.com/rocket_careers/job/Pune-India/Software-Engineering-Intern---NextGen_R2026-6895?source=interndoor&ref=interndoor) |
 | | <sub>`programming languages` `software development`</sub> ||||||
 | **Rolls-Royce** | Data Science Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Pune | Dec 17, 2026 | [Apply ↗](https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431?ref=interndoor) |
@@ -114,8 +111,6 @@
 | | <sub>`java` `kotlin` `angular` `rust`</sub> ||||||
 | **Honeywell** | Software Engineering Intern <sup>~</sup> | `Software` | Bachelors | Hyderabad, Telangana, India, On-site | Dec 07, 2026 | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/159841?ref=interndoor) |
 | | <sub>`java` `python` `c++`</sub> ||||||
-| **Flam** | Artificial Intelligence Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Bengaluru, Karnataka, India, On-site | Dec 06, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4496402752/) |
-| | <sub>`python` `llms` `prompt engineering` `rest apis`</sub> ||||||
 | **TraceLink** | Software Engineer Intern <sup>~</sup> | `Software` | — | Pune/Pimpri-Chinchwad Area | Dec 05, 2026 | [Apply ↗](https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5311780007&ref=interndoor) |
 | | <sub>`java` `python` `javascript` `spring boot`</sub> ||||||
 | **Northern Trust** | Software Intern <sup>~</sup> | `Software` | — | Pune Division, Maharashtra, India, On… | Dec 04, 2026 | [Apply ↗](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057?src=sns-102&source=APPLICANT_SOURCE-6-210&ref=interndoor) |
@@ -207,8 +202,6 @@
 | | <sub>`elevenlabs` `adobe audition` `reaper` `pro tools`</sub> ||||||
 | **Mastek** | SDE Intern <sup>~</sup> | `Other` | — | Mumbai, Maharashtra, India | Nov 23, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4492369849/) |
 | | <sub>`python` `java` `sql` `angular`</sub> ||||||
-| **Appinventiv** | Software Intern <sup>~</sup> | `Software` | Computer Science/IT | India | Nov 23, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4492608330/) |
-| | <sub>`java` `python` `git` `object-oriented programming`</sub> ||||||
 | **Volody** | Software Tester intern <sup>~</sup> | `Software` | Computer Science/Information Technology | Mumbai, Maharashtra, India, On-site | Nov 23, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4493728984/) |
 | | <sub>`test execution`</sub> ||||||
 | **QpiAI** | Cybersecurity Intern <sup>~</sup> | `Other` | M.Tech / M.Sc / MCA | Bengaluru, Karnataka, India | Nov 23, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4493739851/) |
@@ -241,10 +234,6 @@
 | | <sub>`java` `python` `c++`</sub> ||||||
 | **Enveu** | Devops Intern <sup>~</sup> | `Software` | — | Noida, UP, India, On-site | Nov 18, 2026 | [Apply ↗](https://enveu.keka.com/careers/jobdetails/170726?ref=interndoor) |
 | | <sub>`linux` `docker` `git` `bash`</sub> ||||||
-| **pharma&amp;** | PowerApps Developer Intern <sup>~</sup> | `Software` | **₹15,000 / month**<br>Computer Science/Information Systems | Hyderabad, Telangana, India | Nov 18, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4490877817/) |
-| | <sub>`powerapps` `power automate` `sharepoint` `teams`</sub> ||||||
-| **Appinventiv** | Software Intern <sup>~</sup> | `Software` | Computer Science/IT | India | Nov 18, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4490890697/) |
-| | <sub>`java` `python` `git` `object-oriented programming`</sub> ||||||
 | **Signzy** | Quality Assurance Intern <sup>~</sup> | `Other` | — | Bengaluru, Karnataka, India, On-site | Nov 18, 2026 | [Apply ↗](https://signzy.keka.com/careers/jobdetails/134560?ref=interndoor) |
 | | <sub>`python` `javascript` `java` `rest api`</sub> ||||||
 | **Honeywell Technologies** | AI Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Bengaluru, Karnataka, India, On-site | Nov 18, 2026 | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/162526/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) |
@@ -505,6 +494,7 @@
 | | <sub>`azure` `docker` `kubernetes` `terraform`</sub> ||||||
 | **Tower Research Capital** | AI/ML Intern | `Data &amp; ML/AI` | PhD | gurgaon | Aug 20, 2026 | [Apply ↗](https://www.tower-research.com/open-positions/?gh_jid=8143756) |
 | | <sub>`python` `tensorflow` `pytorch` `git`</sub> ||||||
+| **Member Solutions** | Cybersecurity GRC Intern <sup>~</sup> | `Other` | — | India (Jonas Collections and Recovery… | — | [Apply ↗](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/India-Jonas-Collections-and-Recovery-Inc/Cybersecurity-GRC-Intern_R47560) |
 | **Zavo** | Backend Intern <sup>~</sup> | `Software` | — | Bangalore | — | [Apply ↗](https://www.instahyre.com/job-514477-backend-intern-internship-at-zavo-bangalore/) |
 | **Truecaller** | Developer Relations Intern <sup>~</sup> | `Software` | — | Gurgaon | — | [Apply ↗](https://www.instahyre.com/job-445808-developer-relations-intern-internship-at-truecaller-gurgaon/) |
 | **SSTPath** | Angular Developer - Intern <sup>~</sup> | `Software` | — | Bangalore,Hyderabad | — | [Apply ↗](https://www.instahyre.com/job-447008-angular-developer-intern-internship-at-sstpath-bangalore-hyderabad/) |
@@ -707,13 +697,19 @@
 | **Veeam Software** | AI &amp; Automation Engineering Intern - Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955296101) |
 | **Veeam Software** | People &amp; Culture AI Transformation Intern- Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (339 of 424)._
+_~ = the title doesn't state a year; bucketed here from its posting date (335 of 419)._
 
 <details>
-<summary><strong>Recently closed</strong> — 60 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 65 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| pharma&amp; | PowerApps Developer Intern | Summer 2027 | 2026-12-19 |
+| Appinventiv | Software Intern | Summer 2027 | 2026-12-19 |
+| Appinventiv | Software Intern | Summer 2027 | 2026-12-19 |
+| Flam | Artificial Intelligence Intern | Summer 2027 | 2026-12-19 |
+| Analog Devices | Embedded Intern | Summer 2027 | 2026-12-19 |
+| Rolls-Royce | Intern- Software Development and Data Science | Summer 2027 | 2026-12-19 |
 | Appinventiv | Software Trainee | Summer 2027 | 2026-12-19 |
 | Menstrupedia | PHP Developer Intern | Summer 2027 | 2026-12-19 |
 | CACI | Software Development/Engineer Intern - Summer 2027 | Summer 2027 | 2026-12-19 |
@@ -724,7 +720,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (339 of
 | slice | SDE Intern | Summer 2027 | 2026-12-19 |
 | CareSource | 2027 Summer Internship Program - AI Healthcare Operations | Summer 2027 | 2026-12-19 |
 | CareSource | 2027 Summer Internship Program - Cybersecurity | Summer 2027 | 2026-12-19 |
-| Member Solutions | Cybersecurity GRC Intern | Summer 2027 | 2026-12-19 |
 | Fam | Backend Engineering Intern | Summer 2027 | 2026-12-18 |
 | Carousell Group | Data Scientist Intern | Summer 2027 | 2026-12-18 |
 | Volody | QA intern | Summer 2027 | 2026-12-18 |
@@ -734,11 +729,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (339 of
 | Motorola | GenAI &amp; Machine Learning Intern | Summer 2027 | 2026-12-18 |
 | Appinventiv | Software Intern | Summer 2027 | 2026-12-18 |
 | OakNorth | AI Intern | Summer 2027 | 2026-12-17 |
-| Rubrik | Software Engineer (UI) - Winter Intern | Summer 2027 | 2026-12-17 |
-| Realm Alliance | Software Engineer - Intern | Term Unconfirmed | 2026-12-17 |
-| Wabtec Corporation | Software Development Trainee | Summer 2027 | 2026-12-17 |
-| Convin | Backend Intern | Summer 2027 | 2026-12-17 |
-| Snapmint | AI Creative Experience Design Intern | Summer 2027 | 2026-12-16 |
 
 </details>
 
@@ -755,7 +745,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,092 companies** across **27 ATS platforms** · 97% fetch success · real posted dates on 96% of open roles · median detection lag 21.7h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,092 companies** across **27 ATS platforms** · 99% fetch success · real posted dates on 96% of open roles · median detection lag 21.7h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 
