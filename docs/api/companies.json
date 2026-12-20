@@ -1,9 +1,9 @@
 {
-  "total": 6091,
+  "total": 6094,
   "by_ats": {
     "workday": 1716,
-    "greenhouse": 1358,
-    "ashby": 998,
+    "greenhouse": 1359,
+    "ashby": 1000,
     "smartrecruiters": 904,
     "lever": 509,
     "workable": 267,
@@ -12178,6 +12178,11 @@
       "ats": "greenhouse"
     },
     {
+      "name": "Freetrade",
+      "slug": "freetrade",
+      "ats": "ashby"
+    },
+    {
       "name": "Freight",
       "slug": "freight",
       "ats": "workday",
@@ -22889,6 +22894,11 @@
       "ats": "lever"
     },
     {
+      "name": "Parambil",
+      "slug": "parambil",
+      "ats": "ashby"
+    },
+    {
       "name": "Parasail",
       "slug": "parasail",
       "ats": "ashby"
@@ -27150,7 +27160,7 @@
       "site": "shicareers"
     },
     {
-      "name": "Shield",
+      "name": "SHIELD",
       "slug": "shield",
       "ats": "greenhouse"
     },
@@ -34130,6 +34140,11 @@
       "ats": "workday",
       "wd": "wd5",
       "site": "ZOLLMedicalCorp"
+    },
+    {
+      "name": "Zolo",
+      "slug": "zolo",
+      "ats": "greenhouse"
     },
     {
       "name": "Zomato",
