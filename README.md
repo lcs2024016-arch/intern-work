@@ -13,16 +13,16 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-419-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Open%20Roles-417-6366f1?style=for-the-badge" alt="Open Roles" />
     <img src="https://img.shields.io/badge/Companies-6094-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 20, 2026 at 15:07 UTC</em></p>
+  <p><em>Last updated: Dec 20, 2026 at 19:13 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>251 open</kbd>
+## Summer 2027 (India) <kbd>249 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -226,8 +226,6 @@
 | | <sub>`python` `javascript` `react.js` `node.js`</sub> ||||||
 | **Enveu** | Devops Intern <sup>~</sup> | `Software` | — | Noida, Uttar Pradesh, India, On-site | Nov 19, 2026 | [Apply ↗](https://enveu.keka.com/careers/jobdetails/170726?source=interndoor&ref=interndoor) |
 | | <sub>`linux` `networking` `aws` `docker`</sub> ||||||
-| **Siemens** | QA Intern <sup>~</sup> | `Other` | B.Tech | Noida, Uttar Pradesh, India, On-site | Nov 19, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4492179801/) |
-| | <sub>`java` `j2ee` `spring boot` `mysql`</sub> ||||||
 | **Roxiler Systems** | Full Stack AI - Trainee Internship in Pune <sup>~</sup> | `Data &amp; ML/AI` | — | Pune Division, Maharashtra, India, On… | Nov 19, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4492239337/) |
 | | <sub>`reactjs` `expressjs` `aws` `azure`</sub> ||||||
 | **Honeywell** | Software Engineering Intern <sup>~</sup> | `Software` | Bachelors | Bengaluru, Karnataka, India, On-site | Nov 18, 2026 | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/161636?ref=interndoor) |
@@ -450,8 +448,6 @@
 | | <sub>`python` `matlab` `git` `jira`</sub> ||||||
 | **Marvell Technology** | Research Intern Physical AI GPU <sup>~</sup> | `Data &amp; ML/AI` | PhD/MTech by Research | Hyderabad | Oct 01, 2026 | [Apply ↗](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253?ref=interndoor) |
 | | <sub>`cuda` `pytorch` `tensorflow` `c/c++`</sub> ||||||
-| **Heads Up For Tails** | QA Intern <sup>~</sup> | `Other` | — | Gurugram, Haryana, India | Sep 30, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4472339005/) |
-| | <sub>`test scenarios` `testing` `test cases`</sub> ||||||
 | **Rubrik** | Software Engineer Intern <sup>~</sup> | `Software` | — | Bengaluru, Karnataka, India, On-site | Sep 29, 2026 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8166523?gh_jid=8166523&gh_src=2e352a8a1us&ref=interndoor) |
 | | <sub>`java` `c/c++` `scala` `python`</sub> ||||||
 | **NatWest Group** | AI ML Trainee <sup>~</sup> | `Data &amp; ML/AI` | B.Tech/M.Tech | Bengaluru, Karnataka, India, On-site | Sep 29, 2026 | [Apply ↗](https://jobs.natwestgroup.com/jobs/18289724-ai-ml-trainee-6-month-fixed-term-contract-2026-graduates?tm_job=R-00285898-OTHLOC-IND-5FBAN016&tm_event=view&tm_company=861&bid=56&ref=interndoor) |
@@ -511,7 +507,7 @@
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
-| **Thgrp** | Data Analyst Operations Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | B.Tech/BS | Remote | Dec 18, 2026 | [Apply ↗](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
+| **Thgrp** | Data Analyst Operations Intern <sup>~</sup> | `Data &amp; ML/AI` | B.Tech/BS | Remote | Dec 18, 2026 | [Apply ↗](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
 | **Motorola Solutions** | Internship for Oracle CPQ Cloud <sup>~</sup> | `Software` | — | Bengaluru, Karnataka, India, Remote | Dec 16, 2026 | [Apply ↗](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-offsite-India/Internship-for-Oracle-CPQ-Cloud_R69490/apply/autofillWithResume?source=interndoor&ref=interndoor) |
 | | <sub>`cpq` `technical solutions`</sub> ||||||
 | **IQVIA** | Software Engineering Intern <sup>~</sup> | `Software` | B.E./B.Tech | Bangalore, India, Hybrid | Dec 16, 2026 | [Apply ↗](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Bangalore-India/Intern_R1585023?ref=interndoor) |
@@ -698,13 +694,15 @@
 | **Veeam Software** | AI &amp; Automation Engineering Intern - Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955296101) |
 | **Veeam Software** | People &amp; Culture AI Transformation Intern- Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (335 of 419)._
+_~ = the title doesn't state a year; bucketed here from its posting date (333 of 417)._
 
 <details>
-<summary><strong>Recently closed</strong> — 57 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 59 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Heads Up For Tails | QA Intern | Summer 2027 | 2026-12-20 |
+| Siemens | QA Intern | Summer 2027 | 2026-12-20 |
 | Analog Devices | Embedded Intern | Summer 2027 | 2026-12-20 |
 | PayPal | Data Science Intern | Summer 2027 | 2026-12-20 |
 | Thales | Embedded Software Intern | Summer 2027 | 2026-12-20 |
@@ -728,8 +726,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (335 of
 | Volody | QA intern | Summer 2027 | 2026-12-18 |
 | Appinventiv | Software Intern | Summer 2027 | 2026-12-18 |
 | Times Internet | Software Quality Assurance Intern | Summer 2027 | 2026-12-18 |
-| Motorola | GenAI &amp; Machine Learning Intern | Summer 2027 | 2026-12-18 |
-| Appinventiv | Software Intern | Summer 2027 | 2026-12-18 |
 
 </details>
 

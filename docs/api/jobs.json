@@ -3940,35 +3940,6 @@
     "scope": "global"
   },
   {
-    "id": "interndoor:4492179801",
-    "company": "Siemens",
-    "title": "QA Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Other",
-    "region": "India",
-    "location": "Noida, Uttar Pradesh, India, On-site",
-    "url": "https://www.linkedin.com/jobs/view/4492179801/",
-    "posted_at": "2026-11-19",
-    "first_seen_at": "2026-11-19T19:26:58Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech",
-    "experience": null,
-    "skills": [
-      "java",
-      "j2ee",
-      "spring boot",
-      "mysql",
-      "git"
-    ],
-    "source": "interndoor",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:4492239337",
     "company": "Roxiler Systems",
     "title": "Full Stack AI - Trainee Internship in Pune",
@@ -10064,33 +10035,6 @@
     "skills": null,
     "source": "ypatodkar",
     "scope": "global"
-  },
-  {
-    "id": "interndoor:4472339005",
-    "company": "Heads Up For Tails",
-    "title": "QA Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Other",
-    "region": "India",
-    "location": "Gurugram, Haryana, India",
-    "url": "https://www.linkedin.com/jobs/view/4472339005/",
-    "posted_at": "2026-09-30",
-    "first_seen_at": "2026-10-16T13:13:51Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "test scenarios",
-      "testing",
-      "test cases"
-    ],
-    "source": "interndoor",
-    "scope": "india"
   },
   {
     "id": "interndoor:4464049065",
