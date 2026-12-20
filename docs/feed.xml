@@ -4,7 +4,7 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-20T09:04:06Z</updated>
+  <updated>2026-12-20T15:07:23Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
     <title>Curriculum Associates — Intern (Software Engineer)</title>
@@ -12,12 +12,6 @@
     <id>workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1</id>
     <updated>2026-12-19T23:50:17Z</updated>
     <summary>Bangalore, India · Software · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Analog Devices — Embedded Intern</title>
-    <link href="https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117" rel="alternate"/>
-    <id>workday:analogdevices:/job/India-Bangalore-Nova/Embedded-Intern_R269117</id>
-    <updated>2026-12-19T13:57:24Z</updated>
-    <summary>India, Bangalore, Nova · Software · Summer 2027</summary>
   </entry>  <entry>
     <title>Thgrp — Data Analyst Operations Intern</title>
     <link href="https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938" rel="alternate"/>
@@ -102,12 +96,6 @@
     <id>interndoor:4502790920</id>
     <updated>2026-12-16T01:58:54Z</updated>
     <summary>Kharar, Punjab, India, On-site · Software · Summer 2027</summary>
-  </entry>  <entry>
-    <title>PayPal — Data Science Intern</title>
-    <link href="https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639" rel="alternate"/>
-    <id>workday:paypal:/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639</id>
-    <updated>2026-12-16T01:58:54Z</updated>
-    <summary>Chennai, Tamil Nadu, India · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
     <title>Kodo — Data Science + AI Intern</title>
     <link href="https://www.linkedin.com/jobs/view/4501451604/" rel="alternate"/>
@@ -306,5 +294,17 @@
     <id>interndoor:4499346381</id>
     <updated>2026-12-09T23:09:17Z</updated>
     <summary>Noida, Uttar Pradesh, India, Hybrid · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Bayesian Health — Data Science Intern</title>
+    <link href="https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269" rel="alternate"/>
+    <id>ypatodkar:bayesian-health:bayesian-health_ashby_4fc0701b-2fd3-4ee0-b39a-04c15e93b269</id>
+    <updated>2026-12-09T23:09:17Z</updated>
+    <summary>Remote · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Oceaneering — Software Development Apprentice</title>
+    <link href="https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12116?ref=interndoor" rel="alternate"/>
+    <id>interndoor:ats:oraclecloud:ebfr.fa.us2.oraclecloud.com:12116</id>
+    <updated>2026-12-09T07:30:50Z</updated>
+    <summary>Chandigarh, India, On-site · Software · Summer 2027</summary>
   </entry>
 </feed>
