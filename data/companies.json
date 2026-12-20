@@ -12148,6 +12148,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Freetrade",
+    "slug": "freetrade",
+    "ats": "ashby"
+  },
+  {
     "name": "Freight",
     "slug": "freight",
     "ats": "workday",
@@ -22859,6 +22864,11 @@
     "ats": "lever"
   },
   {
+    "name": "Parambil",
+    "slug": "parambil",
+    "ats": "ashby"
+  },
+  {
     "name": "Parasail",
     "slug": "parasail",
     "ats": "ashby"
@@ -27120,7 +27130,7 @@
     "site": "shicareers"
   },
   {
-    "name": "Shield",
+    "name": "SHIELD",
     "slug": "shield",
     "ats": "greenhouse"
   },
@@ -34100,6 +34110,11 @@
     "ats": "workday",
     "wd": "wd5",
     "site": "ZOLLMedicalCorp"
+  },
+  {
+    "name": "Zolo",
+    "slug": "zolo",
+    "ats": "greenhouse"
   },
   {
     "name": "Zomato",
