@@ -31139,6 +31139,11 @@
     "ats": "lever"
   },
   {
+    "name": "Tutor Intelligence",
+    "slug": "tutor-intelligence",
+    "ats": "ashby"
+  },
+  {
     "name": "Tutor Perini Corporation",
     "slug": "tutorperini",
     "ats": "workday",
