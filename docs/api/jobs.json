@@ -1,5 +1,34 @@
 [
   {
+    "id": "interndoor:4502513547",
+    "company": "Konecranes",
+    "title": "AI Trainee",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4502513547/",
+    "posted_at": "2026-12-18",
+    "first_seen_at": "2026-12-21T08:16:09Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/M.Tech",
+    "experience": null,
+    "skills": [
+      "python",
+      "llms",
+      "prompt engineering",
+      "vector databases",
+      "git"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "workday:thgrp:/job/Remote/Data-Analyst-Operations-Intern_R-1938",
     "company": "Thgrp",
     "title": "Data Analyst Operations Intern",
@@ -666,6 +695,35 @@
       "numpy",
       "scikit-learn",
       "matplotlib"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "interndoor:4502218531",
+    "company": "Amazon",
+    "title": "SDE I Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Other",
+    "region": "India",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "url": "https://www.amazon.jobs/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition?cmpid=SPLICX0248M&utm_source=interndoor&utm_campaign=cxro&utm_medium=social_media&utm_content=job_posting&ss=paid&ref=interndoor",
+    "posted_at": "2026-12-14",
+    "first_seen_at": "2026-12-21T08:16:09Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "c/c++",
+      "python",
+      "java",
+      "perl",
+      "object-oriented design"
     ],
     "source": "interndoor",
     "scope": "india"
@@ -5514,6 +5572,29 @@
       "LLM APIs"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:thales:/job/Bangalore/Embedded-Software-Intern_R0347902",
+    "company": "Thales",
+    "title": "Embedded Software Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bangalore",
+    "url": "https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902",
+    "posted_at": "2026-11-10T00:00:00Z",
+    "first_seen_at": "2026-11-10T16:55:48Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [],
+    "source": "workday",
     "scope": "india"
   },
   {
@@ -11031,29 +11112,6 @@
       "linux"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:valeo:/job/Chennai/Intern---AI_REQ2025061319",
-    "company": "Valeo",
-    "title": "Intern - AI",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Chennai",
-    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319",
-    "posted_at": null,
-    "first_seen_at": "2026-12-16T01:58:54Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": null,
-    "source": "workday",
     "scope": "india"
   },
   {

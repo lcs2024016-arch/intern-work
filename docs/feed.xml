@@ -4,9 +4,15 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-21T01:58:46Z</updated>
+  <updated>2026-12-21T08:16:09Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
+    <title>Konecranes — AI Trainee</title>
+    <link href="https://www.linkedin.com/jobs/view/4502513547/" rel="alternate"/>
+    <id>interndoor:4502513547</id>
+    <updated>2026-12-21T08:16:09Z</updated>
+    <summary>Pune Division, Maharashtra, India · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
     <title>Thgrp — Data Analyst Operations Intern</title>
     <link href="https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938" rel="alternate"/>
     <id>workday:thgrp:/job/Remote/Data-Analyst-Operations-Intern_R-1938</id>
@@ -151,6 +157,12 @@
     <updated>2026-12-15T06:05:08Z</updated>
     <summary>India, Remote · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
+    <title>Amazon — SDE I Intern</title>
+    <link href="https://www.amazon.jobs/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition?cmpid=SPLICX0248M&amp;utm_source=interndoor&amp;utm_campaign=cxro&amp;utm_medium=social_media&amp;utm_content=job_posting&amp;ss=paid&amp;ref=interndoor" rel="alternate"/>
+    <id>interndoor:4502218531</id>
+    <updated>2026-12-21T08:16:09Z</updated>
+    <summary>Pune/Pimpri-Chinchwad Area · Other · Summer 2027</summary>
+  </entry>  <entry>
     <title>Skydio — Wireless Software Engineer Intern - Summer 2027</title>
     <link href="https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639" rel="alternate"/>
     <id>ypatodkar:skydio:skydio_ashby_2282be30-b1b5-41d5-b0b3-d72215338639</id>
@@ -294,17 +306,5 @@
     <id>interndoor:ats:oraclecloud:ebfr.fa.us2.oraclecloud.com:12116</id>
     <updated>2026-12-09T07:30:50Z</updated>
     <summary>Chandigarh, India, On-site · Software · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Uniphore — Full Stack AI Engineer Internship</title>
-    <link href="https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1?source=interndoor&amp;ref=interndoor" rel="alternate"/>
-    <id>interndoor:4499856810</id>
-    <updated>2026-12-10T11:09:31Z</updated>
-    <summary>Bengaluru, Karnataka, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Philips — Software Intern</title>
-    <link href="https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754/?source=interndoor&amp;ref=interndoor" rel="alternate"/>
-    <id>interndoor:4498681662</id>
-    <updated>2026-12-08T23:03:21Z</updated>
-    <summary>Bengaluru, Karnataka, India, Hybrid · Software · Summer 2027</summary>
   </entry>
 </feed>
