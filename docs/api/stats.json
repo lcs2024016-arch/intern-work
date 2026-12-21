@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T08:16:09Z",
-  "duration_seconds": 547.9,
-  "companies_total": 6095,
+  "generated_at": "2026-12-21T18:34:56Z",
+  "duration_seconds": 566.5,
+  "companies_total": 6096,
   "companies_by_source": {
     "greenhouse": 1359,
     "lever": 509,
     "smartrecruiters": 904,
     "workable": 267,
-    "ashby": 1000,
+    "ashby": 1001,
     "recruitee": 2,
     "workday": 1716,
     "oracle": 155,
@@ -31,52 +31,52 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 514,
-  "fetched_ok": 5577,
-  "fetch_errors": 4,
+  "quarantined": 506,
+  "fetched_ok": 5575,
+  "fetch_errors": 15,
   "errors_by_source": {
-    "greenhouse": 2,
-    "workable": 1,
-    "instahyre": 1
+    "ashby": 3,
+    "greenhouse": 8,
+    "workable": 4
   },
-  "fetch_success_rate": 0.999,
-  "roles_matched": 91,
-  "roles_cycle_inferred": 83,
+  "fetch_success_rate": 0.997,
+  "roles_matched": 95,
+  "roles_cycle_inferred": 87,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 30,
+  "dropped_offcycle_by_text": 38,
   "roles_by_source": {
     "amazon": 1,
-    "workday": 3,
+    "workday": 5,
     "ashby": 3,
-    "interndoor": 64,
+    "interndoor": 66,
     "greenhouse": 4,
     "ypatodkar": 12,
     "unstop": 4
   },
   "roles_by_cycle": {
-    "Summer 2027": 91
+    "Summer 2027": 95
   },
   "roles_by_category": {
-    "Data & ML/AI": 31,
-    "Software": 47,
+    "Data & ML/AI": 34,
+    "Software": 48,
     "Other": 13
   },
   "roles_by_region": {
-    "India": 72,
+    "India": 76,
     "Remote": 19
   },
   "posted_date_coverage": 0.967,
-  "enriched_this_run": 18,
-  "enrichment_detail_fetches": 0,
-  "purged_this_run": 0,
+  "enriched_this_run": 20,
+  "enrichment_detail_fetches": 2,
+  "purged_this_run": 4,
   "dates_repaired": 0,
   "links_checked": 60,
   "removed_dead_links": 0,
-  "new_this_run": 2,
-  "open_total": 418,
+  "new_this_run": 4,
+  "open_total": 422,
   "detection_latency": {
-    "median_minutes": 1304.2,
-    "sample_size": 33,
+    "median_minutes": 1220.8,
+    "sample_size": 37,
     "window_days": 7
   }
 }
