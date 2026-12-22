@@ -1293,6 +1293,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Alloy Partners",
+    "slug": "alloy-partners",
+    "ats": "workable"
+  },
+  {
     "name": "Allstate Insurance Company",
     "slug": "allstate",
     "ats": "workday",
@@ -6830,6 +6835,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Clerk-Tech",
+    "slug": "clerk",
+    "ats": "ashby"
+  },
+  {
     "name": "Cleveland Clinic",
     "slug": "ccf",
     "ats": "workday",
@@ -9673,6 +9683,11 @@
     "site": "Echo_Logistics"
   },
   {
+    "name": "Echo Neurotechnologies",
+    "slug": "echo",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Echodyne",
     "slug": "echodynecorp",
     "ats": "greenhouse"
@@ -9923,6 +9938,13 @@
     "name": "Elk Valley Resources",
     "slug": "evr",
     "ats": "lever"
+  },
+  {
+    "name": "Elliottdavis",
+    "slug": "elliottdavis",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "ED"
   },
   {
     "name": "Ellipsislabs",
@@ -12804,6 +12826,13 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "Georgetown_Admin_Careers"
+  },
+  {
+    "name": "Georgia",
+    "slug": "georgia",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "TGC"
   },
   {
     "name": "Georgian Partners Growth",
@@ -16788,6 +16817,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "Kelvion",
+    "slug": "KelvionHoldingGmbH",
+    "ats": "smartrecruiters"
+  },
+  {
     "name": "Kemper",
     "slug": "kemper",
     "ats": "workday",
@@ -16846,6 +16880,13 @@
     "name": "Keycafe",
     "slug": "keycafe",
     "ats": "workable"
+  },
+  {
+    "name": "Keyera",
+    "slug": "keyera",
+    "ats": "workday",
+    "wd": "wd10",
+    "site": "Keyera_Careers"
   },
   {
     "name": "Keyfactor",
@@ -21018,6 +21059,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "New Western Acquisitions",
+    "slug": "newwesterncorporate",
+    "ats": "lever"
+  },
+  {
     "name": "New York ISO",
     "slug": "nyisocoops",
     "ats": "greenhouse"
@@ -22754,6 +22800,11 @@
     "name": "Palantir",
     "slug": "palantir",
     "ats": "lever"
+  },
+  {
+    "name": "Palisade Research",
+    "slug": "palisade-research",
+    "ats": "ashby"
   },
   {
     "name": "Pallet",
@@ -26870,6 +26921,13 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Selfhelp",
+    "slug": "selfhelp",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "SELF_HELP_CAREERS"
+  },
+  {
     "name": "Semgrep",
     "slug": "semgrep",
     "ats": "ashby"
@@ -28243,6 +28301,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "SportsMed Physical Therapy",
+    "slug": "spineandsportsmed",
+    "ats": "lever"
+  },
+  {
     "name": "SpotDraft",
     "slug": "spotdraft",
     "ats": "smartrecruiters"
@@ -29310,6 +29373,11 @@
     "ats": "workday",
     "wd": "wd108",
     "site": "Tapestry_Careers"
+  },
+  {
+    "name": "Tapestry",
+    "slug": "tapestryenergy",
+    "ats": "greenhouse"
   },
   {
     "name": "Target",
@@ -31376,6 +31444,11 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "External"
+  },
+  {
+    "name": "UMRF Ventures Website",
+    "slug": "umrfventures",
+    "ats": "greenhouse"
   },
   {
     "name": "Unacademy",
