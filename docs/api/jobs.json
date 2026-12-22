@@ -1,5 +1,30 @@
 [
   {
+    "id": "interndoor:ats:workday:philips:wd3:jobs-and-careers:597896",
+    "company": "Philips",
+    "title": "Apprentice Software Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bangalore, Hybrid",
+    "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896?ref=interndoor",
+    "posted_at": "2026-12-21",
+    "first_seen_at": "2026-12-22T01:17:14Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "c++"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4504060416",
     "company": "Philips",
     "title": "Apprentice Software Intern",
@@ -33,7 +58,7 @@
     "category": "Data & ML/AI",
     "region": "India",
     "location": "Bangalore, India (ZIN114)",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/JAVA-Developer--Java-Springboot-Microservices-_R69449?ref=interndoor",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/Full-Stack-Developer_R70746?ref=interndoor",
     "posted_at": "2026-12-21",
     "first_seen_at": "2026-12-21T18:34:56Z",
     "salary": null,
@@ -50,32 +75,6 @@
       "data analysis"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:kla:/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579",
-    "company": "KLA",
-    "title": "AI/ML Software Engineer - Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Chennai, India",
-    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "first_seen_at": "2026-12-21T18:34:56Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [
-      "Python",
-      "LLMs"
-    ],
-    "source": "workday",
     "scope": "india"
   },
   {
@@ -128,6 +127,38 @@
       "git"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
+    "company": "Curriculum Associates",
+    "title": "Intern (Software Engineer)",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bangalore, India",
+    "url": "https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-19T23:50:17Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "LLMs",
+      "React",
+      "Git"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {
@@ -509,6 +540,33 @@
       "manual testing"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:paypal:/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
+    "company": "PayPal",
+    "title": "Data Science Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
+    "posted_at": "2026-12-16T00:00:00Z",
+    "first_seen_at": "2026-12-16T01:58:54Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "M.Tech/MS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "Tableau"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {
@@ -11214,6 +11272,29 @@
       "linux"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:talentmanagementsolution:/job/India-Jonas-Collections-and-Recovery-Inc/Cybersecurity-GRC-Intern_R47560",
+    "company": "Member Solutions",
+    "title": "Cybersecurity GRC Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Other",
+    "region": "India",
+    "location": "India (Jonas Collections and Recovery Inc)",
+    "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/India-Jonas-Collections-and-Recovery-Inc/Cybersecurity-GRC-Intern_R47560",
+    "posted_at": null,
+    "first_seen_at": "2026-12-16T13:12:35Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": null,
+    "source": "workday",
     "scope": "india"
   },
   {
