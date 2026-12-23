@@ -1,5 +1,30 @@
 [
   {
+    "id": "interndoor:ats:oraclecloud:ibqbjb.fa.ocs.oraclecloud.com:164588",
+    "company": "Honeywell",
+    "title": "AI Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Pune, Maharashtra, India, On-site",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/164588?ref=interndoor",
+    "posted_at": "2026-12-23",
+    "first_seen_at": "2026-12-23T16:18:21Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "Bachelors",
+    "experience": null,
+    "skills": [
+      "ai algorithms"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:164588",
     "company": "Honeywell",
     "title": "Intern Bachelors AI",
@@ -20,31 +45,6 @@
     "experience": null,
     "skills": [],
     "source": "oracle",
-    "scope": "india"
-  },
-  {
-    "id": "interndoor:ats:oraclecloud:ibqbjb.fa.ocs.oraclecloud.com:164588",
-    "company": "Honeywell",
-    "title": "AI Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Pune, Maharashtra, India, On-site",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/164588?ref=interndoor",
-    "posted_at": "2026-12-23",
-    "first_seen_at": "2026-12-23T16:18:21Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "Python"
-    ],
-    "source": "interndoor",
     "scope": "india"
   },
   {
@@ -267,29 +267,6 @@
     "scope": "india"
   },
   {
-    "id": "workday:motorolasolutions:/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679",
-    "company": "Motorola",
-    "title": "AI Native Experience Design Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Bangalore, India (ZIN114)",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "first_seen_at": "2026-12-21T18:34:56Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [],
-    "source": "workday",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:4502513547",
     "company": "Konecranes",
     "title": "AI Trainee",
@@ -316,6 +293,38 @@
       "git"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
+    "company": "Curriculum Associates",
+    "title": "Intern (Software Engineer)",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bangalore, India",
+    "url": "https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-19T23:50:17Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "LLMs",
+      "React",
+      "Git"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {
@@ -423,6 +432,35 @@
       "prompt engineering",
       "git",
       "rest apis"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "interndoor:4502469155",
+    "company": "American Express",
+    "title": "Apprentice Software Engineer",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/26016647/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor",
+    "posted_at": "2026-12-17",
+    "first_seen_at": "2026-12-23T21:52:23Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "java",
+      "javascript",
+      "python",
+      "code reviews",
+      "api specs"
     ],
     "source": "interndoor",
     "scope": "india"
@@ -6030,36 +6068,6 @@
     "scope": "india"
   },
   {
-    "id": "workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916",
-    "company": "Revvity",
-    "title": "Intern - Software Developer",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Mumbai",
-    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916",
-    "posted_at": "2026-11-05T00:00:00Z",
-    "first_seen_at": "2026-11-05T07:41:31Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "Pandas",
-      "Django",
-      "Linux",
-      "Git"
-    ],
-    "source": "workday",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:4485080115",
     "company": "Truemeds",
     "title": "Security Engineer Intern",
@@ -11412,6 +11420,29 @@
       "linux"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:valeo:/job/Chennai/Intern---AI_REQ2025061319",
+    "company": "Valeo",
+    "title": "Intern - AI",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Chennai",
+    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319",
+    "posted_at": null,
+    "first_seen_at": "2026-12-16T01:58:54Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": null,
+    "source": "workday",
     "scope": "india"
   },
   {

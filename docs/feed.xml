@@ -4,20 +4,20 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-23T16:18:21Z</updated>
+  <updated>2026-12-23T21:52:23Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
-    <title>Honeywell — Intern Bachelors AI</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588" rel="alternate"/>
-    <id>oracle:ibqbjb.fa.ocs.oraclecloud.com:164588</id>
-    <updated>2026-12-23T16:18:21Z</updated>
-    <summary>Pune, Maharashtra, India · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
     <title>Honeywell — AI Intern</title>
     <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/164588?ref=interndoor" rel="alternate"/>
     <id>interndoor:ats:oraclecloud:ibqbjb.fa.ocs.oraclecloud.com:164588</id>
     <updated>2026-12-23T16:18:21Z</updated>
     <summary>Pune, Maharashtra, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Honeywell — Intern Bachelors AI</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588" rel="alternate"/>
+    <id>oracle:ibqbjb.fa.ocs.oraclecloud.com:164588</id>
+    <updated>2026-12-23T16:18:21Z</updated>
+    <summary>Pune, Maharashtra, India · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
     <title>Johnson Controls — SDE Intern</title>
     <link href="https://click.appcast.io/t/zOmJacDPOnzamH4x70iK3Isr9sqyQz-DwnnFT9Hso0i-qQnGnPH-49nog6DjTqt0?source=interndoor&amp;ref=interndoor" rel="alternate"/>
@@ -67,17 +67,17 @@
     <updated>2026-12-21T18:34:56Z</updated>
     <summary>Bangalore, India (ZIN114) · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
-    <title>Motorola — AI Native Experience Design Intern</title>
-    <link href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679" rel="alternate"/>
-    <id>workday:motorolasolutions:/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679</id>
-    <updated>2026-12-21T18:34:56Z</updated>
-    <summary>Bangalore, India (ZIN114) · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
     <title>Konecranes — AI Trainee</title>
     <link href="https://www.linkedin.com/jobs/view/4502513547/" rel="alternate"/>
     <id>interndoor:4502513547</id>
     <updated>2026-12-21T08:16:09Z</updated>
     <summary>Pune Division, Maharashtra, India · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Curriculum Associates — Intern (Software Engineer)</title>
+    <link href="https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1" rel="alternate"/>
+    <id>workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1</id>
+    <updated>2026-12-19T23:50:17Z</updated>
+    <summary>Bangalore, India · Software · Summer 2027</summary>
   </entry>  <entry>
     <title>Thgrp — Data Analyst Operations Intern</title>
     <link href="https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938" rel="alternate"/>
@@ -102,6 +102,12 @@
     <id>interndoor:ats:smartrecruiters:Konecranes:744000167858339</id>
     <updated>2026-12-18T13:41:12Z</updated>
     <summary>Pune, in · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>American Express — Apprentice Software Engineer</title>
+    <link href="https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/26016647/?utm_medium=jobboard&amp;utm_source=interndoor&amp;ref=interndoor" rel="alternate"/>
+    <id>interndoor:4502469155</id>
+    <updated>2026-12-23T21:52:23Z</updated>
+    <summary>Bengaluru, Karnataka, India · Software · Summer 2027</summary>
   </entry>  <entry>
     <title>Rocket Software — Software Engineering Intern</title>
     <link href="https://rocket.wd5.myworkdayjobs.com/rocket_careers/job/Pune-India/Software-Engineering-Intern---NextGen_R2026-6895?source=interndoor&amp;ref=interndoor" rel="alternate"/>
@@ -300,11 +306,5 @@
     <id>ypatodkar:rescale:rescale_ashby_e8cc3cce-efc0-4d25-82a1-da198842248f</id>
     <updated>2026-12-12T11:51:21Z</updated>
     <summary>Remote · Software · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Netcore — Cybersecurity Intern</title>
-    <link href="https://forms.gle/5hTsucnaNNUoeQxe6?ref=interndoor" rel="alternate"/>
-    <id>interndoor:4500140135</id>
-    <updated>2026-12-11T21:45:35Z</updated>
-    <summary>Mumbai, Maharashtra, India, On-site · Other · Summer 2027</summary>
   </entry>
 </feed>
