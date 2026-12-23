@@ -1,5 +1,58 @@
 [
   {
+    "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:163128",
+    "company": "Honeywell",
+    "title": "Intern Masters Embedded Eng",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128",
+    "posted_at": "2026-12-23",
+    "first_seen_at": "2026-12-23T08:13:24Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "C++"
+    ],
+    "source": "oracle",
+    "scope": "india"
+  },
+  {
+    "id": "interndoor:4503558214",
+    "company": "Johnson Controls",
+    "title": "SDE Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Other",
+    "region": "India",
+    "location": "Pune/Pimpri-Chinchwad Area, On-site",
+    "url": "https://click.appcast.io/t/zOmJacDPOnzamH4x70iK3Isr9sqyQz-DwnnFT9Hso0i-qQnGnPH-49nog6DjTqt0?source=interndoor&ref=interndoor",
+    "posted_at": "2026-12-22",
+    "first_seen_at": "2026-12-23T08:13:24Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "java",
+      "c#",
+      "python",
+      "agile"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4504465736",
     "company": "YASH Technologies",
     "title": "AI Trainee",
@@ -26,29 +79,6 @@
       "rag"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:analogdevices:/job/India-Bangalore-Nova/Embedded-Intern_R269123",
-    "company": "Analog Devices",
-    "title": "Embedded Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "India, Bangalore, Nova",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "first_seen_at": "2026-12-22T21:54:45Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [],
-    "source": "workday",
     "scope": "india"
   },
   {
@@ -214,32 +244,6 @@
     "scope": "india"
   },
   {
-    "id": "workday:kla:/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579",
-    "company": "KLA",
-    "title": "AI/ML Software Engineer - Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Chennai, India",
-    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "first_seen_at": "2026-12-21T18:34:56Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [
-      "Python",
-      "LLMs"
-    ],
-    "source": "workday",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:4502513547",
     "company": "Konecranes",
     "title": "AI Trainee",
@@ -266,38 +270,6 @@
       "git"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
-    "company": "Curriculum Associates",
-    "title": "Intern (Software Engineer)",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Bangalore, India",
-    "url": "https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
-    "posted_at": "2026-12-18T00:00:00Z",
-    "first_seen_at": "2026-12-19T23:50:17Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [
-      "Python",
-      "Java",
-      "TypeScript",
-      "JavaScript",
-      "SQL",
-      "LLMs",
-      "React",
-      "Git"
-    ],
-    "source": "workday",
     "scope": "india"
   },
   {
@@ -5850,29 +5822,6 @@
     "scope": "india"
   },
   {
-    "id": "workday:thales:/job/Bangalore/Embedded-Software-Intern_R0347902",
-    "company": "Thales",
-    "title": "Embedded Software Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Bangalore",
-    "url": "https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902",
-    "posted_at": "2026-11-10T00:00:00Z",
-    "first_seen_at": "2026-11-10T16:55:48Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [],
-    "source": "workday",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:4488835858",
     "company": "BNP Paribas",
     "title": "Data Science Intern",
@@ -6032,6 +5981,36 @@
       "debugging"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916",
+    "company": "Revvity",
+    "title": "Intern - Software Developer",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Mumbai",
+    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916",
+    "posted_at": "2026-11-05T00:00:00Z",
+    "first_seen_at": "2026-11-05T07:41:31Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "Django",
+      "Linux",
+      "Git"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {
