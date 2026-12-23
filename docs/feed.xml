@@ -4,14 +4,20 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-23T08:13:24Z</updated>
+  <updated>2026-12-23T16:18:21Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
-    <title>Honeywell — Intern Masters Embedded Eng</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128" rel="alternate"/>
-    <id>oracle:ibqbjb.fa.ocs.oraclecloud.com:163128</id>
-    <updated>2026-12-23T08:13:24Z</updated>
-    <summary>Bengaluru, Karnataka, India · Software · Summer 2027</summary>
+    <title>Honeywell — Intern Bachelors AI</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588" rel="alternate"/>
+    <id>oracle:ibqbjb.fa.ocs.oraclecloud.com:164588</id>
+    <updated>2026-12-23T16:18:21Z</updated>
+    <summary>Pune, Maharashtra, India · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Honeywell — AI Intern</title>
+    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/164588?ref=interndoor" rel="alternate"/>
+    <id>interndoor:ats:oraclecloud:ibqbjb.fa.ocs.oraclecloud.com:164588</id>
+    <updated>2026-12-23T16:18:21Z</updated>
+    <summary>Pune, Maharashtra, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
     <title>Johnson Controls — SDE Intern</title>
     <link href="https://click.appcast.io/t/zOmJacDPOnzamH4x70iK3Isr9sqyQz-DwnnFT9Hso0i-qQnGnPH-49nog6DjTqt0?source=interndoor&amp;ref=interndoor" rel="alternate"/>
@@ -58,6 +64,12 @@
     <title>Motorola Solutions — AI Native Experience Design Intern</title>
     <link href="https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/Full-Stack-Developer_R70746?ref=interndoor" rel="alternate"/>
     <id>interndoor:ats:workday:motorolasolutions:wd5:Careers:Bangalore, India (ZIN114)</id>
+    <updated>2026-12-21T18:34:56Z</updated>
+    <summary>Bangalore, India (ZIN114) · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Motorola — AI Native Experience Design Intern</title>
+    <link href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679" rel="alternate"/>
+    <id>workday:motorolasolutions:/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679</id>
     <updated>2026-12-21T18:34:56Z</updated>
     <summary>Bangalore, India (ZIN114) · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
@@ -294,17 +306,5 @@
     <id>interndoor:4500140135</id>
     <updated>2026-12-11T21:45:35Z</updated>
     <summary>Mumbai, Maharashtra, India, On-site · Other · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Ancestry — AI Discovery Co-Op - Agentic Personalization</title>
-    <link href="https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511" rel="alternate"/>
-    <id>workday:ancestry:/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511</id>
-    <updated>2026-12-11T04:25:31Z</updated>
-    <summary>Remote · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Qualcomm — Software Engineering Intern</title>
-    <link href="https://careers.qualcomm.com/careers/job/446719785836?hl=en-US&amp;utm_source=interndoor&amp;domain=qualcomm.com&amp;source=APPLICANT_SOURCE-6-2&amp;ref=interndoor" rel="alternate"/>
-    <id>interndoor:4499713453</id>
-    <updated>2026-12-11T04:25:31Z</updated>
-    <summary>Greater Hyderabad Area · Software · Summer 2027</summary>
   </entry>
 </feed>
