@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T02:20:12Z",
-  "duration_seconds": 900.1,
-  "companies_total": 6116,
+  "generated_at": "2026-12-24T09:54:28Z",
+  "duration_seconds": 883.1,
+  "companies_total": 6122,
   "companies_by_source": {
-    "greenhouse": 1363,
+    "greenhouse": 1364,
     "lever": 512,
     "smartrecruiters": 907,
-    "workable": 268,
-    "ashby": 1005,
+    "workable": 269,
+    "ashby": 1009,
     "recruitee": 2,
     "workday": 1721,
     "oracle": 155,
@@ -31,26 +31,26 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 493,
-  "fetched_ok": 5484,
-  "fetch_errors": 139,
+  "quarantined": 514,
+  "fetched_ok": 5488,
+  "fetch_errors": 120,
   "errors_by_source": {
-    "workable": 134,
-    "ashby": 3,
+    "workable": 110,
+    "greenhouse": 7,
     "lever": 1,
-    "greenhouse": 1
+    "instahyre": 1,
+    "oracle": 1
   },
-  "fetch_success_rate": 0.975,
+  "fetch_success_rate": 0.979,
   "roles_matched": 85,
-  "roles_cycle_inferred": 78,
+  "roles_cycle_inferred": 76,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 26,
+  "dropped_offcycle_by_text": 34,
   "roles_by_source": {
     "amazon": 1,
-    "workday": 5,
+    "workday": 7,
     "ashby": 3,
-    "oracle": 1,
-    "interndoor": 56,
+    "interndoor": 55,
     "greenhouse": 4,
     "ypatodkar": 11,
     "unstop": 4
@@ -60,25 +60,25 @@
   },
   "roles_by_category": {
     "Data & ML/AI": 33,
-    "Software": 42,
-    "Other": 10
+    "Other": 11,
+    "Software": 41
   },
   "roles_by_region": {
-    "India": 67,
-    "Remote": 18
+    "India": 65,
+    "Remote": 20
   },
   "posted_date_coverage": 0.968,
-  "enriched_this_run": 15,
+  "enriched_this_run": 16,
   "enrichment_detail_fetches": 0,
-  "purged_this_run": 1,
+  "purged_this_run": 0,
   "dates_repaired": 0,
   "links_checked": 60,
-  "removed_dead_links": 0,
-  "new_this_run": 0,
-  "open_total": 431,
+  "removed_dead_links": 1,
+  "new_this_run": 1,
+  "open_total": 432,
   "detection_latency": {
     "median_minutes": 1114.9,
-    "sample_size": 22,
+    "sample_size": 23,
     "window_days": 7
   }
 }
