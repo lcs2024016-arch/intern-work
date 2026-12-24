@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/Companies-6121-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 24, 2026 at 17:05 UTC</em></p>
+  <p><em>Last updated: Dec 24, 2026 at 21:54 UTC</em></p>
 </div>
 
 ---
@@ -26,6 +26,8 @@
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
+| **Crowe Capabilities Center – India** | Data Engineer Apprentice <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Greater Hyderabad Area, On-site | Dec 24, 2026 | [Apply ↗](https://careers.crowe.com/job/CROCROUSR52634EXTERNALENUS/Data-Engineer-Apprentice?utm_source=interndoor&utm_medium=phenom-feeds&ref=interndoor) |
+| | <sub>`sql` `azure data services` `data modeling` `etl/elt`</sub> ||||||
 | **Volvo Group** | SDE Intern <sup>~</sup> 🆕 | `Other` | Mechanical Engineering/ Automobile Engineering/ Industrial Engineering | Hoskote, Karnataka, India | Dec 24, 2026 | [Apply ↗](https://jobs.volvogroup.com/job/Hosakote-Graduate-Apprentice-Trainee-562122/1382296655/?feedId=361555&utm_source=interndoor&ref=interndoor) |
 | | <sub>`CAD layout development` `process mapping` `digital manufacturing systems` `cross-functional collaboration`</sub> ||||||
 | **Avanade** | AI/ML Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | Computer Engineering | Bengaluru, Karnataka, India | Dec 24, 2026 | [Apply ↗](https://www.avanade.com/en/career/job-details/R00383734?source=interndoor&ref=interndoor) |
@@ -308,7 +310,6 @@
 | | <sub>`excel` `google sheets` `csv files` `audio editing`</sub> ||||||
 | **Sigmoid** | DE Intern + SDE Trainee <sup>~</sup> | `Other` | — | Bengaluru, On-site | Nov 10, 2026 | [Apply ↗](https://job-boards.greenhouse.io/sigmoid/jobs/8927991002?ref=interndoor) |
 | | <sub>`Python` `SQL` `Git` `AWS`</sub> ||||||
-| **Thales** | Embedded Software Intern <sup>~</sup> | `Software` | B.Tech/BS | Bangalore | Nov 10, 2026 | [Apply ↗](https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902) |
 | **BNP Paribas** | Data Science Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Bengaluru, Karnataka, India, On-site | Nov 09, 2026 | [Apply ↗](https://group.bnpparibas/en/careers/job-offer/data-science-intern-2?SRC=interndoor&ref=interndoor) |
 | | <sub>`python` `tensorflow` `pytorch` `sklearn`</sub> ||||||
 | **PayPal** | Software Engineer Intern <sup>~</sup> | `Software` | Computer Science | Bangalore, Karnataka, India, On-site | Nov 09, 2026 | [Apply ↗](https://paypal.eightfold.ai/careers/job/274923210258?ref=interndoor) |
@@ -724,10 +725,11 @@
 _~ = the title doesn't state a year; bucketed here from its posting date (345 of 434)._
 
 <details>
-<summary><strong>Recently closed</strong> — 54 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 55 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Thales | Embedded Software Intern | Summer 2027 | 2026-12-24 |
 | Curriculum Associates | Intern (Software Engineer) | Summer 2027 | 2026-12-24 |
 | Fam | Security Engineer Intern | Summer 2027 | 2026-12-24 |
 | Honeywell | Intern Bachelors AI | Summer 2027 | 2026-12-24 |
@@ -752,7 +754,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (345 of
 | Appinventiv | Software Trainee | Summer 2027 | 2026-12-19 |
 | Menstrupedia | PHP Developer Intern | Summer 2027 | 2026-12-19 |
 | slice | SDE Intern | Summer 2027 | 2026-12-19 |
-| Fam | Backend Engineering Intern | Summer 2027 | 2026-12-18 |
 
 </details>
 
