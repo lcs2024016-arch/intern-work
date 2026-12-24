@@ -1,5 +1,33 @@
 [
   {
+    "id": "interndoor:4506150166",
+    "company": "Volvo Group",
+    "title": "SDE Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Other",
+    "region": "India",
+    "location": "Hoskote, Karnataka, India",
+    "url": "https://jobs.volvogroup.com/job/Hosakote-Graduate-Apprentice-Trainee-562122/1382296655/?feedId=361555&utm_source=interndoor&ref=interndoor",
+    "posted_at": "2026-12-24",
+    "first_seen_at": "2026-12-24T17:05:04Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "Mechanical Engineering/ Automobile Engineering/ Industrial Engineering",
+    "experience": null,
+    "skills": [
+      "CAD layout development",
+      "process mapping",
+      "digital manufacturing systems",
+      "cross-functional collaboration"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4506153308",
     "company": "Avanade",
     "title": "AI/ML Intern",
@@ -51,6 +79,34 @@
       "ai algorithms"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:paypal:/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912",
+    "company": "PayPal",
+    "title": "Cyber Security Engineer – Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bangalore, Karnataka, India",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912",
+    "posted_at": "2026-12-22T00:00:00Z",
+    "first_seen_at": "2026-12-24T17:05:04Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "Python",
+      "LLMs",
+      "Linux",
+      "Git"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {
@@ -299,38 +355,6 @@
       "git"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
-    "company": "Curriculum Associates",
-    "title": "Intern (Software Engineer)",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Bangalore, India",
-    "url": "https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
-    "posted_at": "2026-12-18T00:00:00Z",
-    "first_seen_at": "2026-12-19T23:50:17Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [
-      "Python",
-      "Java",
-      "TypeScript",
-      "JavaScript",
-      "SQL",
-      "LLMs",
-      "React",
-      "Git"
-    ],
-    "source": "workday",
     "scope": "india"
   },
   {
@@ -741,6 +765,33 @@
       "manual testing"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:paypal:/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
+    "company": "PayPal",
+    "title": "Data Science Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
+    "posted_at": "2026-12-16T00:00:00Z",
+    "first_seen_at": "2026-12-16T01:58:54Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "M.Tech/MS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "Tableau"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {

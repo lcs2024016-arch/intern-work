@@ -13,39 +13,41 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-432-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Open%20Roles-434-6366f1?style=for-the-badge" alt="Open Roles" />
     <img src="https://img.shields.io/badge/Companies-6121-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 24, 2026 at 09:54 UTC</em></p>
+  <p><em>Last updated: Dec 24, 2026 at 17:05 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>259 open</kbd>
+## Summer 2027 (India) <kbd>261 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
+| **Volvo Group** | SDE Intern <sup>~</sup> 🆕 | `Other` | Mechanical Engineering/ Automobile Engineering/ Industrial Engineering | Hoskote, Karnataka, India | Dec 24, 2026 | [Apply ↗](https://jobs.volvogroup.com/job/Hosakote-Graduate-Apprentice-Trainee-562122/1382296655/?feedId=361555&utm_source=interndoor&ref=interndoor) |
+| | <sub>`CAD layout development` `process mapping` `digital manufacturing systems` `cross-functional collaboration`</sub> ||||||
 | **Avanade** | AI/ML Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | Computer Engineering | Bengaluru, Karnataka, India | Dec 24, 2026 | [Apply ↗](https://www.avanade.com/en/career/job-details/R00383734?source=interndoor&ref=interndoor) |
 | | <sub>`python` `.net` `machine learning` `agentic ai`</sub> ||||||
 | **Honeywell** | AI Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | Bachelors | Pune, Maharashtra, India, On-site | Dec 23, 2026 | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/164588?ref=interndoor) |
 | | <sub>`ai algorithms`</sub> ||||||
+| **PayPal** | Cyber Security Engineer – Intern <sup>~</sup> 🆕 | `Software` | — | Bangalore, Karnataka, India | Dec 22, 2026 | [Apply ↗](https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) |
+| | <sub>`Python` `LLMs` `Linux` `Git`</sub> ||||||
 | **Johnson Controls** | SDE Intern <sup>~</sup> 🆕 | `Other` | — | Pune/Pimpri-Chinchwad Area, On-site | Dec 22, 2026 | [Apply ↗](https://click.appcast.io/t/zOmJacDPOnzamH4x70iK3Isr9sqyQz-DwnnFT9Hso0i-qQnGnPH-49nog6DjTqt0?source=interndoor&ref=interndoor) |
 | | <sub>`java` `c#` `python` `agile`</sub> ||||||
 | **YASH Technologies** | AI Trainee <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Bengaluru, Karnataka, India, On-site | Dec 22, 2026 | [Apply ↗](https://careers.yash.com/job/Bangalore-Trainee-AI-Job-KA/1372004066/?utm_source=interndoor&utm_medium=referrer&ref=interndoor) |
 | | <sub>`python` `ml` `generative ai` `llms`</sub> ||||||
-| **BiteSpeed** | AI APM Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | **₹50,000 / month** | Bengaluru, Karnataka, India, On-site | Dec 22, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4504431436/) |
+| **BiteSpeed** | AI APM Intern <sup>~</sup> | `Data &amp; ML/AI` | **₹50,000 / month** | Bengaluru, Karnataka, India, On-site | Dec 22, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4504431436/) |
 | | <sub>`llms` `ai agents`</sub> ||||||
-| **PayPal** | Cybersecurity Intern <sup>~</sup> 🆕 | `Other` | Computer Science/Information Security/Data Science | Bangalore, Karnataka, India, On-site | Dec 22, 2026 | [Apply ↗](https://paypal.eightfold.ai/careers/job/274924182109?ref=interndoor) |
+| **PayPal** | Cybersecurity Intern <sup>~</sup> | `Other` | Computer Science/Information Security/Data Science | Bangalore, Karnataka, India, On-site | Dec 22, 2026 | [Apply ↗](https://paypal.eightfold.ai/careers/job/274924182109?ref=interndoor) |
 | | <sub>`python` `git` `command line` `apis`</sub> ||||||
-| **PayPal** | Machine Learning AI Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Bangalore, Karnataka, India, On-site | Dec 22, 2026 | [Apply ↗](https://paypal.eightfold.ai/careers/job/274924213809?ref=interndoor) |
+| **PayPal** | Machine Learning AI Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Bangalore, Karnataka, India, On-site | Dec 22, 2026 | [Apply ↗](https://paypal.eightfold.ai/careers/job/274924213809?ref=interndoor) |
 | | <sub>`python` `sql` `hugging face` `transformers`</sub> ||||||
 | **Motorola Solutions** | AI Native Experience Design Intern <sup>~</sup> | `Data &amp; ML/AI` | Design/HCI | Bangalore, India (ZIN114) | Dec 21, 2026 | [Apply ↗](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/Full-Stack-Developer_R70746?ref=interndoor) |
 | | <sub>`user research` `journey mapping` `service design` `data analysis`</sub> ||||||
 | **Konecranes** | AI Trainee <sup>~</sup> | `Data &amp; ML/AI` | B.Tech/M.Tech | Pune Division, Maharashtra, India | Dec 18, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4502513547/) |
 | | <sub>`python` `llms` `prompt engineering` `vector databases`</sub> ||||||
-| **Curriculum Associates** | Intern (Software Engineer) <sup>~</sup> | `Software` | B.Tech/BS | Bangalore, India | Dec 18, 2026 | [Apply ↗](https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1) |
-| | <sub>`Python` `Java` `TypeScript` `JavaScript`</sub> ||||||
 | **Bugsmirror** | Mobile Application Developer intern <sup>~</sup> | `Software` | **₹8,000 / month**<br>B.Tech/B.E | Indore, Madhya Pradesh, India, On-site | Dec 18, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4502515033/) |
 | | <sub>`java` `kotlin` `android sdk` `rest api`</sub> ||||||
 | **Rebel Foods** | Data Analyst Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Mumbai Metropolitan Region, On-site | Dec 18, 2026 | [Apply ↗](https://forms.gle/JLPCtawqY6naqR169?ref=interndoor) |
@@ -68,6 +70,8 @@
 | | <sub>`manual testing`</sub> ||||||
 | **JungleWorks** | Software Testing Internship <sup>~</sup> | `Software` | — | Kharar, Punjab, India, On-site | Dec 16, 2026 | [Apply ↗](https://internshala.com/internship/detail/software-testing-internship-in-multiple-locations-at-jungleworks1797325246/?utm_campaign=interndoor&utm_source=interndoor&ref=interndoor) |
 | | <sub>`manual testing`</sub> ||||||
+| **PayPal** | Data Science Intern <sup>~</sup> | `Data &amp; ML/AI` | M.Tech/MS | Chennai, Tamil Nadu, India | Dec 16, 2026 | [Apply ↗](https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) |
+| | <sub>`Python` `SQL` `Tableau`</sub> ||||||
 | **Kodo** | Data Science + AI Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Mumbai Metropolitan Region | Dec 15, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4501451604/) |
 | | <sub>`node.js` `api` `postgresql` `git`</sub> ||||||
 | **Magna International** | IT Infrastructure Intern <sup>~</sup> | `Software` | IT/related technical | Bengaluru, Karnataka, India, On-site | Dec 15, 2026 | [Apply ↗](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Bangalore-IN/Intern--IT-Infrastructure---Engineering_R00273228?source=interndoor&ref=interndoor) |
@@ -198,7 +202,7 @@
 | | <sub>`scada` `hmi`</sub> ||||||
 | **Clinikally (YC S22)** | QA Engineer trainee <sup>~</sup> | `Software` | **₹5,00,000 / year** | Gurugram, Haryana, India, On-site | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4494911668/) |
 | | <sub>`linear` `postman` `sql`</sub> ||||||
-| **Amazon** | Data Scientist I Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Chennai, Tamil Nadu, India | Nov 24, 2026 | [Apply ↗](https://www.amazon.jobs/jobs/10443572/data-scientist-i-m-intern?cmpid=SPLICX0248M&utm_source=interndoor&utm_campaign=cxro&utm_medium=social_media&utm_content=job_posting&ss=paid&ref=interndoor) |
+| **Amazon** | Data Scientist I Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Chennai, Tamil Nadu, India | Nov 24, 2026 | [Apply ↗](https://www.amazon.jobs/jobs/10443572/data-scientist-i-m-intern?cmpid=SPLICX0248M&utm_source=interndoor&utm_campaign=cxro&utm_medium=social_media&utm_content=job_posting&ss=paid&ref=interndoor) |
 | | <sub>`sql` `r` `python` `spark`</sub> ||||||
 | **Nasdaq** | AI Development Intern <sup>~</sup> | `Data &amp; ML/AI` | — | India - Bangalore - Karnataka | Nov 24, 2026 | [Apply ↗](https://nasdaq.wd1.myworkdayjobs.com/en-US/job_postings/job/India---Bangalore---Karnataka/XMLNAME-2026-AI-Development-Intern_R0027025?ref=interndoor) |
 | | <sub>`python` `rest apis` `cloud technologies` `llms`</sub> ||||||
@@ -717,13 +721,14 @@
 | **Veeam Software** | AI &amp; Automation Engineering Intern - Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955296101) |
 | **Veeam Software** | People &amp; Culture AI Transformation Intern- Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (343 of 432)._
+_~ = the title doesn't state a year; bucketed here from its posting date (345 of 434)._
 
 <details>
-<summary><strong>Recently closed</strong> — 56 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 54 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Curriculum Associates | Intern (Software Engineer) | Summer 2027 | 2026-12-24 |
 | Fam | Security Engineer Intern | Summer 2027 | 2026-12-24 |
 | Honeywell | Intern Bachelors AI | Summer 2027 | 2026-12-24 |
 | Valeo | Intern - AI | Summer 2027 | 2026-12-24 |
@@ -732,7 +737,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (343 of
 | Analog Devices | Embedded Intern | Summer 2027 | 2026-12-23 |
 | KLA | AI/ML Software Engineer - Intern | Summer 2027 | 2026-12-23 |
 | Volody | Software Tester Intern | Summer 2027 | 2026-12-22 |
-| PayPal | Data Science Intern | Summer 2027 | 2026-12-22 |
 | Member Solutions | Cybersecurity GRC Intern | Summer 2027 | 2026-12-22 |
 | Fanatics | Software Engineer Intern | Summer 2027 | 2026-12-21 |
 | Marvell | Software Engineer Intern - Master&#x27;s Degree | Summer 2027 | 2026-12-21 |
@@ -765,7 +769,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,122 companies** across **27 ATS platforms** · 97% fetch success · real posted dates on 96% of open roles · median detection lag 18.6h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,122 companies** across **27 ATS platforms** · 99% fetch success · real posted dates on 96% of open roles · median detection lag 18.6h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 
