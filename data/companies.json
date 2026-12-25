@@ -4989,6 +4989,13 @@
     "site": "BCI_Careers"
   },
   {
+    "name": "Brixmor",
+    "slug": "brixmor",
+    "ats": "workday",
+    "wd": "wd504",
+    "site": "External_Career"
+  },
+  {
     "name": "Broadcom Limited",
     "slug": "broadcom",
     "ats": "workday",
@@ -5039,6 +5046,13 @@
     "name": "Brooklinen",
     "slug": "brooklinen",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Brooklynpubliclibrary",
+    "slug": "brooklynpubliclibrary",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "BPL"
   },
   {
     "name": "Brooks Automation",
@@ -8845,6 +8859,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Derex Technologies",
+    "slug": "DerexTechnologiesInc",
+    "ats": "smartrecruiters"
+  },
+  {
     "name": "Descript",
     "slug": "descript",
     "ats": "greenhouse"
@@ -10191,6 +10210,13 @@
     "name": "EnergyHub",
     "slug": "energyhub",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Energytransfer",
+    "slug": "energytransfer",
+    "ats": "workday",
+    "wd": "wd503",
+    "site": "sunoco"
   },
   {
     "name": "ENFOS",
@@ -12895,6 +12921,13 @@
     "host": "wd3.myworkdaysite.com"
   },
   {
+    "name": "Gh",
+    "slug": "gh",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "gh"
+  },
+  {
     "name": "GIA",
     "slug": "gia",
     "ats": "workday",
@@ -13653,6 +13686,13 @@
     "ats": "workday",
     "wd": "wd5",
     "site": "GSKCareers"
+  },
+  {
+    "name": "Gsma",
+    "slug": "gsma",
+    "ats": "workday",
+    "wd": "wd3",
+    "site": "External_Careers"
   },
   {
     "name": "Gsn Games",
@@ -17496,6 +17536,13 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Lbwl",
+    "slug": "lbwl",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "BWLCareers"
+  },
+  {
     "name": "LCBC Church",
     "slug": "lcbcchurch",
     "ats": "lever"
@@ -17870,6 +17917,13 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "Lindtspruengli",
+    "slug": "lindtspruengli",
+    "ats": "workday",
+    "wd": "wd103",
+    "site": "lindtspruengligroupcareers"
+  },
+  {
     "name": "Lindy",
     "slug": "lindy",
     "ats": "ashby"
@@ -18021,6 +18075,13 @@
     "name": "Lithic",
     "slug": "lithic",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Lithiumamericas",
+    "slug": "lithiumamericas",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "External_Careers_SG"
   },
   {
     "name": "Litmus",
@@ -21416,6 +21477,13 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Nmhs",
+    "slug": "nmhs",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "NMHS"
+  },
+  {
     "name": "NMI",
     "slug": "nmi",
     "ats": "greenhouse"
@@ -21634,6 +21702,11 @@
     "site": "CX_4001"
   },
   {
+    "name": "Nova Biomedical",
+    "slug": "novabiomedical",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Nova Talent",
     "slug": "nova-talent",
     "ats": "ashby"
@@ -21695,6 +21768,13 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "external"
+  },
+  {
+    "name": "Nsu",
+    "slug": "nsu",
+    "ats": "workday",
+    "wd": "wd501",
+    "site": "nsu"
   },
   {
     "name": "NT Concepts",
@@ -22245,6 +22325,13 @@
     "name": "OnLogic",
     "slug": "onlogic-inc",
     "ats": "workable"
+  },
+  {
+    "name": "Onni",
+    "slug": "onni",
+    "ats": "workday",
+    "wd": "wd10",
+    "site": "Onni_External_Careers"
   },
   {
     "name": "onsemi",
@@ -23801,6 +23888,13 @@
     "site": "Plexus_Careers"
   },
   {
+    "name": "Plmarketing",
+    "slug": "plmarketing",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "plm"
+  },
+  {
     "name": "Plot Technologies",
     "slug": "plot",
     "ats": "ashby"
@@ -24260,6 +24354,11 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "External_Careers"
+  },
+  {
+    "name": "Primordiant",
+    "slug": "primordiant",
+    "ats": "ashby"
   },
   {
     "name": "Printpack",
@@ -29783,6 +29882,14 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Tepa",
+    "slug": "tepa",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "Tepa",
+    "host": "wd108.myworkdaysite.com"
+  },
+  {
     "name": "Terabase",
     "slug": "terabase-energy",
     "ats": "workable"
@@ -32573,6 +32680,13 @@
     "ats": "workday",
     "wd": "wd5",
     "site": "VEH_EXTERNAL_CAREER_SITE"
+  },
+  {
+    "name": "Vibrantz",
+    "slug": "vibrantz",
+    "ats": "workday",
+    "wd": "wd503",
+    "site": "vibrantzcareers"
   },
   {
     "name": "Videotron",
