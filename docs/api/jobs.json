@@ -385,32 +385,6 @@
     "scope": "india"
   },
   {
-    "id": "workday:kla:/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579",
-    "company": "KLA",
-    "title": "AI/ML Software Engineer - Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Chennai, India",
-    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "first_seen_at": "2026-12-21T18:34:56Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [
-      "Python",
-      "LLMs"
-    ],
-    "source": "workday",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:4502513547",
     "company": "Konecranes",
     "title": "AI Trainee",
@@ -437,6 +411,38 @@
       "git"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
+    "company": "Curriculum Associates",
+    "title": "Intern (Software Engineer)",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bangalore, India",
+    "url": "https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-19T23:50:17Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "LLMs",
+      "React",
+      "Git"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {
@@ -5935,6 +5941,29 @@
     "scope": "india"
   },
   {
+    "id": "workday:thales:/job/Bangalore/Embedded-Software-Intern_R0347902",
+    "company": "Thales",
+    "title": "Embedded Software Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bangalore",
+    "url": "https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902",
+    "posted_at": "2026-11-10T00:00:00Z",
+    "first_seen_at": "2026-11-10T16:55:48Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [],
+    "source": "workday",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4488835858",
     "company": "BNP Paribas",
     "title": "Data Science Intern",
@@ -6094,6 +6123,36 @@
       "debugging"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916",
+    "company": "Revvity",
+    "title": "Intern - Software Developer",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Mumbai",
+    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916",
+    "posted_at": "2026-11-05T00:00:00Z",
+    "first_seen_at": "2026-11-05T07:41:31Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "Django",
+      "Linux",
+      "Git"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {
