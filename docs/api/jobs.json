@@ -1,5 +1,33 @@
 [
   {
+    "id": "interndoor:4505238264",
+    "company": "DigiPlus Agency",
+    "title": "Mobile Application Developer Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Tiruchirappalli, Tamil Nadu, India, On-site",
+    "url": "https://www.linkedin.com/jobs/view/4505238264/",
+    "posted_at": "2026-12-25",
+    "first_seen_at": "2026-12-25T08:55:16Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "swift",
+      "kotlin",
+      "java",
+      "oop"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4506300482",
     "company": "Crowe Capabilities Center – India",
     "title": "Data Engineer Apprentice",
@@ -355,38 +383,6 @@
       "git"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
-    "company": "Curriculum Associates",
-    "title": "Intern (Software Engineer)",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Bangalore, India",
-    "url": "https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
-    "posted_at": "2026-12-18T00:00:00Z",
-    "first_seen_at": "2026-12-19T23:50:17Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [
-      "Python",
-      "Java",
-      "TypeScript",
-      "JavaScript",
-      "SQL",
-      "LLMs",
-      "React",
-      "Git"
-    ],
-    "source": "workday",
     "scope": "india"
   },
   {
@@ -5885,6 +5881,29 @@
     "scope": "india"
   },
   {
+    "id": "workday:thales:/job/Bangalore/Embedded-Software-Intern_R0347902",
+    "company": "Thales",
+    "title": "Embedded Software Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bangalore",
+    "url": "https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902",
+    "posted_at": "2026-11-10T00:00:00Z",
+    "first_seen_at": "2026-11-10T16:55:48Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [],
+    "source": "workday",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4488835858",
     "company": "BNP Paribas",
     "title": "Data Science Intern",
@@ -6677,6 +6696,29 @@
       "aviation regulations"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:caresource:/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
+    "company": "CareSource",
+    "title": "2027 Summer Internship Program - AI Healthcare Operations",
+    "season": "Summer 2027",
+    "season_inferred": false,
+    "category": "Data & ML/AI",
+    "region": "Remote",
+    "location": "Remote",
+    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
+    "posted_at": "2026-10-29T00:00:00Z",
+    "first_seen_at": "2026-10-29T20:05:14Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [],
+    "source": "workday",
     "scope": "india"
   },
   {
@@ -10798,33 +10840,6 @@
     "scope": "india"
   },
   {
-    "id": "interndoor:4470925821",
-    "company": "Fam",
-    "title": "Security Engineer Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Bengaluru, Karnataka, India, On-site",
-    "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24/apply?lever-source=interndoor&ref=interndoor",
-    "posted_at": "2026-09-23",
-    "first_seen_at": "2026-10-16T13:13:51Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "burp suite",
-      "ci/cd",
-      "penetration testing"
-    ],
-    "source": "interndoor",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:ats:workday:automationanywhere:wd5:AutomationAnywhereJobs:JR1504",
     "company": "Automation Anywhere",
     "title": "Software Engineering Intern",
@@ -11406,29 +11421,6 @@
       "linux"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:valeo:/job/Chennai/Intern---AI_REQ2025061319",
-    "company": "Valeo",
-    "title": "Intern - AI",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Chennai",
-    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319",
-    "posted_at": null,
-    "first_seen_at": "2026-12-16T01:58:54Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": null,
-    "source": "workday",
     "scope": "india"
   },
   {
