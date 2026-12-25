@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-25T08:55:16Z",
-  "duration_seconds": 708.5,
-  "companies_total": 6122,
+  "generated_at": "2026-12-25T16:17:50Z",
+  "duration_seconds": 608.6,
+  "companies_total": 6139,
   "companies_by_source": {
-    "greenhouse": 1364,
+    "greenhouse": 1365,
     "lever": 512,
-    "smartrecruiters": 907,
+    "smartrecruiters": 908,
     "workable": 269,
-    "ashby": 1009,
+    "ashby": 1010,
     "recruitee": 2,
-    "workday": 1721,
+    "workday": 1735,
     "oracle": 155,
     "rippling": 114,
     "amazon": 1,
@@ -31,63 +31,53 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 192,
-  "fetched_ok": 5598,
-  "fetch_errors": 332,
+  "quarantined": 515,
+  "fetched_ok": 5607,
+  "fetch_errors": 17,
   "errors_by_source": {
-    "recruitee": 1,
-    "lever": 75,
-    "ashby": 70,
-    "greenhouse": 87,
-    "bloomberg": 1,
-    "bytedance": 1,
-    "workable": 61,
-    "rippling": 2,
-    "indeed": 9,
-    "oracle": 1,
-    "linkedin": 12,
-    "naukri": 10,
-    "uber": 1,
-    "wellfound": 1
+    "greenhouse": 4,
+    "lever": 1,
+    "ashby": 1,
+    "workable": 11
   },
-  "fetch_success_rate": 0.944,
-  "roles_matched": 80,
-  "roles_cycle_inferred": 72,
+  "fetch_success_rate": 0.997,
+  "roles_matched": 75,
+  "roles_cycle_inferred": 68,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 29,
+  "dropped_offcycle_by_text": 30,
   "roles_by_source": {
     "amazon": 1,
-    "workday": 5,
+    "workday": 3,
     "ashby": 3,
-    "interndoor": 52,
+    "interndoor": 49,
     "greenhouse": 4,
     "ypatodkar": 11,
     "unstop": 4
   },
   "roles_by_cycle": {
-    "Summer 2027": 80
+    "Summer 2027": 75
   },
   "roles_by_category": {
     "Data & ML/AI": 30,
-    "Software": 40,
+    "Software": 35,
     "Other": 10
   },
   "roles_by_region": {
-    "India": 61,
-    "Remote": 19
+    "India": 57,
+    "Remote": 18
   },
   "posted_date_coverage": 0.967,
-  "enriched_this_run": 17,
-  "enrichment_detail_fetches": 1,
-  "purged_this_run": 0,
+  "enriched_this_run": 16,
+  "enrichment_detail_fetches": 0,
+  "purged_this_run": 1,
   "dates_repaired": 0,
   "links_checked": 60,
-  "removed_dead_links": 1,
+  "removed_dead_links": 0,
   "new_this_run": 1,
-  "open_total": 429,
+  "open_total": 428,
   "detection_latency": {
-    "median_minutes": 1114.9,
-    "sample_size": 19,
+    "median_minutes": 1070.0,
+    "sample_size": 20,
     "window_days": 7
   }
 }

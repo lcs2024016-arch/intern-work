@@ -1,5 +1,33 @@
 [
   {
+    "id": "interndoor:ats:workday:jll:wd1:jllcareers:REQ557251",
+    "company": "JLL",
+    "title": "AI Automation Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Gurugram, HR, On-site",
+    "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251?ref=interndoor",
+    "posted_at": "2026-12-25",
+    "first_seen_at": "2026-12-25T16:17:50Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "prompt engineering",
+      "ai tools",
+      "chat agents",
+      "automation platforms"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4505238264",
     "company": "DigiPlus Agency",
     "title": "Mobile Application Developer Intern",
@@ -354,6 +382,32 @@
       "data analysis"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:kla:/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579",
+    "company": "KLA",
+    "title": "AI/ML Software Engineer - Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Chennai, India",
+    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579",
+    "posted_at": "2026-12-21T00:00:00Z",
+    "first_seen_at": "2026-12-21T18:34:56Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "LLMs"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {
@@ -4447,7 +4501,7 @@
     "season_inferred": true,
     "category": "Software",
     "region": "India",
-    "location": "Noida, UP, India, On-site",
+    "location": "Noida, UP, India",
     "url": "https://enveu.keka.com/careers/jobdetails/170726?ref=interndoor",
     "posted_at": "2026-11-18",
     "first_seen_at": "2026-11-26T00:03:47Z",
@@ -5304,7 +5358,7 @@
     "season_inferred": true,
     "category": "Software",
     "region": "India",
-    "location": "Mumbai, in, On-site",
+    "location": "Mumbai, in",
     "url": "https://jobs.smartrecruiters.com/QADInc/744000161284809?ref=interndoor",
     "posted_at": "2026-11-12",
     "first_seen_at": "2026-11-26T00:03:47Z",
@@ -5881,29 +5935,6 @@
     "scope": "india"
   },
   {
-    "id": "workday:thales:/job/Bangalore/Embedded-Software-Intern_R0347902",
-    "company": "Thales",
-    "title": "Embedded Software Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Bangalore",
-    "url": "https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902",
-    "posted_at": "2026-11-10T00:00:00Z",
-    "first_seen_at": "2026-11-10T16:55:48Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [],
-    "source": "workday",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:4488835858",
     "company": "BNP Paribas",
     "title": "Data Science Intern",
@@ -6063,36 +6094,6 @@
       "debugging"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916",
-    "company": "Revvity",
-    "title": "Intern - Software Developer",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Mumbai",
-    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916",
-    "posted_at": "2026-11-05T00:00:00Z",
-    "first_seen_at": "2026-11-05T07:41:31Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "Pandas",
-      "Django",
-      "Linux",
-      "Git"
-    ],
-    "source": "workday",
     "scope": "india"
   },
   {
@@ -6696,29 +6697,6 @@
       "aviation regulations"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:caresource:/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
-    "company": "CareSource",
-    "title": "2027 Summer Internship Program - AI Healthcare Operations",
-    "season": "Summer 2027",
-    "season_inferred": false,
-    "category": "Data & ML/AI",
-    "region": "Remote",
-    "location": "Remote",
-    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
-    "posted_at": "2026-10-29T00:00:00Z",
-    "first_seen_at": "2026-10-29T20:05:14Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [],
-    "source": "workday",
     "scope": "india"
   },
   {
