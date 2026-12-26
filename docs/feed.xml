@@ -4,18 +4,18 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-26T08:06:34Z</updated>
+  <updated>2026-12-26T14:52:34Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
-    <title>Lexsi Labs — AI Agent Engineer Intern</title>
-    <link href="https://easyapply.jobs/r/HGXtFFH27SwMOH4eoNg7?ref=interndoor" rel="alternate"/>
-    <id>interndoor:4505286199</id>
-    <updated>2026-12-26T08:06:34Z</updated>
-    <summary>Mumbai Metropolitan Region, Remote · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
     <title>Lexsi Labs — AI Research Internship</title>
     <link href="https://easyapply.jobs/r/wGxV3gw27SunTw4qavtI?ref=interndoor" rel="alternate"/>
     <id>interndoor:4505262837</id>
+    <updated>2026-12-26T08:06:34Z</updated>
+    <summary>Mumbai Metropolitan Region, Remote · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Lexsi Labs — AI Agent Engineer Intern</title>
+    <link href="https://easyapply.jobs/r/HGXtFFH27SwMOH4eoNg7?ref=interndoor" rel="alternate"/>
+    <id>interndoor:4505286199</id>
     <updated>2026-12-26T08:06:34Z</updated>
     <summary>Mumbai Metropolitan Region, Remote · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
@@ -102,6 +102,12 @@
     <id>interndoor:ats:workday:motorolasolutions:wd5:Careers:Bangalore, India (ZIN114)</id>
     <updated>2026-12-21T18:34:56Z</updated>
     <summary>Bangalore, India (ZIN114) · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>KLA — AI/ML Software Engineer - Intern</title>
+    <link href="https://kla.wd1.myworkdayjobs.com/UR/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579" rel="alternate"/>
+    <id>workday:kla:/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579</id>
+    <updated>2026-12-21T18:34:56Z</updated>
+    <summary>Chennai, India · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
     <title>Konecranes — AI Trainee</title>
     <link href="https://www.linkedin.com/jobs/view/4502513547/" rel="alternate"/>
@@ -300,11 +306,5 @@
     <id>interndoor:4501776741</id>
     <updated>2026-12-15T06:05:08Z</updated>
     <summary>Mumbai Metropolitan Region · Other · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Amazon — Data Center Security Intern</title>
-    <link href="https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security?ref=interndoor" rel="alternate"/>
-    <id>interndoor:ats:amazon:IND:10627610</id>
-    <updated>2026-12-14T08:33:32Z</updated>
-    <summary>Mumbai, Maharashtra, IND · Data &amp; ML/AI · Summer 2027</summary>
   </entry>
 </feed>

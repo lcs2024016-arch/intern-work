@@ -1,33 +1,5 @@
 [
   {
-    "id": "interndoor:4505286199",
-    "company": "Lexsi Labs",
-    "title": "AI Agent Engineer Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Mumbai Metropolitan Region, Remote",
-    "url": "https://easyapply.jobs/r/HGXtFFH27SwMOH4eoNg7?ref=interndoor",
-    "posted_at": "2026-12-26",
-    "first_seen_at": "2026-12-26T08:06:34Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "python",
-      "llms",
-      "agent frameworks",
-      "evaluation pipelines"
-    ],
-    "source": "interndoor",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:4505262837",
     "company": "Lexsi Labs",
     "title": "AI Research Internship",
@@ -52,6 +24,34 @@
       "transformer",
       "git",
       "xai"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "interndoor:4505286199",
+    "company": "Lexsi Labs",
+    "title": "AI Agent Engineer Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Mumbai Metropolitan Region, Remote",
+    "url": "https://easyapply.jobs/r/HGXtFFH27SwMOH4eoNg7?ref=interndoor",
+    "posted_at": "2026-12-26",
+    "first_seen_at": "2026-12-26T08:06:34Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "python",
+      "llms",
+      "agent frameworks",
+      "evaluation pipelines"
     ],
     "source": "interndoor",
     "scope": "india"
@@ -439,6 +439,32 @@
       "data analysis"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:kla:/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579",
+    "company": "KLA",
+    "title": "AI/ML Software Engineer - Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Chennai, India",
+    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579",
+    "posted_at": "2026-12-21T00:00:00Z",
+    "first_seen_at": "2026-12-21T18:34:56Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "LLMs"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {
@@ -3934,35 +3960,6 @@
     "scope": "global"
   },
   {
-    "id": "interndoor:4492369849",
-    "company": "Mastek",
-    "title": "SDE Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Other",
-    "region": "India",
-    "location": "Mumbai, Maharashtra, India",
-    "url": "https://www.linkedin.com/jobs/view/4492369849/",
-    "posted_at": "2026-11-23",
-    "first_seen_at": "2026-11-23T14:03:16Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "python",
-      "java",
-      "sql",
-      "angular",
-      "reactjs"
-    ],
-    "source": "interndoor",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:4492386861",
     "company": "Electronic Arts (EA)",
     "title": "Software Engineering Intern",
@@ -6100,6 +6097,36 @@
       "debugging"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916",
+    "company": "Revvity",
+    "title": "Intern - Software Developer",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Mumbai",
+    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916",
+    "posted_at": "2026-11-05T00:00:00Z",
+    "first_seen_at": "2026-11-05T07:41:31Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "Django",
+      "Linux",
+      "Git"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {
