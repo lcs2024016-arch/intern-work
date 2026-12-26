@@ -5874,6 +5874,13 @@
     "site": "CBC_Radio-Canada_Jobs"
   },
   {
+    "name": "Cbcz",
+    "slug": "cbcz.fa.us2.oraclecloud.com",
+    "ats": "oracle",
+    "host": "cbcz.fa.us2.oraclecloud.com",
+    "site": "CX_1"
+  },
+  {
     "name": "Cboe",
     "slug": "cboe",
     "ats": "workday",
@@ -7759,6 +7766,13 @@
     "name": "Cornerstone Building Brands",
     "slug": "CornerstoneBuildingBrandsCareers",
     "ats": "smartrecruiters"
+  },
+  {
+    "name": "Cornerstonenetwork",
+    "slug": "cornerstonenetwork",
+    "ats": "workday",
+    "wd": "wd107",
+    "site": "cornerstone"
   },
   {
     "name": "Corpay",
@@ -9795,6 +9809,13 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Edqo",
+    "slug": "edqo.fa.us2.oraclecloud.com",
+    "ats": "oracle",
+    "host": "edqo.fa.us2.oraclecloud.com",
+    "site": "CX_3001"
+  },
+  {
     "name": "Edra Labs",
     "slug": "edra",
     "ats": "ashby"
@@ -10382,6 +10403,13 @@
     "ats": "ashby"
   },
   {
+    "name": "Eodr",
+    "slug": "eodr.fa.us2.oraclecloud.com",
+    "ats": "oracle",
+    "host": "eodr.fa.us2.oraclecloud.com",
+    "site": "CX_1001"
+  },
+  {
     "name": "Eos Energy Storage",
     "slug": "eosenergystorage",
     "ats": "workday",
@@ -10962,6 +10990,13 @@
     "site": "CX_3001"
   },
   {
+    "name": "Fa Esbv Saasfaprod1",
+    "slug": "fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com",
+    "ats": "oracle",
+    "host": "fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com",
+    "site": "CX_1"
+  },
+  {
     "name": "Fa Etvc Saasfaprod1",
     "slug": "fa-etvc-saasfaprod1.fa.ocs.oraclecloud.com",
     "ats": "oracle",
@@ -10987,6 +11022,13 @@
     "slug": "fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com",
     "ats": "oracle",
     "host": "fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com",
+    "site": "CX_1"
+  },
+  {
+    "name": "Fa Ewpe Saasfaprod1",
+    "slug": "fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com",
+    "ats": "oracle",
+    "host": "fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com",
     "site": "CX_1"
   },
   {
@@ -11211,6 +11253,13 @@
     "ats": "workday",
     "wd": "wd3",
     "site": "careers-carrieres"
+  },
+  {
+    "name": "Fda",
+    "slug": "fda.fa.us1.oraclecloud.com",
+    "ats": "oracle",
+    "host": "fda.fa.us1.oraclecloud.com",
+    "site": "CX_1"
   },
   {
     "name": "Feathery",
@@ -14520,6 +14569,13 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "hitachi"
+  },
+  {
+    "name": "Hitt",
+    "slug": "hitt",
+    "ats": "workday",
+    "wd": "wd503",
+    "site": "hitt"
   },
   {
     "name": "Hive",
