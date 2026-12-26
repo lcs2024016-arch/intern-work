@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/Companies-6138-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 25, 2026 at 21:59 UTC</em></p>
+  <p><em>Last updated: Dec 26, 2026 at 02:05 UTC</em></p>
 </div>
 
 ---
@@ -26,6 +26,7 @@
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
+| **Jones Lang LaSalle (JLL)** | Intern - Tech &amp; AI Automation <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Gurugram, HR | Dec 26, 2026 | [Apply ↗](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251) |
 | **JLL** | AI Automation Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Gurugram, HR, On-site | Dec 25, 2026 | [Apply ↗](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251?ref=interndoor) |
 | | <sub>`prompt engineering` `ai tools` `chat agents` `automation platforms`</sub> ||||||
 | **DigiPlus Agency** | Mobile Application Developer Intern <sup>~</sup> 🆕 | `Software` | — | Tiruchirappalli, Tamil Nadu, India, O… | Dec 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4505238264/) |
@@ -313,8 +314,6 @@
 | | <sub>`react` `node` `java` `sql`</sub> ||||||
 | **TrueFoundry** | Frontend Intern <sup>~</sup> | `Software` | B.E/B.Tech | Bengaluru, Karnataka, India, On-site | Nov 05, 2026 | [Apply ↗](https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_src=vElAfp&src=interndoor&ref=interndoor) |
 | | <sub>`react.js` `next.js` `typescript` `tailwindcss`</sub> ||||||
-| **Revvity** | Intern - Software Developer <sup>~</sup> | `Software` | — | Mumbai | Nov 05, 2026 | [Apply ↗](https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916) |
-| | <sub>`Python` `SQL` `Pandas` `Django`</sub> ||||||
 | **Truemeds** | Security Engineer Intern <sup>~</sup> | `Software` | — | Mumbai, Maharashtra, India, On-site | Nov 04, 2026 | [Apply ↗](https://hikara.ai/J1g8HU3a?ref=interndoor) |
 | | <sub>`python` `bash` `aws` `burp suite`</sub> ||||||
 | **Silicon Labs** | Software Engineering Intern <sup>~</sup> | `Software` | — | Hyderabad, Telangana, India, On-site | Nov 04, 2026 | [Apply ↗](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Hyderabad/Intern---SW_21023-1?source=interndoor&ref=interndoor) |
@@ -718,10 +717,11 @@
 _~ = the title doesn't state a year; bucketed here from its posting date (343 of 430)._
 
 <details>
-<summary><strong>Recently closed</strong> — 59 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 60 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Revvity | Intern - Software Developer | Summer 2027 | 2026-12-26 |
 | KLA | AI/ML Software Engineer - Intern | Summer 2027 | 2026-12-25 |
 | CareSource | 2027 Summer Internship Program - AI Healthcare Operations | Summer 2027 | 2026-12-25 |
 | Fam | Security Engineer Intern | Summer 2027 | 2026-12-25 |
@@ -746,7 +746,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (343 of
 | Analog Devices | Embedded Intern | Summer 2027 | 2026-12-20 |
 | CACI | Software Development/Engineer Intern - Summer 2027 | Summer 2027 | 2026-12-20 |
 | pharma&amp; | PowerApps Developer Intern | Summer 2027 | 2026-12-19 |
-| Appinventiv | Software Intern | Summer 2027 | 2026-12-19 |
 
 </details>
 
@@ -763,7 +762,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,139 companies** across **27 ATS platforms** · 98% fetch success · real posted dates on 96% of open roles · median detection lag 17.8h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,139 companies** across **27 ATS platforms** · 99% fetch success · real posted dates on 96% of open roles · median detection lag 17.1h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 

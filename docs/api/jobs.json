@@ -1,5 +1,28 @@
 [
   {
+    "id": "workday:jll:/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251",
+    "company": "Jones Lang LaSalle (JLL)",
+    "title": "Intern - Tech & AI Automation",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Data & ML/AI",
+    "region": "India",
+    "location": "Gurugram, HR",
+    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251",
+    "posted_at": "2026-12-26T00:00:00Z",
+    "first_seen_at": "2026-12-26T02:05:41Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": null,
+    "source": "workday",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:ats:workday:jll:wd1:jllcareers:REQ557251",
     "company": "JLL",
     "title": "AI Automation Intern",
@@ -6123,36 +6146,6 @@
       "debugging"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916",
-    "company": "Revvity",
-    "title": "Intern - Software Developer",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Mumbai",
-    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916",
-    "posted_at": "2026-11-05T00:00:00Z",
-    "first_seen_at": "2026-11-05T07:41:31Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "Pandas",
-      "Django",
-      "Linux",
-      "Git"
-    ],
-    "source": "workday",
     "scope": "india"
   },
   {
