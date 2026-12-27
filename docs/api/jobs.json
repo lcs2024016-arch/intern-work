@@ -57,29 +57,6 @@
     "scope": "india"
   },
   {
-    "id": "workday:jll:/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251",
-    "company": "Jones Lang LaSalle (JLL)",
-    "title": "Intern - Tech & AI Automation",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Gurugram, HR",
-    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251",
-    "posted_at": "2026-12-26T00:00:00Z",
-    "first_seen_at": "2026-12-26T02:05:41Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": null,
-    "source": "workday",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:ats:workday:jll:wd1:jllcareers:REQ557251",
     "company": "JLL",
     "title": "AI Automation Intern",
@@ -3740,31 +3717,6 @@
     "scope": "india"
   },
   {
-    "id": "interndoor:4494314418",
-    "company": "Spiralogics, Inc.",
-    "title": "Software Quality Assurance Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "India",
-    "url": "https://www.linkedin.com/jobs/view/4494314418/",
-    "posted_at": "2026-11-24",
-    "first_seen_at": "2026-11-24T11:55:19Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "agile"
-    ],
-    "source": "interndoor",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:ats:oraclecloud:icfcjb.fa.ocs.oraclecloud.com:130102",
     "company": "Honeywell",
     "title": "Software Engineering Intern",
@@ -6041,6 +5993,36 @@
     "scope": "india"
   },
   {
+    "id": "workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916",
+    "company": "Revvity",
+    "title": "Intern - Software Developer",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Mumbai",
+    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916",
+    "posted_at": "2026-11-05T00:00:00Z",
+    "first_seen_at": "2026-11-05T07:41:31Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "Django",
+      "Linux",
+      "Git"
+    ],
+    "source": "workday",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4485080115",
     "company": "Truemeds",
     "title": "Security Engineer Intern",
@@ -6864,34 +6846,6 @@
       "React"
     ],
     "source": "ashby",
-    "scope": "india"
-  },
-  {
-    "id": "greenhouse:trace3:8329225",
-    "company": "Trace3",
-    "title": "Cloud FinOps Consulting Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "Remote",
-    "location": "Remote",
-    "url": "https://job-boards.greenhouse.io/trace3/jobs/8329225?gh_jid=8329225",
-    "posted_at": "2026-10-27T17:17:27-04:00",
-    "first_seen_at": "2026-10-27T23:30:06Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [
-      "LLMs",
-      "AWS",
-      "GCP",
-      "Azure"
-    ],
-    "source": "greenhouse",
     "scope": "india"
   },
   {
