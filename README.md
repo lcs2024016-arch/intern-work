@@ -13,16 +13,16 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-426-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Open%20Roles-424-6366f1?style=for-the-badge" alt="Open Roles" />
     <img src="https://img.shields.io/badge/Companies-6165-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 27, 2026 at 17:21 UTC</em></p>
+  <p><em>Last updated: Dec 27, 2026 at 21:51 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>254 open</kbd>
+## Summer 2027 (India) <kbd>252 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -192,8 +192,6 @@
 | | <sub>`golang` `python` `sql` `git`</sub> ||||||
 | **Honeywell Technologies** | Intern Bachelors Cyber Sec <sup>~</sup> | `Other` | Bachelors | Bengaluru, Karnataka, India, On-site | Nov 26, 2026 | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163006/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) |
 | | <sub>`risk assessment` `vulnerability scanning` `security policies` `compliance activities`</sub> ||||||
-| **CloudSEK** | Cybersecurity Intern – Offensive Security <sup>~</sup> | `Other` | Computer Science/Information Security | Bengaluru, Karnataka, India | Nov 26, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4493490905/) |
-| | <sub>`vapt` `threat intelligence` `dark web monitoring` `osint`</sub> ||||||
 | **HARMAN India** | AI/ML Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Bengaluru, Karnataka, India | Nov 26, 2026 | [Apply ↗](https://jobsearch.harman.com/careers/searchjobs/R-54016-2026?source=interndoor&ref=interndoor) |
 | | <sub>`python` `pytorch` `data science`</sub> ||||||
 | **Honeywell Technologies** | Intern Bachelors Cyber Sec <sup>~</sup> | `Other` | Bachelors | Bengaluru, Karnataka, India, On-site | Nov 26, 2026 | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/163007/?utm_medium=jobboard&utm_source=interndoor&ref=interndoor) |
@@ -304,8 +302,6 @@
 | | <sub>`react` `node` `java` `sql`</sub> ||||||
 | **TrueFoundry** | Frontend Intern <sup>~</sup> | `Software` | B.E/B.Tech | Bengaluru, Karnataka, India, On-site | Nov 05, 2026 | [Apply ↗](https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_src=vElAfp&src=interndoor&ref=interndoor) |
 | | <sub>`react.js` `next.js` `typescript` `tailwindcss`</sub> ||||||
-| **Revvity** | Intern - Software Developer <sup>~</sup> | `Software` | — | Mumbai | Nov 05, 2026 | [Apply ↗](https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916) |
-| | <sub>`Python` `SQL` `Pandas` `Django`</sub> ||||||
 | **Truemeds** | Security Engineer Intern <sup>~</sup> | `Software` | — | Mumbai, Maharashtra, India, On-site | Nov 04, 2026 | [Apply ↗](https://hikara.ai/J1g8HU3a?ref=interndoor) |
 | | <sub>`python` `bash` `aws` `burp suite`</sub> ||||||
 | **Silicon Labs** | Software Engineering Intern <sup>~</sup> | `Software` | — | Hyderabad, Telangana, India, On-site | Nov 04, 2026 | [Apply ↗](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Hyderabad/Intern---SW_21023-1?source=interndoor&ref=interndoor) |
@@ -704,13 +700,15 @@
 | **Veeam Software** | AI &amp; Automation Engineering Intern - Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955296101) |
 | **Veeam Software** | People &amp; Culture AI Transformation Intern- Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (337 of 426)._
+_~ = the title doesn't state a year; bucketed here from its posting date (335 of 424)._
 
 <details>
 <summary><strong>Recently closed</strong> — 64 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| CloudSEK | Cybersecurity Intern – Offensive Security | Summer 2027 | 2026-12-27 |
+| Revvity | Intern - Software Developer | Summer 2027 | 2026-12-27 |
 | CareSource | 2027 Summer Internship Program - AI Healthcare Operations | Summer 2027 | 2026-12-27 |
 | KLA | AI/ML Software Engineer - Intern | Summer 2027 | 2026-12-27 |
 | Valeo | Intern - AI | Summer 2027 | 2026-12-27 |
@@ -734,8 +732,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (337 of
 | Honeywell | Intern Masters Embedded Eng | Summer 2027 | 2026-12-23 |
 | Analog Devices | Embedded Intern | Summer 2027 | 2026-12-23 |
 | Volody | Software Tester Intern | Summer 2027 | 2026-12-22 |
-| Member Solutions | Cybersecurity GRC Intern | Summer 2027 | 2026-12-22 |
-| Fanatics | Software Engineer Intern | Summer 2027 | 2026-12-21 |
 
 </details>
 
@@ -752,7 +748,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,166 companies** across **27 ATS platforms** · 99% fetch success · real posted dates on 96% of open roles · median detection lag 16.5h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,166 companies** across **27 ATS platforms** · 100% fetch success · real posted dates on 96% of open roles · median detection lag 16.5h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 
