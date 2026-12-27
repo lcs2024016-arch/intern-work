@@ -4,7 +4,7 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-27T10:59:50Z</updated>
+  <updated>2026-12-27T17:21:39Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
     <title>Lexsi Labs — AI Research Internship</title>
@@ -55,6 +55,12 @@
     <updated>2026-12-23T16:18:21Z</updated>
     <summary>Pune, Maharashtra, India, On-site · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
+    <title>PayPal — Cyber Security Engineer – Intern</title>
+    <link href="https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912" rel="alternate"/>
+    <id>workday:paypal:/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912</id>
+    <updated>2026-12-24T17:05:04Z</updated>
+    <summary>Bangalore, Karnataka, India · Software · Summer 2027</summary>
+  </entry>  <entry>
     <title>Johnson Controls — SDE Intern</title>
     <link href="https://click.appcast.io/t/zOmJacDPOnzamH4x70iK3Isr9sqyQz-DwnnFT9Hso0i-qQnGnPH-49nog6DjTqt0?source=interndoor&amp;ref=interndoor" rel="alternate"/>
     <id>interndoor:4503558214</id>
@@ -102,12 +108,6 @@
     <id>interndoor:ats:workday:motorolasolutions:wd5:Careers:Bangalore, India (ZIN114)</id>
     <updated>2026-12-21T18:34:56Z</updated>
     <summary>Bangalore, India (ZIN114) · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>KLA — AI/ML Software Engineer - Intern</title>
-    <link href="https://kla.wd1.myworkdayjobs.com/UR/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579" rel="alternate"/>
-    <id>workday:kla:/job/Chennai-India/AI-ML-Software-Engineer---Intern_2639579</id>
-    <updated>2026-12-21T18:34:56Z</updated>
-    <summary>Chennai, India · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
     <title>Thgrp — Data Analyst Operations Intern</title>
     <link href="https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938" rel="alternate"/>
@@ -198,6 +198,12 @@
     <id>interndoor:4502790920</id>
     <updated>2026-12-16T01:58:54Z</updated>
     <summary>Kharar, Punjab, India, On-site · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>PayPal — Data Science Intern</title>
+    <link href="https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639" rel="alternate"/>
+    <id>workday:paypal:/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639</id>
+    <updated>2026-12-16T01:58:54Z</updated>
+    <summary>Chennai, Tamil Nadu, India · Data &amp; ML/AI · Summer 2027</summary>
   </entry>  <entry>
     <title>Kodo — Data Science + AI Intern</title>
     <link href="https://www.linkedin.com/jobs/view/4501451604/" rel="alternate"/>
@@ -300,11 +306,5 @@
     <id>interndoor:4501776741</id>
     <updated>2026-12-15T06:05:08Z</updated>
     <summary>Mumbai Metropolitan Region · Other · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Amazon — Data Center Security Intern</title>
-    <link href="https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security?ref=interndoor" rel="alternate"/>
-    <id>interndoor:ats:amazon:IND:10627610</id>
-    <updated>2026-12-14T08:33:32Z</updated>
-    <summary>Mumbai, Maharashtra, IND · Data &amp; ML/AI · Summer 2027</summary>
   </entry>
 </feed>
