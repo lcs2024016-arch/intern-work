@@ -765,8 +765,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/climateai/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:coursera": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-26T14:52:34Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-28T20:38:17Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/coursera/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40"
   },
   "greenhouse:cred-club": {
@@ -825,8 +825,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/dustyrobotics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   "greenhouse:enterpret": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-28T09:15:42Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-28T20:38:17Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/enterpret/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:fireworksai": {
@@ -1370,8 +1370,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/beta?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:bumbleinc": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-26T19:26:45Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-28T20:38:17Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/bumbleinc?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:butcherbox": {
@@ -1899,6 +1899,11 @@
     "last_attempt_at": "2026-12-25T21:59:20Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/focusrite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
+  "workable:get-career-site": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-28T20:38:17Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/get-career-site/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
+  },
   "workable:go-media": {
     "consecutive_failures": 7,
     "last_attempt_at": "2026-12-26T14:52:34Z",
@@ -1944,6 +1949,11 @@
     "last_attempt_at": "2026-12-28T09:15:42Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://apply.workable.com/api/v3/accounts/homey/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
+  "workable:huckberry": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-28T20:38:17Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/huckberry/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+  },
   "workable:hyperlight": {
     "consecutive_failures": 8,
     "last_attempt_at": "2026-12-27T03:41:41Z",
@@ -1978,6 +1988,11 @@
     "consecutive_failures": 17,
     "last_attempt_at": "2026-12-25T21:59:20Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/intetics-2/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
+  "workable:ist-precision": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-28T20:38:17Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/ist-precision/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
   "workable:javelin-global-commodities": {
     "consecutive_failures": 17,

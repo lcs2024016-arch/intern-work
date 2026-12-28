@@ -1,8 +1,8 @@
 {
-  "total": 6165,
+  "total": 6166,
   "by_ats": {
     "workday": 1751,
-    "greenhouse": 1370,
+    "greenhouse": 1371,
     "ashby": 1010,
     "smartrecruiters": 908,
     "lever": 512,
@@ -11335,6 +11335,11 @@
     {
       "name": "Federato",
       "slug": "federato",
+      "ats": "greenhouse"
+    },
+    {
+      "name": "FedWriters",
+      "slug": "fedwritersinc",
       "ats": "greenhouse"
     },
     {

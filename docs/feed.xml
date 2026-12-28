@@ -4,9 +4,21 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-28T09:15:42Z</updated>
+  <updated>2026-12-28T20:38:17Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
+    <title>Quantiphi — Cybersecurity Intern</title>
+    <link href="https://www.linkedin.com/jobs/view/4505004732/" rel="alternate"/>
+    <id>interndoor:4505004732</id>
+    <updated>2026-12-28T20:38:17Z</updated>
+    <summary>Mumbai, Maharashtra, India · Other · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Amazon — Technical Infrastructure Intern</title>
+    <link href="https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern?ref=interndoor" rel="alternate"/>
+    <id>interndoor:ats:amazon:IND:10563243</id>
+    <updated>2026-12-28T20:38:17Z</updated>
+    <summary>Mumbai, Maharashtra, IND · Software · Summer 2027</summary>
+  </entry>  <entry>
     <title>Lexsi Labs — AI Research Internship</title>
     <link href="https://easyapply.jobs/r/wGxV3gw27SunTw4qavtI?ref=interndoor" rel="alternate"/>
     <id>interndoor:4505262837</id>
@@ -109,11 +121,11 @@
     <updated>2026-12-28T09:15:42Z</updated>
     <summary>Pune, Maharashtra, Hybrid · Software · Summer 2027</summary>
   </entry>  <entry>
-    <title>Thgrp — Data Analyst Operations Intern</title>
-    <link href="https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938" rel="alternate"/>
-    <id>workday:thgrp:/job/Remote/Data-Analyst-Operations-Intern_R-1938</id>
-    <updated>2026-12-18T18:40:29Z</updated>
-    <summary>Remote · Data &amp; ML/AI · Summer 2027</summary>
+    <title>Curriculum Associates — Intern (Software Engineer)</title>
+    <link href="https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1" rel="alternate"/>
+    <id>workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1</id>
+    <updated>2026-12-19T23:50:17Z</updated>
+    <summary>Bangalore, India · Software · Summer 2027</summary>
   </entry>  <entry>
     <title>Bugsmirror — Mobile Application Developer intern</title>
     <link href="https://www.linkedin.com/jobs/view/4502515033/" rel="alternate"/>
@@ -294,17 +306,5 @@
     <id>interndoor:ats:workday:philips:wd3:jobs-and-careers:590165</id>
     <updated>2026-12-14T08:33:32Z</updated>
     <summary>Bangalore, Hybrid · Software · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Mondelēz International — SDE Intern</title>
-    <link href="https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Mumbai-India/Taste-The-Future---Technical-Intern--MDS_R-184389?src=SNS-12680&amp;source=APPLICANT_SOURCE-3-70&amp;utm_source=interndoor&amp;utm_medium=jobboard&amp;utm_campaign=interndoor&amp;utm_term=generic_jobs&amp;ref=interndoor" rel="alternate"/>
-    <id>interndoor:4501776741</id>
-    <updated>2026-12-15T06:05:08Z</updated>
-    <summary>Mumbai Metropolitan Region · Other · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Amazon — Data Center Security Intern</title>
-    <link href="https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security?ref=interndoor" rel="alternate"/>
-    <id>interndoor:ats:amazon:IND:10627610</id>
-    <updated>2026-12-14T08:33:32Z</updated>
-    <summary>Mumbai, Maharashtra, IND · Data &amp; ML/AI · Summer 2027</summary>
   </entry>
 </feed>
