@@ -57,29 +57,6 @@
     "scope": "india"
   },
   {
-    "id": "workday:jll:/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251",
-    "company": "Jones Lang LaSalle (JLL)",
-    "title": "Intern - Tech & AI Automation",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Gurugram, HR",
-    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251",
-    "posted_at": "2026-12-26T00:00:00Z",
-    "first_seen_at": "2026-12-26T02:05:41Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": null,
-    "source": "workday",
-    "scope": "india"
-  },
-  {
     "id": "interndoor:ats:workday:jll:wd1:jllcareers:REQ557251",
     "company": "JLL",
     "title": "AI Automation Intern",
@@ -243,34 +220,6 @@
       "ai algorithms"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:paypal:/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912",
-    "company": "PayPal",
-    "title": "Cyber Security Engineer – Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Bangalore, Karnataka, India",
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "first_seen_at": "2026-12-24T17:05:04Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "Python",
-      "LLMs",
-      "Linux",
-      "Git"
-    ],
-    "source": "workday",
     "scope": "india"
   },
   {
@@ -488,6 +437,37 @@
       "journey mapping",
       "service design",
       "data analysis"
+    ],
+    "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "interndoor:ats:lever:mindtickle:6a259094-d468-4a1c-8102-f62dba03adfb",
+    "company": "MindTickle",
+    "title": "Software Development Engineer Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Pune, Maharashtra, Hybrid",
+    "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb?ref=interndoor",
+    "posted_at": "2026-12-20",
+    "first_seen_at": "2026-12-28T09:15:42Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": [
+      "git",
+      "jira",
+      "agile",
+      "aws",
+      "python",
+      "node.js",
+      "elasticsearch"
     ],
     "source": "interndoor",
     "scope": "india"
@@ -900,33 +880,6 @@
       "manual testing"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:paypal:/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
-    "company": "PayPal",
-    "title": "Data Science Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Data & ML/AI",
-    "region": "India",
-    "location": "Chennai, Tamil Nadu, India",
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
-    "posted_at": "2026-12-16T00:00:00Z",
-    "first_seen_at": "2026-12-16T01:58:54Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "M.Tech/MS",
-    "experience": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "Tableau"
-    ],
-    "source": "workday",
     "scope": "india"
   },
   {
@@ -6014,29 +5967,6 @@
     "scope": "india"
   },
   {
-    "id": "workday:caresource:/job/Remote/XMLNAME-2027-Summer-Internship-Program---Cybersecurity_R14178",
-    "company": "CareSource",
-    "title": "2027 Summer Internship Program - Cybersecurity",
-    "season": "Summer 2027",
-    "season_inferred": false,
-    "category": "Other",
-    "region": "Remote",
-    "location": "Remote",
-    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Cybersecurity_R14178",
-    "posted_at": "2026-11-05T00:00:00Z",
-    "first_seen_at": "2026-11-05T21:53:47Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [],
-    "source": "workday",
-    "scope": "india"
-  },
-  {
     "id": "workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916",
     "company": "Revvity",
     "title": "Intern - Software Developer",
@@ -6667,29 +6597,6 @@
       "aviation regulations"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:caresource:/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
-    "company": "CareSource",
-    "title": "2027 Summer Internship Program - AI Healthcare Operations",
-    "season": "Summer 2027",
-    "season_inferred": false,
-    "category": "Data & ML/AI",
-    "region": "Remote",
-    "location": "Remote",
-    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
-    "posted_at": "2026-10-29T00:00:00Z",
-    "first_seen_at": "2026-10-29T20:05:14Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [],
-    "source": "workday",
     "scope": "india"
   },
   {
