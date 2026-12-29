@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T20:38:17Z",
-  "duration_seconds": 569.2,
+  "generated_at": "2026-12-29T03:31:39Z",
+  "duration_seconds": 718.6,
   "companies_total": 6167,
   "companies_by_source": {
     "greenhouse": 1371,
@@ -31,22 +31,24 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 529,
-  "fetched_ok": 5632,
-  "fetch_errors": 6,
+  "quarantined": 445,
+  "fetched_ok": 5635,
+  "fetch_errors": 87,
   "errors_by_source": {
-    "lever": 1,
-    "greenhouse": 2,
-    "workable": 3
+    "greenhouse": 14,
+    "rippling": 2,
+    "ashby": 11,
+    "lever": 2,
+    "workable": 58
   },
-  "fetch_success_rate": 0.999,
-  "roles_matched": 69,
-  "roles_cycle_inferred": 62,
+  "fetch_success_rate": 0.985,
+  "roles_matched": 71,
+  "roles_cycle_inferred": 64,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 41,
+  "dropped_offcycle_by_text": 27,
   "roles_by_source": {
     "amazon": 1,
-    "workday": 3,
+    "workday": 5,
     "ashby": 2,
     "interndoor": 45,
     "greenhouse": 3,
@@ -54,29 +56,29 @@
     "unstop": 4
   },
   "roles_by_cycle": {
-    "Summer 2027": 69
+    "Summer 2027": 71
   },
   "roles_by_category": {
-    "Data & ML/AI": 25,
-    "Software": 35,
-    "Other": 9
+    "Data & ML/AI": 26,
+    "Other": 9,
+    "Software": 36
   },
   "roles_by_region": {
-    "India": 53,
+    "India": 55,
     "Remote": 16
   },
   "posted_date_coverage": 0.967,
-  "enriched_this_run": 17,
+  "enriched_this_run": 15,
   "enrichment_detail_fetches": 0,
-  "purged_this_run": 0,
+  "purged_this_run": 2,
   "dates_repaired": 0,
   "links_checked": 60,
   "removed_dead_links": 0,
-  "new_this_run": 2,
-  "open_total": 424,
+  "new_this_run": 0,
+  "open_total": 426,
   "detection_latency": {
-    "median_minutes": 992.6,
-    "sample_size": 20,
+    "median_minutes": 977.8,
+    "sample_size": 13,
     "window_days": 7
   }
 }
