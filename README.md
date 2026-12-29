@@ -13,16 +13,16 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-425-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Open%20Roles-423-6366f1?style=for-the-badge" alt="Open Roles" />
     <img src="https://img.shields.io/badge/Companies-6175-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 29, 2026 at 12:00 UTC</em></p>
+  <p><em>Last updated: Dec 29, 2026 at 19:34 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>252 open</kbd>
+## Summer 2027 (India) <kbd>250 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -54,8 +54,6 @@
 | | <sub>`python` `sql` `hugging face` `transformers`</sub> ||||||
 | **Motorola Solutions** | AI Native Experience Design Intern <sup>~</sup> | `Data &amp; ML/AI` | Design/HCI | Bangalore, India (ZIN114) | Dec 21, 2026 | [Apply ↗](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/Full-Stack-Developer_R70746?ref=interndoor) |
 | | <sub>`user research` `journey mapping` `service design` `data analysis`</sub> ||||||
-| **Curriculum Associates** | Intern (Software Engineer) <sup>~</sup> | `Software` | B.Tech/BS | Bangalore, India | Dec 18, 2026 | [Apply ↗](https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1) |
-| | <sub>`Python` `Java` `TypeScript` `JavaScript`</sub> ||||||
 | **Bugsmirror** | Mobile Application Developer intern <sup>~</sup> | `Software` | **₹8,000 / month**<br>B.Tech/B.E | Indore, Madhya Pradesh, India, On-site | Dec 18, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4502515033/) |
 | | <sub>`java` `kotlin` `android sdk` `rest api`</sub> ||||||
 | **Rebel Foods** | Data Analyst Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Mumbai Metropolitan Region, On-site | Dec 18, 2026 | [Apply ↗](https://forms.gle/JLPCtawqY6naqR169?ref=interndoor) |
@@ -294,7 +292,6 @@
 | | <sub>`excel` `google sheets` `csv files` `audio editing`</sub> ||||||
 | **Sigmoid** | DE Intern + SDE Trainee <sup>~</sup> | `Other` | — | Bengaluru, On-site | Nov 10, 2026 | [Apply ↗](https://job-boards.greenhouse.io/sigmoid/jobs/8927991002?ref=interndoor) |
 | | <sub>`Python` `SQL` `Git` `AWS`</sub> ||||||
-| **Thales** | Embedded Software Intern <sup>~</sup> | `Software` | B.Tech/BS | Bangalore | Nov 10, 2026 | [Apply ↗](https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902) |
 | **BNP Paribas** | Data Science Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Bengaluru, Karnataka, India, On-site | Nov 09, 2026 | [Apply ↗](https://group.bnpparibas/en/careers/job-offer/data-science-intern-2?SRC=interndoor&ref=interndoor) |
 | | <sub>`python` `tensorflow` `pytorch` `sklearn`</sub> ||||||
 | **PayPal** | Software Engineer Intern <sup>~</sup> | `Software` | Computer Science | Bangalore, Karnataka, India, On-site | Nov 09, 2026 | [Apply ↗](https://paypal.eightfold.ai/careers/job/274923210258?ref=interndoor) |
@@ -700,13 +697,15 @@
 | **Veeam Software** | AI &amp; Automation Engineering Intern - Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955296101) |
 | **Veeam Software** | People &amp; Culture AI Transformation Intern- Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (335 of 425)._
+_~ = the title doesn't state a year; bucketed here from its posting date (333 of 423)._
 
 <details>
-<summary><strong>Recently closed</strong> — 63 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 65 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Curriculum Associates | Intern (Software Engineer) | Summer 2027 | 2026-12-29 |
+| Thales | Embedded Software Intern | Summer 2027 | 2026-12-29 |
 | PayPal | Cyber Security Engineer – Intern | Summer 2027 | 2026-12-29 |
 | PayPal | Data Science Intern | Summer 2027 | 2026-12-29 |
 | Thgrp | Data Analyst Operations Intern | Summer 2027 | 2026-12-28 |
@@ -730,8 +729,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (335 of
 | Kuku | AI Sound Engineer Fellowship | Summer 2027 | 2026-12-25 |
 | Fam | Security Engineer Intern | Summer 2027 | 2026-12-24 |
 | Honeywell | Intern Bachelors AI | Summer 2027 | 2026-12-24 |
-| Motorola | AI Native Experience Design Intern | Summer 2027 | 2026-12-23 |
-| Honeywell | Intern Masters Embedded Eng | Summer 2027 | 2026-12-23 |
 
 </details>
 
