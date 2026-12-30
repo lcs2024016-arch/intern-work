@@ -1,5 +1,31 @@
 [
   {
+    "id": "greenhouse:glydways:5340331007",
+    "company": "Glydways",
+    "title": "Autonomy Software Engineering Intern",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "Remote",
+    "location": "Remote",
+    "url": "https://job-boards.greenhouse.io/glydways/jobs/5340331007",
+    "posted_at": "2026-12-29T18:32:14-05:00",
+    "first_seen_at": "2026-12-30T01:10:02Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "C++"
+    ],
+    "source": "greenhouse",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4505004732",
     "company": "Quantiphi",
     "title": "Cybersecurity Intern",
@@ -531,6 +557,38 @@
     "scope": "india"
   },
   {
+    "id": "workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
+    "company": "Curriculum Associates",
+    "title": "Intern (Software Engineer)",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bangalore, India",
+    "url": "https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-19T23:50:17Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "LLMs",
+      "React",
+      "Git"
+    ],
+    "source": "workday",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4502515033",
     "company": "Bugsmirror",
     "title": "Mobile Application Developer intern",
@@ -699,6 +757,29 @@
     ],
     "source": "interndoor",
     "scope": "india"
+  },
+  {
+    "id": "ypatodkar:hud:hud_ashby_5e86e5e2-6b0a-41fd-b186-631b267a9cb6",
+    "company": "HUD",
+    "title": "Research Engineer Intern (Summer 2027)",
+    "season": "Summer 2027",
+    "season_inferred": false,
+    "category": "Software",
+    "region": "Remote",
+    "location": "Remote",
+    "url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6",
+    "posted_at": "2026-12-16",
+    "first_seen_at": "2026-12-30T01:10:02Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": null,
+    "experience": null,
+    "skills": null,
+    "source": "ypatodkar",
+    "scope": "global"
   },
   {
     "id": "ypatodkar:superhuman:superhuman_ashby_51d219e3-94fa-469e-a47a-5b5e485b9f81",
@@ -5999,36 +6080,6 @@
       "debugging"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916",
-    "company": "Revvity",
-    "title": "Intern - Software Developer",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Mumbai",
-    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916",
-    "posted_at": "2026-11-05T00:00:00Z",
-    "first_seen_at": "2026-11-05T07:41:31Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "Pandas",
-      "Django",
-      "Linux",
-      "Git"
-    ],
-    "source": "workday",
     "scope": "india"
   },
   {
