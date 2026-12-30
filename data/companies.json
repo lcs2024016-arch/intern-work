@@ -1501,6 +1501,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "Altis",
+    "slug": "altis",
+    "ats": "ashby"
+  },
+  {
     "name": "Alto-Shaam",
     "slug": "Alto-Shaam",
     "ats": "smartrecruiters"
@@ -8787,7 +8792,7 @@
     "ats": "ashby"
   },
   {
-    "name": "deliveroo",
+    "name": "Deliveroo",
     "slug": "deliveroo",
     "ats": "greenhouse"
   },
