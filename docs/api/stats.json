@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T09:00:01Z",
-  "duration_seconds": 607.4,
-  "companies_total": 6176,
+  "generated_at": "2026-12-30T16:51:41Z",
+  "duration_seconds": 555.9,
+  "companies_total": 6177,
   "companies_by_source": {
     "greenhouse": 1371,
     "lever": 512,
-    "ashby": 1017,
+    "ashby": 1018,
     "smartrecruiters": 909,
     "workable": 270,
     "recruitee": 2,
@@ -31,52 +31,53 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 493,
-  "fetched_ok": 5642,
-  "fetch_errors": 41,
+  "quarantined": 521,
+  "fetched_ok": 5643,
+  "fetch_errors": 13,
   "errors_by_source": {
-    "ashby": 5,
-    "workable": 34,
-    "greenhouse": 2
+    "greenhouse": 3,
+    "workable": 8,
+    "ashby": 1,
+    "instahyre": 1
   },
-  "fetch_success_rate": 0.993,
-  "roles_matched": 72,
-  "roles_cycle_inferred": 64,
+  "fetch_success_rate": 0.998,
+  "roles_matched": 75,
+  "roles_cycle_inferred": 66,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 30,
+  "dropped_offcycle_by_text": 43,
   "roles_by_source": {
     "amazon": 1,
-    "workday": 3,
+    "workday": 4,
     "ashby": 2,
     "greenhouse": 4,
-    "interndoor": 46,
+    "interndoor": 48,
     "ypatodkar": 12,
     "unstop": 4
   },
   "roles_by_cycle": {
-    "Summer 2027": 72
+    "Summer 2027": 75
   },
   "roles_by_category": {
-    "Data & ML/AI": 25,
+    "Data & ML/AI": 28,
     "Software": 37,
     "Other": 10
   },
   "roles_by_region": {
-    "India": 54,
-    "Remote": 18
+    "India": 56,
+    "Remote": 19
   },
-  "posted_date_coverage": 0.967,
+  "posted_date_coverage": 0.968,
   "enriched_this_run": 18,
   "enrichment_detail_fetches": 0,
-  "purged_this_run": 0,
+  "purged_this_run": 1,
   "dates_repaired": 0,
   "links_checked": 60,
   "removed_dead_links": 0,
   "new_this_run": 2,
-  "open_total": 428,
+  "open_total": 431,
   "detection_latency": {
-    "median_minutes": 594.5,
-    "sample_size": 13,
+    "median_minutes": 977.8,
+    "sample_size": 15,
     "window_days": 7
   }
 }

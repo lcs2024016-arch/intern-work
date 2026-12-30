@@ -13,19 +13,23 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-428-6366f1?style=for-the-badge" alt="Open Roles" />
-    <img src="https://img.shields.io/badge/Companies-6175-22c55e?style=for-the-badge" alt="Companies" />
+    <img src="https://img.shields.io/badge/Open%20Roles-431-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Companies-6176-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 30, 2026 at 09:00 UTC</em></p>
+  <p><em>Last updated: Dec 30, 2026 at 16:51 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>253 open</kbd>
+## Summer 2027 (India) <kbd>255 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
+| **Plum** | Backend &amp; AI Engineering Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | B.Tech | Bengaluru, Karnataka, India | Dec 30, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4505385304/) |
+| | <sub>`node.js` `java` `python` `postgresql`</sub> ||||||
+| **Labcorp** | Data Programming Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Bengaluru, Karnataka, India | Dec 30, 2026 | [Apply ↗](https://careers.labcorp.com/intern-data-programming/job/2637605?source=interndoor&utm_source=interndoor&ref=interndoor) |
+| | <sub>`mysql` `data reconciliation` `data validation`</sub> ||||||
 | **GreedyGame** | Quality Assurance Intern <sup>~</sup> 🆕 | `Other` | — | Bengaluru, Karnataka, India | Dec 30, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4506500640/) |
 | | <sub>`unity game engine` `android studio` `adb` `xcode`</sub> ||||||
 | **Bizlem Private Limited** | AI/ML Python Internship <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Navi Mumbai, Maharashtra, India, On-s… | Dec 30, 2026 | [Apply ↗](https://internshala.com/internship/detail/ai-ml-python-internship-in-navi-mumbai-at-bizlem-private-limited1798529376/?utm_campaign=interndoor&utm_source=interndoor&ref=interndoor) |
@@ -513,7 +517,7 @@
 | **Gameberry Labs** | Gen AI Designer - Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Bangalore | — | [Apply ↗](https://www.instahyre.com/job-443500-gen-ai-designer-intern-internship-at-gameberry-labs-bangalore/) |
 | **PagarBook** | Full Stack Development Intern <sup>~</sup> | `Software` | — | Bangalore | — | [Apply ↗](https://www.instahyre.com/job-439220-full-stack-development-intern-internship-at-pagarbook-bangalore/) |
 
-## Summer 2027 (Remote) <kbd>67 open</kbd>
+## Summer 2027 (Remote) <kbd>68 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -527,7 +531,7 @@
 | | <sub>`c++`</sub> ||||||
 | **Philips** | Apprentice Software Intern <sup>~</sup> | `Software` | — | Bengaluru, Karnataka, India, Hybrid | Dec 21, 2026 | [Apply ↗](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896/?source=interndoor&ref=interndoor) |
 | | <sub>`c++`</sub> ||||||
-| **MindTickle** | Software Development Engineer Intern <sup>~</sup> 🆕 | `Software` | — | Pune, Maharashtra, Hybrid | Dec 20, 2026 | [Apply ↗](https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb?ref=interndoor) |
+| **MindTickle** | Software Development Engineer Intern <sup>~</sup> | `Software` | — | Pune, Maharashtra, Hybrid | Dec 20, 2026 | [Apply ↗](https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb?ref=interndoor) |
 | | <sub>`git` `jira` `agile` `aws`</sub> ||||||
 | **Motorola Solutions** | Internship for Oracle CPQ Cloud <sup>~</sup> | `Software` | — | Bengaluru, Karnataka, India, Remote | Dec 16, 2026 | [Apply ↗](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-offsite-India/Internship-for-Oracle-CPQ-Cloud_R69490/apply/autofillWithResume?source=interndoor&ref=interndoor) |
 | | <sub>`cpq` `technical solutions`</sub> ||||||
@@ -604,6 +608,8 @@
 | | <sub>`react` `node.js` `python` `ansible`</sub> ||||||
 | **Thales** | Software Intern <sup>~</sup> | `Software` | — | Bengaluru, Karnataka, India, Hybrid | Nov 10, 2026 | [Apply ↗](https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347867EXTERNALENGLOBAL/Software-Intern?utm_source=interndoor&utm_medium=phenom-feeds&source=interndoor&ref=interndoor) |
 | | <sub>`c` `c++` `java` `python`</sub> ||||||
+| **CareSource** | 2027 Summer Internship Program - Data Science Intern | `Data &amp; ML/AI` | B.Tech/BS | Remote | Nov 03, 2026 | [Apply ↗](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Science-Intern_R14306) |
+| | <sub>`Python` `LLMs` `Computer Vision`</sub> ||||||
 | **F5** | Software Engineer Apprentice <sup>~</sup> | `Software` | — | Hyderabad, Telangana, India, Hybrid | Oct 29, 2026 | [Apply ↗](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Software-Engineer-Apprentice_RP1039328?source=interndoor&ref=interndoor) |
 | | <sub>`c++` `networking fundamentals` `unit testing` `linux/unix`</sub> ||||||
 | **Electronic Arts (EA)** | Software Engineer Intern <sup>~</sup> | `Software` | — | Hyderabad, Telangana, India, Hybrid | Oct 27, 2026 | [Apply ↗](https://jobs.ea.com/en_US/careers/JobDetail/JAVA-Software-Engineer-Intern/215940?source=interndoor&ref=interndoor) |
@@ -706,10 +712,10 @@
 | **Veeam Software** | AI &amp; Automation Engineering Intern - Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955296101) |
 | **Veeam Software** | People &amp; Culture AI Transformation Intern- Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (337 of 428)._
+_~ = the title doesn't state a year; bucketed here from its posting date (339 of 431)._
 
 <details>
-<summary><strong>Recently closed</strong> — 61 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 58 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
@@ -754,7 +760,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,176 companies** across **27 ATS platforms** · 99% fetch success · real posted dates on 96% of open roles · median detection lag 9.9h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,177 companies** across **27 ATS platforms** · 99% fetch success · real posted dates on 96% of open roles · median detection lag 16.3h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 
@@ -770,7 +776,7 @@ Companies are found two ways: dataset mining for ATS tokens, and InternDoer's pu
 
 ## Platforms polled
 
-- **Applicant tracking systems** — 6,119 companies
+- **Applicant tracking systems** — 6,120 companies
 - **Aggregators** — 23 companies
 - **Indian job portals** — 22 companies
 - **Custom careers scrapers** — 9 companies
