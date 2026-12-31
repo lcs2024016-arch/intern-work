@@ -4,7 +4,7 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2026-12-30T22:45:11Z</updated>
+  <updated>2026-12-31T03:24:38Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
     <title>Plum — Backend &amp; AI Engineering Intern</title>
@@ -66,12 +66,6 @@
     <id>interndoor:ats:workday:jll:wd1:jllcareers:REQ557251</id>
     <updated>2026-12-25T16:17:50Z</updated>
     <summary>Gurugram, HR, On-site · Data &amp; ML/AI · Summer 2027</summary>
-  </entry>  <entry>
-    <title>DigiPlus Agency — Mobile Application Developer Intern</title>
-    <link href="https://www.linkedin.com/jobs/view/4505238264/" rel="alternate"/>
-    <id>interndoor:4505238264</id>
-    <updated>2026-12-25T08:55:16Z</updated>
-    <summary>Tiruchirappalli, Tamil Nadu, India, On-site · Software · Summer 2027</summary>
   </entry>  <entry>
     <title>Volvo Group — SDE Intern</title>
     <link href="https://jobs.volvogroup.com/job/Hosakote-Graduate-Apprentice-Trainee-562122/1382296655/?feedId=361555&amp;utm_source=interndoor&amp;ref=interndoor" rel="alternate"/>
@@ -144,12 +138,6 @@
     <id>interndoor:ats:lever:mindtickle:6a259094-d468-4a1c-8102-f62dba03adfb</id>
     <updated>2026-12-28T09:15:42Z</updated>
     <summary>Pune, Maharashtra, Hybrid · Software · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Curriculum Associates — Intern (Software Engineer)</title>
-    <link href="https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1" rel="alternate"/>
-    <id>workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1</id>
-    <updated>2026-12-19T23:50:17Z</updated>
-    <summary>Bangalore, India · Software · Summer 2027</summary>
   </entry>  <entry>
     <title>Bugsmirror — Mobile Application Developer intern</title>
     <link href="https://www.linkedin.com/jobs/view/4502515033/" rel="alternate"/>
@@ -306,5 +294,17 @@
     <id>interndoor:4502218531</id>
     <updated>2026-12-21T08:16:09Z</updated>
     <summary>Pune/Pimpri-Chinchwad Area · Other · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Skydio — Wireless Software Engineer Intern - Summer 2027</title>
+    <link href="https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639" rel="alternate"/>
+    <id>ypatodkar:skydio:skydio_ashby_2282be30-b1b5-41d5-b0b3-d72215338639</id>
+    <updated>2026-12-16T01:58:54Z</updated>
+    <summary>Remote · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Amazon — Data Center Security Intern, Data Center Security</title>
+    <link href="https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security" rel="alternate"/>
+    <id>amazon:amazon:10627610</id>
+    <updated>2026-12-15T06:05:08Z</updated>
+    <summary>Mumbai, Maharashtra, India · Data &amp; ML/AI · Summer 2027</summary>
   </entry>
 </feed>
