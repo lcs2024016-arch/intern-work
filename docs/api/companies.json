@@ -1,9 +1,9 @@
 {
-  "total": 6176,
+  "total": 6181,
   "by_ats": {
-    "workday": 1751,
-    "greenhouse": 1371,
-    "ashby": 1018,
+    "workday": 1754,
+    "greenhouse": 1372,
+    "ashby": 1019,
     "smartrecruiters": 909,
     "lever": 512,
     "workable": 270,
@@ -8514,6 +8514,11 @@
       "site": "Dalcour-Maclaren-Careers"
     },
     {
+      "name": "Dalio Family Office",
+      "slug": "marinomanagementllc",
+      "ats": "greenhouse"
+    },
+    {
       "name": "Dallas Behavioral Healthcare Hospital",
       "slug": "dbhh",
       "ats": "workable"
@@ -13955,6 +13960,13 @@
       "name": "Hadrian",
       "slug": "hadrian-automation",
       "ats": "ashby"
+    },
+    {
+      "name": "Haemonetics",
+      "slug": "haemonetics",
+      "ats": "workday",
+      "wd": "wd5",
+      "site": "HAE"
     },
     {
       "name": "Hagerty",
@@ -23105,6 +23117,13 @@
       "ats": "ashby"
     },
     {
+      "name": "Pacelabs",
+      "slug": "pacelabs",
+      "ats": "workday",
+      "wd": "wd108",
+      "site": "Careers"
+    },
+    {
       "name": "Pacific Defense",
       "slug": "pacific-defense",
       "ats": "workable"
@@ -30118,6 +30137,13 @@
       "ats": "greenhouse"
     },
     {
+      "name": "Tep",
+      "slug": "tep",
+      "ats": "workday",
+      "wd": "wd1",
+      "site": "tep"
+    },
+    {
       "name": "Tepa",
       "slug": "tepa",
       "ats": "workday",
@@ -30129,6 +30155,11 @@
       "name": "Terabase",
       "slug": "terabase-energy",
       "ats": "workable"
+    },
+    {
+      "name": "Terac",
+      "slug": "terac",
+      "ats": "ashby"
     },
     {
       "name": "Teradata",

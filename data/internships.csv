@@ -1,4 +1,5 @@
 Company,Title,Cycle,Cycle Inferred,Category,Location,Salary,Stipend,Est. Stipend,Est. CTC,Pay Source,Degree,Skills,Posted,First Seen,URL
+Labcorp,SDE Intern,Summer 2027,True,Other,Mumbai Metropolitan Region,,,,,,,java; spring boot; spring cloud; git; sql,2026-12-30,2026-12-31T11:58:07Z,https://careers.labcorp.com/intern-it-operation/job/2638094?source=interndoor&utm_source=interndoor&ref=interndoor
 Plum,Backend & AI Engineering Intern,Summer 2027,True,Data & ML/AI,"Bengaluru, Karnataka, India",,,,,,B.Tech,node.js; java; python; postgresql; mongodb; rest apis,2026-12-30,2026-12-30T16:51:41Z,https://www.linkedin.com/jobs/view/4505385304/
 Labcorp,Data Programming Intern,Summer 2027,True,Data & ML/AI,"Bengaluru, Karnataka, India",,,,,,,mysql; data reconciliation; data validation,2026-12-30,2026-12-30T16:51:41Z,https://careers.labcorp.com/intern-data-programming/job/2637605?source=interndoor&utm_source=interndoor&ref=interndoor
 GreedyGame,Quality Assurance Intern,Summer 2027,True,Other,"Bengaluru, Karnataka, India",,,,,,,unity game engine; android studio; adb; xcode; git/github,2026-12-30,2026-12-30T09:00:01Z,https://www.linkedin.com/jobs/view/4506500640/
@@ -420,7 +421,6 @@ SDM Technology,Python Developer Intern,Summer 2027,True,Software,Work From Home,
 Truecaller,Developer Relations Intern,Summer 2027,True,Software,Gurgaon,,,,,,,,,2026-10-19T05:38:05Z,https://www.instahyre.com/job-445808-developer-relations-intern-internship-at-truecaller-gurgaon/
 SSTPath,Angular Developer - Intern,Summer 2027,True,Software,"Bangalore,Hyderabad",,,,,,,,,2026-10-17T13:31:45Z,https://www.instahyre.com/job-447008-angular-developer-intern-internship-at-sstpath-bangalore-hyderabad/
 induslabs,Machine Learning Internship,Summer 2027,True,Data & ML/AI,Noida,,"₹60,000/monthly",,,,,,,2026-10-16T13:13:51Z,https://unstop.com/internships/machine-learning-internship-induslabs-1619940
-Other organization not listed here,Software Engineering Internship,Summer 2027,True,Software,India,,"₹50,000/annually",,,,,,,2026-10-16T13:13:51Z,https://unstop.com/internships/software-engineering-internship-branch-international-1144712
 Caspian,Software Engineering Internship,Summer 2027,True,Software,India,,"₹100,000/monthly",,,,,,,2026-10-16T13:13:51Z,https://unstop.com/internships/software-engineering-internship-caspian-1724547
 Brava,Software Engineering Internship - Founder's Office,Summer 2027,True,Software,India,,"₹50,000/monthly",,,,,,,2026-10-16T13:13:51Z,https://unstop.com/internships/software-engineering-internship-founders-office-brava-1763808
 Pradrix,AI / ML Engineer - Intern,Summer 2027,True,Data & ML/AI,Work From Home,,,,,,,,,2026-10-02T20:43:14Z,https://www.instahyre.com/job-445445-ai-ml-engineer-intern-internship-at-pradrix-work-from-home/

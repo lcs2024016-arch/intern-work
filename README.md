@@ -14,10 +14,10 @@
   </p>
   <p>
     <img src="https://img.shields.io/badge/Open%20Roles-428-6366f1?style=for-the-badge" alt="Open Roles" />
-    <img src="https://img.shields.io/badge/Companies-6176-22c55e?style=for-the-badge" alt="Companies" />
+    <img src="https://img.shields.io/badge/Companies-6181-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 31, 2026 at 03:24 UTC</em></p>
+  <p><em>Last updated: Dec 31, 2026 at 11:58 UTC</em></p>
 </div>
 
 ---
@@ -26,6 +26,8 @@
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
+| **Labcorp** | SDE Intern <sup>~</sup> 🆕 | `Other` | — | Mumbai Metropolitan Region | Dec 30, 2026 | [Apply ↗](https://careers.labcorp.com/intern-it-operation/job/2638094?source=interndoor&utm_source=interndoor&ref=interndoor) |
+| | <sub>`java` `spring boot` `spring cloud` `git`</sub> ||||||
 | **Plum** | Backend &amp; AI Engineering Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | B.Tech | Bengaluru, Karnataka, India | Dec 30, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4505385304/) |
 | | <sub>`node.js` `java` `python` `postgresql`</sub> ||||||
 | **Labcorp** | Data Programming Intern <sup>~</sup> 🆕 | `Data &amp; ML/AI` | — | Bengaluru, Karnataka, India | Dec 30, 2026 | [Apply ↗](https://careers.labcorp.com/intern-data-programming/job/2637605?source=interndoor&utm_source=interndoor&ref=interndoor) |
@@ -505,7 +507,6 @@
 | **Truecaller** | Developer Relations Intern <sup>~</sup> | `Software` | — | Gurgaon | — | [Apply ↗](https://www.instahyre.com/job-445808-developer-relations-intern-internship-at-truecaller-gurgaon/) |
 | **SSTPath** | Angular Developer - Intern <sup>~</sup> | `Software` | — | Bangalore,Hyderabad | — | [Apply ↗](https://www.instahyre.com/job-447008-angular-developer-intern-internship-at-sstpath-bangalore-hyderabad/) |
 | **induslabs** | Machine Learning Internship <sup>~</sup> | `Data &amp; ML/AI` | **₹60,000/monthly** | Noida | — | [Apply ↗](https://unstop.com/internships/machine-learning-internship-induslabs-1619940) |
-| **Other organization not listed here** | Software Engineering Internship <sup>~</sup> | `Software` | **₹50,000/annually** | India | — | [Apply ↗](https://unstop.com/internships/software-engineering-internship-branch-international-1144712) |
 | **Caspian** | Software Engineering Internship <sup>~</sup> | `Software` | **₹100,000/monthly** | India | — | [Apply ↗](https://unstop.com/internships/software-engineering-internship-caspian-1724547) |
 | **Brava** | Software Engineering Internship - Founder&#x27;s Office <sup>~</sup> | `Software` | **₹50,000/monthly** | India | — | [Apply ↗](https://unstop.com/internships/software-engineering-internship-founders-office-brava-1763808) |
 | **AlgoUniversity** | Teaching &amp; Software Engineering Intern <sup>~</sup> | `Software` | — | Bangalore | — | [Apply ↗](https://www.instahyre.com/job-444755-teaching-software-engineering-intern-internship-at-algouniversity-2-bangalore/) |
@@ -708,10 +709,11 @@
 _~ = the title doesn't state a year; bucketed here from its posting date (337 of 428)._
 
 <details>
-<summary><strong>Recently closed</strong> — 56 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 55 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Other organization not listed here | Software Engineering Internship | Summer 2027 | 2026-12-31 |
 | DigiPlus Agency | Mobile Application Developer Intern | Summer 2027 | 2026-12-31 |
 | Curriculum Associates | Intern (Software Engineer) | Summer 2027 | 2026-12-31 |
 | Crowe Capabilities Center – India | Data Engineer Apprentice | Summer 2027 | 2026-12-30 |
@@ -736,7 +738,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (337 of
 | Fam | Security Engineer Intern | Summer 2027 | 2026-12-25 |
 | Volody | Software Tester intern | Summer 2027 | 2026-12-25 |
 | QpiAI | Cybersecurity Intern | Summer 2027 | 2026-12-25 |
-| Kuku | AI Sound Engineer Fellowship | Summer 2027 | 2026-12-25 |
 
 </details>
 
@@ -753,7 +754,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,177 companies** across **27 ATS platforms** · 99% fetch success · real posted dates on 96% of open roles · median detection lag 12.6h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,182 companies** across **27 ATS platforms** · 94% fetch success · real posted dates on 97% of open roles · median detection lag 16.3h. One async pass an hour, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 
@@ -769,7 +770,7 @@ Companies are found two ways: dataset mining for ATS tokens, and InternDoer's pu
 
 ## Platforms polled
 
-- **Applicant tracking systems** — 6,120 companies
+- **Applicant tracking systems** — 6,125 companies
 - **Aggregators** — 23 companies
 - **Indian job portals** — 22 companies
 - **Custom careers scrapers** — 9 companies
