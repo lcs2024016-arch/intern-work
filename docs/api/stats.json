@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T11:58:07Z",
-  "duration_seconds": 735.0,
+  "generated_at": "2026-12-31T19:24:43Z",
+  "duration_seconds": 547.6,
   "companies_total": 6182,
   "companies_by_source": {
     "greenhouse": 1372,
@@ -31,62 +31,51 @@
     "wellfound": 1,
     "yc_waas": 1
   },
-  "quarantined": 197,
+  "quarantined": 532,
   "fetched_ok": 5647,
-  "fetch_errors": 338,
+  "fetch_errors": 3,
   "errors_by_source": {
-    "recruitee": 1,
-    "lever": 75,
-    "greenhouse": 91,
-    "ashby": 70,
-    "bloomberg": 1,
-    "bytedance": 1,
-    "workable": 64,
-    "rippling": 2,
-    "indeed": 9,
-    "linkedin": 12,
-    "naukri": 10,
-    "uber": 1,
-    "wellfound": 1
+    "greenhouse": 2,
+    "workable": 1
   },
-  "fetch_success_rate": 0.944,
-  "roles_matched": 71,
-  "roles_cycle_inferred": 63,
+  "fetch_success_rate": 0.999,
+  "roles_matched": 70,
+  "roles_cycle_inferred": 62,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 27,
+  "dropped_offcycle_by_text": 28,
   "roles_by_source": {
     "amazon": 1,
-    "workday": 3,
+    "workday": 2,
     "ashby": 2,
     "greenhouse": 4,
-    "interndoor": 46,
+    "interndoor": 45,
     "ypatodkar": 12,
-    "unstop": 3
+    "unstop": 4
   },
   "roles_by_cycle": {
-    "Summer 2027": 71
+    "Summer 2027": 70
   },
   "roles_by_category": {
-    "Data & ML/AI": 26,
-    "Software": 34,
-    "Other": 11
+    "Data & ML/AI": 25,
+    "Software": 35,
+    "Other": 10
   },
   "roles_by_region": {
-    "India": 53,
+    "India": 52,
     "Remote": 18
   },
-  "posted_date_coverage": 0.97,
-  "enriched_this_run": 16,
+  "posted_date_coverage": 0.967,
+  "enriched_this_run": 18,
   "enrichment_detail_fetches": 0,
   "purged_this_run": 0,
   "dates_repaired": 0,
   "links_checked": 60,
   "removed_dead_links": 0,
-  "new_this_run": 1,
-  "open_total": 428,
+  "new_this_run": 2,
+  "open_total": 430,
   "detection_latency": {
-    "median_minutes": 977.8,
-    "sample_size": 13,
+    "median_minutes": 1011.7,
+    "sample_size": 15,
     "window_days": 7
   }
 }
