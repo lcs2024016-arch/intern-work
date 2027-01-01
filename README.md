@@ -13,16 +13,16 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-432-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Open%20Roles-431-6366f1?style=for-the-badge" alt="Open Roles" />
     <img src="https://img.shields.io/badge/Companies-6186-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Jan 01, 2027 at 17:59 UTC</em></p>
+  <p><em>Last updated: Jan 01, 2027 at 23:09 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>256 open</kbd>
+## Summer 2027 (India) <kbd>255 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -302,7 +302,6 @@
 | | <sub>`excel` `google sheets` `csv files` `audio editing`</sub> ||||||
 | **Sigmoid** | DE Intern + SDE Trainee <sup>~</sup> | `Other` | — | Bengaluru, On-site | Nov 10, 2026 | [Apply ↗](https://job-boards.greenhouse.io/sigmoid/jobs/8927991002?ref=interndoor) |
 | | <sub>`Python` `SQL` `Git` `AWS`</sub> ||||||
-| **Thales** | Embedded Software Intern <sup>~</sup> | `Software` | B.Tech/BS | Bangalore | Nov 10, 2026 | [Apply ↗](https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902) |
 | **BNP Paribas** | Data Science Intern <sup>~</sup> | `Data &amp; ML/AI` | — | Bengaluru, Karnataka, India, On-site | Nov 09, 2026 | [Apply ↗](https://group.bnpparibas/en/careers/job-offer/data-science-intern-2?SRC=interndoor&ref=interndoor) |
 | | <sub>`python` `tensorflow` `pytorch` `sklearn`</sub> ||||||
 | **PayPal** | Software Engineer Intern <sup>~</sup> | `Software` | Computer Science | Bangalore, Karnataka, India, On-site | Nov 09, 2026 | [Apply ↗](https://paypal.eightfold.ai/careers/job/274923210258?ref=interndoor) |
@@ -711,13 +710,14 @@
 | **Veeam Software** | AI &amp; Automation Engineering Intern - Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955296101) |
 | **Veeam Software** | People &amp; Culture AI Transformation Intern- Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (340 of 432)._
+_~ = the title doesn't state a year; bucketed here from its posting date (339 of 431)._
 
 <details>
-<summary><strong>Recently closed</strong> — 51 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 47 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Thales | Embedded Software Intern | Summer 2027 | 2027-01-01 |
 | Philips | Intern -  Software developer | Summer 2027 | 2027-01-01 |
 | DigiPlus Agency | Mobile Application Developer Intern | Summer 2027 | 2026-12-31 |
 | Crowe Capabilities Center – India | Data Engineer Apprentice | Summer 2027 | 2026-12-30 |
@@ -742,7 +742,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (340 of
 | Fam | Security Engineer Intern | Summer 2027 | 2026-12-25 |
 | Volody | Software Tester intern | Summer 2027 | 2026-12-25 |
 | QpiAI | Cybersecurity Intern | Summer 2027 | 2026-12-25 |
-| Kuku | AI Sound Engineer Fellowship | Summer 2027 | 2026-12-25 |
 
 </details>
 
