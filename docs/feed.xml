@@ -4,15 +4,9 @@
   <link href="https://lcs2024016-arch.github.io/intern-work/feed.xml" rel="self"/>
   <link href="https://lcs2024016-arch.github.io/intern-work/" rel="alternate"/>
   <id>https://lcs2024016-arch.github.io/intern-work/</id>
-  <updated>2027-01-01T01:11:25Z</updated>
+  <updated>2027-01-01T09:13:33Z</updated>
   <author><name>Intern Engine India</name></author>
   <entry>
-    <title>Philips — Intern -  Software developer</title>
-    <link href="https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774" rel="alternate"/>
-    <id>workday:philips:/job/Chennai-ex-Madras/Intern----Software-developer_594774</id>
-    <updated>2027-01-01T01:11:25Z</updated>
-    <summary>Chennai (ex Madras) · Software · Summer 2027</summary>
-  </entry>  <entry>
     <title>Hitachi Digital Services — Software Development Intern</title>
     <link href="https://www.hitachids.com/job-description/?jid=R0154825&amp;source=interndoor&amp;ref=interndoor" rel="alternate"/>
     <id>interndoor:4506592557</id>
@@ -163,12 +157,6 @@
     <updated>2026-12-28T09:15:42Z</updated>
     <summary>Pune, Maharashtra, Hybrid · Software · Summer 2027</summary>
   </entry>  <entry>
-    <title>Curriculum Associates — Intern (Software Engineer)</title>
-    <link href="https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1" rel="alternate"/>
-    <id>workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1</id>
-    <updated>2026-12-19T23:50:17Z</updated>
-    <summary>Bangalore, India · Software · Summer 2027</summary>
-  </entry>  <entry>
     <title>Bugsmirror — Mobile Application Developer intern</title>
     <link href="https://www.linkedin.com/jobs/view/4502515033/" rel="alternate"/>
     <id>interndoor:4502515033</id>
@@ -306,5 +294,17 @@
     <id>interndoor:ats:workday:redhat:wd5:jobs:R-061139</id>
     <updated>2026-12-16T01:58:54Z</updated>
     <summary>Pune - Tower 6, On-site · Software · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Xander Continental LLP — Data Analyst intern</title>
+    <link href="https://forms.gle/3vRgYqsccSD7dUEZ6?ref=interndoor" rel="alternate"/>
+    <id>interndoor:4501408946</id>
+    <updated>2026-12-15T06:05:08Z</updated>
+    <summary>India, Remote · Data &amp; ML/AI · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Xander Continental LLP — Data Science Intern</title>
+    <link href="https://forms.gle/3vRgYqsccSD7dUEZ6?ref=interndoor" rel="alternate"/>
+    <id>interndoor:4501425257</id>
+    <updated>2026-12-15T06:05:08Z</updated>
+    <summary>India, Remote · Data &amp; ML/AI · Summer 2027</summary>
   </entry>
 </feed>
