@@ -1,5 +1,36 @@
 [
   {
+    "id": "workday:philips:/job/Chennai-ex-Madras/Intern----Software-developer_594774",
+    "company": "Philips",
+    "title": "Intern -  Software developer",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Chennai (ex Madras)",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774",
+    "posted_at": "2027-01-01T00:00:00Z",
+    "first_seen_at": "2027-01-01T01:11:25Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "React",
+      "Git",
+      "PostgreSQL"
+    ],
+    "source": "workday",
+    "scope": "india"
+  },
+  {
     "id": "interndoor:4506592557",
     "company": "Hitachi Digital Services",
     "title": "Software Development Intern",
@@ -698,6 +729,38 @@
       "elasticsearch"
     ],
     "source": "interndoor",
+    "scope": "india"
+  },
+  {
+    "id": "workday:curriculumassociates:/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
+    "company": "Curriculum Associates",
+    "title": "Intern (Software Engineer)",
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "category": "Software",
+    "region": "India",
+    "location": "Bangalore, India",
+    "url": "https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "first_seen_at": "2026-12-19T23:50:17Z",
+    "salary": null,
+    "stipend": null,
+    "estimated_stipend": null,
+    "estimated_ctc": null,
+    "pay_source": null,
+    "degree": "B.Tech/BS",
+    "experience": null,
+    "skills": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "LLMs",
+      "React",
+      "Git"
+    ],
+    "source": "workday",
     "scope": "india"
   },
   {
@@ -6030,29 +6093,6 @@
       "LLM APIs"
     ],
     "source": "interndoor",
-    "scope": "india"
-  },
-  {
-    "id": "workday:thales:/job/Bangalore/Embedded-Software-Intern_R0347902",
-    "company": "Thales",
-    "title": "Embedded Software Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Software",
-    "region": "India",
-    "location": "Bangalore",
-    "url": "https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902",
-    "posted_at": "2026-11-10T00:00:00Z",
-    "first_seen_at": "2026-11-10T16:55:48Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [],
-    "source": "workday",
     "scope": "india"
   },
   {
