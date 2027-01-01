@@ -1,8 +1,8 @@
 {
-  "total": 6181,
+  "total": 6186,
   "by_ats": {
-    "workday": 1754,
-    "greenhouse": 1372,
+    "workday": 1756,
+    "greenhouse": 1375,
     "ashby": 1019,
     "smartrecruiters": 909,
     "lever": 512,
@@ -3373,6 +3373,13 @@
       "ats": "greenhouse"
     },
     {
+      "name": "Avera",
+      "slug": "avera",
+      "ats": "workday",
+      "wd": "wd5",
+      "site": "avera-careers"
+    },
+    {
       "name": "Avery Dennison",
       "slug": "AveryDennison",
       "ats": "smartrecruiters"
@@ -4099,6 +4106,11 @@
     {
       "name": "Betterment",
       "slug": "bettermentcampusrecruiting",
+      "ats": "greenhouse"
+    },
+    {
+      "name": "Betty",
+      "slug": "bettyjobboard",
       "ats": "greenhouse"
     },
     {
@@ -15164,6 +15176,13 @@
       "ats": "workable"
     },
     {
+      "name": "Hypertherm",
+      "slug": "hypertherm",
+      "ats": "workday",
+      "wd": "wd503",
+      "site": "hypertherm-careers"
+    },
+    {
       "name": "HyperVerge",
       "slug": "hyperverge",
       "ats": "smartrecruiters"
@@ -17011,6 +17030,11 @@
       "name": "Karman Industries",
       "slug": "karman",
       "ats": "ashby"
+    },
+    {
+      "name": "Karman Space & Defense",
+      "slug": "karmanspacedefense",
+      "ats": "greenhouse"
     },
     {
       "name": "Kasa Living",
@@ -22602,6 +22626,11 @@
       "name": "ONYX Insight",
       "slug": "onyx-insight",
       "ats": "breezy"
+    },
+    {
+      "name": "Onyx Odds",
+      "slug": "onyxodds",
+      "ats": "greenhouse"
     },
     {
       "name": "Oodle Financial Services",
