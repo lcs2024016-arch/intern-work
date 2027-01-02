@@ -13,22 +13,22 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-430-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Open%20Roles-429-6366f1?style=for-the-badge" alt="Open Roles" />
     <img src="https://img.shields.io/badge/Companies-6186-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Hourly-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Jan 02, 2027 at 04:16 UTC</em></p>
+  <p><em>Last updated: Jan 02, 2027 at 12:02 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>254 open</kbd>
+## Summer 2027 (India) <kbd>253 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
 | **Hitachi Digital Services** | Software Development Intern <sup>~</sup> 🆕 | `Software` | — | Pune Division, Maharashtra, India, On… | Dec 31, 2026 | [Apply ↗](https://www.hitachids.com/job-description/?jid=R0154825&source=interndoor&ref=interndoor) |
 | | <sub>`sap` `data flow` `integration patterns`</sub> ||||||
-| **Labcorp** | SDE Intern <sup>~</sup> 🆕 | `Other` | — | Mumbai Metropolitan Region | Dec 30, 2026 | [Apply ↗](https://careers.labcorp.com/intern-it-operation/job/2638094?source=interndoor&utm_source=interndoor&ref=interndoor) |
+| **Labcorp** | SDE Intern <sup>~</sup> | `Other` | — | Mumbai Metropolitan Region | Dec 30, 2026 | [Apply ↗](https://careers.labcorp.com/intern-it-operation/job/2638094?source=interndoor&utm_source=interndoor&ref=interndoor) |
 | | <sub>`java` `spring boot` `spring cloud` `git`</sub> ||||||
 | **Plum** | Backend &amp; AI Engineering Intern <sup>~</sup> | `Data &amp; ML/AI` | B.Tech | Bengaluru, Karnataka, India | Dec 30, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4505385304/) |
 | | <sub>`node.js` `java` `python` `postgresql`</sub> ||||||
@@ -306,8 +306,6 @@
 | | <sub>`react` `node` `java` `sql`</sub> ||||||
 | **TrueFoundry** | Frontend Intern <sup>~</sup> | `Software` | B.E/B.Tech | Bengaluru, Karnataka, India, On-site | Nov 05, 2026 | [Apply ↗](https://app.careerpuck.com/job-board/truefoundry/job/5127144008?gh_src=vElAfp&src=interndoor&ref=interndoor) |
 | | <sub>`react.js` `next.js` `typescript` `tailwindcss`</sub> ||||||
-| **Revvity** | Intern - Software Developer <sup>~</sup> | `Software` | — | Mumbai | Nov 05, 2026 | [Apply ↗](https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916) |
-| | <sub>`Python` `SQL` `Pandas` `Django`</sub> ||||||
 | **Truemeds** | Security Engineer Intern <sup>~</sup> | `Software` | — | Mumbai, Maharashtra, India, On-site | Nov 04, 2026 | [Apply ↗](https://hikara.ai/J1g8HU3a?ref=interndoor) |
 | | <sub>`python` `bash` `aws` `burp suite`</sub> ||||||
 | **Silicon Labs** | Software Engineering Intern <sup>~</sup> | `Software` | — | Hyderabad, Telangana, India, On-site | Nov 04, 2026 | [Apply ↗](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Hyderabad/Intern---SW_21023-1?source=interndoor&ref=interndoor) |
@@ -708,13 +706,14 @@
 | **Veeam Software** | AI &amp; Automation Engineering Intern - Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955296101) |
 | **Veeam Software** | People &amp; Culture AI Transformation Intern- Summer 2027 | `Data &amp; ML/AI` | **USD 20–25 / hour** | Remote | Sep 11, 2026 | [Apply ↗](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (338 of 430)._
+_~ = the title doesn't state a year; bucketed here from its posting date (337 of 429)._
 
 <details>
-<summary><strong>Recently closed</strong> — 47 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 46 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Revvity | Intern - Software Developer | Summer 2027 | 2027-01-02 |
 | Curriculum Associates | Intern (Software Engineer) | Summer 2027 | 2027-01-02 |
 | Thales | Embedded Software Intern | Summer 2027 | 2027-01-01 |
 | Philips | Intern -  Software developer | Summer 2027 | 2027-01-01 |
@@ -739,7 +738,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (338 of
 | Mastek | SDE Intern | Summer 2027 | 2026-12-26 |
 | Forge Software Technologies Pvt Ltd | Quality Assurance Intern | Summer 2027 | 2026-12-26 |
 | Fam | Security Engineer Intern | Summer 2027 | 2026-12-25 |
-| Volody | Software Tester intern | Summer 2027 | 2026-12-25 |
 
 </details>
 
